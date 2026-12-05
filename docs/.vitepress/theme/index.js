@@ -9,6 +9,7 @@ import PostList from './PostList.vue';
 import PoemList from './PoemList.vue';
 import AuthorPage from './AuthorPage.vue';
 import LinePage from './LinePage.vue';
+import QtslHome from './QtslHome.vue';
 
 export default {
   ...DefaultTheme,
@@ -22,6 +23,7 @@ export default {
     ctx.app.component('PoemList', PoemList);
     ctx.app.component('AuthorPage', AuthorPage);
     ctx.app.component('LinePage', LinePage);
+    ctx.app.component('QtslHome', QtslHome);
   },
 
   setup() {

@@ -71,6 +71,7 @@ title: ${title2}
 date: '${dateStr}'
 udate: '${dateStr}'
 aside: false
+search: false
 ---
 # ${title2}
 
@@ -96,6 +97,7 @@ title: ${title}
 date: '${dateStr}'
 udate: '${dateStr}'
 aside: false
+search: false
 ---
 # ${title}
 
@@ -120,6 +122,7 @@ title: ${title}
 date: '${dateStr}'
 udate: '${dateStr}'
 aside: false
+search: false
 ---
 # ${title}
 

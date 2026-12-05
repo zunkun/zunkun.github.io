@@ -4,7 +4,7 @@
   "description": "得時笔记，记录工作和生活",
   "main": "index.js",
   "scripts": {
-    "dev": "vitepress dev docs",
+    "dev": "NODE_OPTIONS=--max-old-space-size=4096 vitepress dev docs",
     "build": "vitepress build docs",
     "preview": "vitepress preview docs"
   },

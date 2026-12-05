@@ -8,6 +8,9 @@ export const folderIgnoreNames = [
   '**/posts/**',
   '**/草稿/**',
   '**/code/**',
+  // 全唐诗录整体算作一篇，章节页和统计页不算独立文章
+  '**/qtsl/read/**',
+  '**/qtsl/statistics/**',
 ];
 
 export const fileIgnoreNames = ['**/*index.md', '**/*.json', '**/*.html', '**/*.js'];
