@@ -1,11 +1,11 @@
 import { mkdirSync, writeFileSync, readdirSync, existsSync } from 'fs';
-import { getDateStr } from './utils';
 import qtslchapters from './qtslchapters';
 
 const qtslDir = 'docs/data/qtsl';
 const qtslTargetDir = 'docs/qtsl/read';
 
-const dateStr = '2024-07-27' || getDateStr();
+// 固定日期，避免每次打包都生成新的时间
+const dateStr = '2024-07-27';
 
 const qtslService = {
   start() {
