@@ -14,5 +14,8 @@ hero:
     - theme: alt
       text: 全唐诗录
       link: /qtsl/
+    - theme: alt
+      text: 李清照专题
+      link: /liqingzhao/
 ---
 

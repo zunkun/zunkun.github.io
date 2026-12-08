@@ -8,6 +8,11 @@ const nav = [
     activeMatch: '/qtsl/',
   },
   {
+    text: '李清照专题',
+    link: '/liqingzhao/',
+    activeMatch: '/liqingzhao/',
+  },
+  {
     text: '生活感悟',
     link: '/ideas/',
     activeMatch: '/ideas/',
