@@ -26,3 +26,16 @@ const { theme } = useData();
   border-top: 1px solid #eee;
 }
 </style>
+
+<style>
+/* 仅缩短全唐诗录页面的底部留白，让“上一篇 / 下一篇”更靠近底部 */
+.VPDoc:has(.vp-doc[class*="_qtsl_"]) {
+  padding-bottom: 12px;
+}
+
+@media (min-width: 960px) {
+  .VPDoc:has(.vp-doc[class*="_qtsl_"]) .content.content {
+    padding-bottom: 16px;
+  }
+}
+</style>

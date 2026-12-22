@@ -1,476 +1,544 @@
 {
   "李白": {
     "author": "李白",
-    "authordesc": "",
+    "authordesc": "白字太白，興聖皇帝九世孫。其先隋末以罪徙西域，神龍初，遁還客巴西。白之生，母夢長庚星，因以命之。十歲通詩書，既長，隱岷山。州舉有道，不應。蘇頲爲益州長史，見白異之，曰：“是子天才奇特，少益以學，可比相如。”然喜縱橫術，擊劒爲任俠，輕財重施。更客任城，與孔巢父、韓凖、裴政、張叔明、陶沔居徂徠山，日沈飲，號竹溪六逸。天寶初，南入會稽，與吳筠善。筠被召，故白亦至長安。往見賀知章，知章見其文，歎曰：“子謫仙人也！”言於明皇，召見金鑾殿，論當世事，奏頌一篇。帝賜食，親爲調羹，有詔供奉翰林。白猶與飲徒醉於市。帝坐沉香亭子，意有所感，欲得白爲樂章，召入，而白已醉。左右以水頮面，稍解，援筆成文，婉麗精切，無留思。帝愛其才，數宴見。白嘗侍帝，醉，使高力士脫鞾。力士素愧恥之，摘其詩以激楊貴妃。帝欲官白，妃輒阻止。白自知不爲親近所容，益驁放不自脩，與賀知章、李適之、汝陽王璡、崔宗之、蘇晉、張旭、焦遂爲酒中八仙人。懇求還山，帝賜金放還。白浮遊四方，嘗乘舟與崔宗之自采石至金陵，著宮錦袍坐舟中，旁若無人。安祿山反，轉側宿松、匡廬間。永王璘辟爲府僚佐，璘起兵，逃回彭澤。璘敗，當誅。初，白遊幷州，見郭子儀，奇之。子儀嘗犯法，白爲救免。至是，子儀請解官以贖，有詔長流夜郎。會赦，還尋陽，坐事下獄。時宋若思將吳兵三千赴河南，道尋陽，釋囚，辟爲參謀。未幾辭職。李陽冰爲當塗令，白依之。代宗立，以左拾遺召，而白已卒，年六十餘。白晚好黃老，度牛渚磯，至姑孰，悅謝家青山，欲終焉。及卒，葬東麓。元和末，宣歙觀察使范傳正祭其塚，禁樵採，訪後裔，惟二孫女嫁爲民妻，進止仍有風範。因泣曰：“先祖志在青山，頃葬東麓，非本意。”傳正爲改葬，立二碑焉。《南部新書》云：李白山東人，父爲任城尉，因家焉。稱蜀人，非也。今任城令廳有白之祠尚存。唐范傳正誌其墓曰：白，涼武昭王九世孫。昭王，隴西人。隋末，子孫以罪徙西域。神龍時，白父客自西域逃居綿之巴西，而白生焉。唐魏顆、李陽冰序其文，劉全白撰其墓碣，皆曰廣漢人。故論白者，或曰隴西，或曰山東，或曰蜀。陽冰云：“李翰林浪跡縱酒，以自昏穢，詠歎之際，屢稱山東李白。”亦云以張垍讒逐，遊海岱間。子美所謂“汝與山東李白好”，蓋白自號也。《天寶遺事》云：李白於便殿對明皇撰詔誥，時十月大寒，筆凍莫能書字。帝敕宮嬪數人侍於李白左右，令各執牙筆呵之，遂取而書其詔。其受聖眷如此。",
+    "period": "盛唐",
     "charstyleMap": {
       "古體詩": [
         {
-          "id": 59285,
+          "id": 11817,
           "uid": "poem-22-1",
           "title": "蜀道難",
           "titledesc": "",
+          "firstline": "噫吁嚱危乎髙哉",
           "poemindex": 1
         },
         {
-          "id": 59286,
+          "id": 11818,
           "uid": "poem-22-2",
           "title": "梁父吟",
           "titledesc": "",
+          "firstline": "長嘯梁父吟何時",
           "poemindex": 2
         },
         {
-          "id": 59287,
+          "id": 11819,
           "uid": "poem-22-3",
           "title": "將進酒",
           "titledesc": "",
+          "firstline": "君不見黃河之水天上來",
           "poemindex": 3
         },
         {
-          "id": 59288,
+          "id": 11820,
           "uid": "poem-22-4",
           "title": "行路難",
           "titledesc": "",
+          "firstline": "金樽清酒斗十千",
           "poemindex": 4
         },
         {
-          "id": 59289,
+          "id": 11821,
           "uid": "poem-22-5",
           "title": "長相思",
           "titledesc": "",
+          "firstline": "長相思在長",
           "poemindex": 5
         },
         {
-          "id": 59290,
+          "id": 11822,
           "uid": "poem-22-6",
           "title": "長相思",
           "titledesc": "",
+          "firstline": "日色已盡花含煙",
           "poemindex": 6
         },
         {
-          "id": 59291,
+          "id": 11823,
           "uid": "poem-22-7",
           "title": "春日行",
           "titledesc": "",
+          "firstline": "𣸧宫髙樓入紫清金作蛟龍盤繡楹佳人當窗弄白…",
           "poemindex": 7
         },
         {
-          "id": 59292,
+          "id": 11824,
           "uid": "poem-22-8",
           "title": "前有一樽酒行",
           "titledesc": "",
+          "firstline": "春風東來忽相過",
           "poemindex": 8
         },
         {
-          "id": 59293,
+          "id": 11825,
           "uid": "poem-22-9",
           "title": "夜坐吟",
           "titledesc": "",
+          "firstline": "冬夜夜寒覺夜長",
           "poemindex": 9
         },
         {
-          "id": 59294,
+          "id": 11826,
           "uid": "poem-22-10",
           "title": "獨漉篇",
           "titledesc": "",
+          "firstline": "獨漉水中泥",
           "poemindex": 10
         },
         {
-          "id": 59295,
+          "id": 11827,
           "uid": "poem-22-11",
           "title": "陽春歌",
           "titledesc": "",
+          "firstline": "長安白日照春空綠楊結煙垂褭風披香殿前花始…",
           "poemindex": 11
         },
         {
-          "id": 59296,
+          "id": 11828,
           "uid": "poem-22-12",
           "title": "楊叛兒",
           "titledesc": "",
+          "firstline": "君歌楊叛兒",
           "poemindex": 12
         },
         {
-          "id": 59297,
+          "id": 11829,
           "uid": "poem-22-13",
           "title": "幽澗泉",
           "titledesc": "",
+          "firstline": "拂彼白石彈我素琴幽澗愀兮流泉𣸧善手眀徽髙…",
           "poemindex": 13
         },
         {
-          "id": 59298,
+          "id": 11830,
           "uid": "poem-22-14",
           "title": "王昭君",
           "titledesc": "",
+          "firstline": "漢家秦地月",
           "poemindex": 14
         },
         {
-          "id": 59299,
+          "id": 11831,
           "uid": "poem-22-15",
           "title": "中山孺子妾歌",
           "titledesc": "",
+          "firstline": "中山孺子妾特以色見珍雖然不如延年妹亦是當…",
           "poemindex": 15
         },
         {
-          "id": 59300,
+          "id": 11832,
           "uid": "poem-22-16",
           "title": "久別離",
           "titledesc": "",
+          "firstline": "別來幾春未還家",
           "poemindex": 16
         },
         {
-          "id": 59301,
+          "id": 11833,
           "uid": "poem-22-17",
           "title": "白頭吟",
           "titledesc": "",
+          "firstline": "錦水東北流波蕩",
           "poemindex": 17
         },
         {
-          "id": 59302,
+          "id": 11834,
           "uid": "poem-22-18",
           "title": "採蓮曲",
           "titledesc": "",
+          "firstline": "若耶溪傍採蓮女",
           "poemindex": 18
         },
         {
-          "id": 59303,
+          "id": 11835,
           "uid": "poem-22-19",
           "title": "白紵辭",
           "titledesc": "",
+          "firstline": "揚清歌發皓",
           "poemindex": 19
         },
         {
-          "id": 59304,
+          "id": 11836,
           "uid": "poem-22-20",
           "title": "白紵辭",
           "titledesc": "",
+          "firstline": "月寒天清夜",
           "poemindex": 20
         },
         {
-          "id": 59305,
+          "id": 11837,
           "uid": "poem-22-21",
           "title": "白紵辭",
           "titledesc": "",
+          "firstline": "吳刀剪綵縫舞衣",
           "poemindex": 21
         },
         {
-          "id": 59306,
+          "id": 11838,
           "uid": "poem-22-22",
           "title": "擣衣篇",
           "titledesc": "",
+          "firstline": "閨裏佳人年十餘",
           "poemindex": 22
         },
         {
-          "id": 59307,
+          "id": 11839,
           "uid": "poem-22-23",
           "title": "襄陽歌",
           "titledesc": "",
+          "firstline": "落日欲没峴山西",
           "poemindex": 23
         },
         {
-          "id": 59308,
+          "id": 11840,
           "uid": "poem-22-24",
           "title": "江上吟",
           "titledesc": "",
+          "firstline": "木蘭之枻沙棠舟",
           "poemindex": 24
         },
         {
-          "id": 59309,
+          "id": 11841,
           "uid": "poem-22-25",
           "title": "江上吟",
           "titledesc": "",
+          "firstline": "東風已綠瀛洲草",
           "poemindex": 25
         },
         {
-          "id": 59310,
+          "id": 11842,
           "uid": "poem-22-26",
           "title": "玉壺吟",
           "titledesc": "",
+          "firstline": "烈士擊玉壺",
           "poemindex": 26
         },
         {
-          "id": 59311,
+          "id": 11843,
           "uid": "poem-22-27",
           "title": "西嶽雲臺歌送丹丘子",
           "titledesc": "",
+          "firstline": "西嶽崢嶸何壯哉",
           "poemindex": 27
         },
         {
-          "id": 59312,
+          "id": 11844,
           "uid": "poem-22-28",
           "title": "扶風豪士歌",
           "titledesc": "",
+          "firstline": "洛陽三月飛胡沙",
           "poemindex": 28
         },
         {
-          "id": 59313,
+          "id": 11845,
           "uid": "poem-22-29",
           "title": "梁園吟",
           "titledesc": "",
+          "firstline": "我浮黃河去",
           "poemindex": 29
         },
         {
-          "id": 59314,
+          "id": 11846,
           "uid": "poem-22-30",
           "title": "鳴臯歌送岑徴君",
           "titledesc": "",
+          "firstline": "若有人兮思鳴臯",
           "poemindex": 30
         },
         {
-          "id": 59315,
+          "id": 11847,
           "uid": "poem-22-31",
           "title": "橫江詞",
           "titledesc": "",
+          "firstline": "人言橫江好儂道橫江惡一風三日吹倒山白浪髙…",
           "poemindex": 31
         },
         {
-          "id": 59316,
+          "id": 11848,
           "uid": "poem-22-32",
           "title": "金陵城西樓月下吟",
           "titledesc": "",
+          "firstline": "金陵夜寂涼風發",
           "poemindex": 32
         },
         {
-          "id": 59317,
+          "id": 11849,
           "uid": "poem-22-33",
           "title": "白雲歌送劉十六歸山",
           "titledesc": "",
+          "firstline": "楚山秦山多白雲",
           "poemindex": 33
         },
         {
-          "id": 59318,
+          "id": 11850,
           "uid": "poem-22-34",
           "title": "懷仙歌",
           "titledesc": "",
+          "firstline": "一鶴東飛過滄海",
           "poemindex": 34
         },
         {
-          "id": 59319,
+          "id": 11851,
           "uid": "poem-22-35",
           "title": "酬殷眀佐見贈五雲裘歌",
           "titledesc": "",
+          "firstline": "我吟謝朓詩上語",
           "poemindex": 35
         },
         {
-          "id": 59320,
+          "id": 11852,
           "uid": "poem-22-36",
           "title": "贈裴十四",
           "titledesc": "",
+          "firstline": "朝見裴叔則",
           "poemindex": 36
         },
         {
-          "id": 59321,
+          "id": 11853,
           "uid": "poem-22-37",
           "title": "醉後贈從甥髙鎭",
           "titledesc": "",
+          "firstline": "馬上相逢揖馬鞭",
           "poemindex": 37
         },
         {
-          "id": 59322,
+          "id": 11854,
           "uid": "poem-22-38",
           "title": "贈漢陽輔錄事",
           "titledesc": "",
+          "firstline": "鸚鵡洲橫漢陽渡",
           "poemindex": 38
         },
         {
-          "id": 59323,
+          "id": 11855,
           "uid": "poem-22-39",
           "title": "江夏贈韋南陵氷",
           "titledesc": "",
+          "firstline": "胡驕馬驚沙塵起",
           "poemindex": 39
         },
         {
-          "id": 59324,
+          "id": 11856,
           "uid": "poem-22-40",
           "title": "對雪醉後贈王歷陽",
           "titledesc": "",
+          "firstline": "有身莫犯飛龍鱗",
           "poemindex": 40
         },
         {
-          "id": 59325,
+          "id": 11857,
           "uid": "poem-22-41",
           "title": "春日獨坐寄鄭眀府",
           "titledesc": "",
+          "firstline": "燕麥青青遊子悲",
           "poemindex": 41
         },
         {
-          "id": 59326,
+          "id": 11858,
           "uid": "poem-22-42",
           "title": "寄王屋山人孟大融",
           "titledesc": "",
+          "firstline": "我昔東海上",
           "poemindex": 42
         },
         {
-          "id": 59327,
+          "id": 11859,
           "uid": "poem-22-43",
           "title": "憶舊遊寄譙郡元參軍",
           "titledesc": "",
+          "firstline": "憶昔洛陽董糟丘",
           "poemindex": 43
         },
         {
-          "id": 59328,
+          "id": 11860,
           "uid": "poem-22-44",
           "title": "廬山謡寄盧侍御虛舟",
           "titledesc": "",
+          "firstline": "我本楚狂人",
           "poemindex": 44
         },
         {
-          "id": 59329,
+          "id": 11861,
           "uid": "poem-22-45",
           "title": "自漢陽病酒歸寄王明府",
           "titledesc": "",
+          "firstline": "去歳左遷夜",
           "poemindex": 45
         },
         {
-          "id": 59330,
+          "id": 11862,
           "uid": "poem-22-46",
           "title": "早春寄王漢陽",
           "titledesc": "",
+          "firstline": "聞道春還未相識",
           "poemindex": 46
         },
         {
-          "id": 59331,
+          "id": 11863,
           "uid": "poem-22-47",
           "title": "夢遊天姥吟留別",
           "titledesc": "",
+          "firstline": "海客談瀛洲",
           "poemindex": 47
         },
         {
-          "id": 59332,
+          "id": 11864,
           "uid": "poem-22-48",
           "title": "金陵酒肆留別",
           "titledesc": "",
+          "firstline": "風吹柳花滿店香",
           "poemindex": 48
         },
         {
-          "id": 59333,
+          "id": 11865,
           "uid": "poem-22-49",
           "title": "南陵別兒童入京",
           "titledesc": "",
+          "firstline": "白酒新熟山中歸",
           "poemindex": 49
         },
         {
-          "id": 59334,
+          "id": 11866,
           "uid": "poem-22-50",
           "title": "魯郡堯祠送竇眀府薄華還西京〈時久病初起作〉",
           "titledesc": "",
+          "firstline": "朝筞犂眉騧舉鞭力不堪強扶愁疾向何䖏角巾微…",
           "poemindex": 50
         },
         {
-          "id": 59335,
+          "id": 11867,
           "uid": "poem-22-51",
           "title": "單父東樓秋夜送族弟沈之秦",
           "titledesc": "",
+          "firstline": "爾從咸陽來",
           "poemindex": 51
         },
         {
-          "id": 59336,
+          "id": 11868,
           "uid": "poem-22-52",
           "title": "送羽林陶將軍",
           "titledesc": "",
+          "firstline": "將軍出使擁樓船",
           "poemindex": 52
         },
         {
-          "id": 59337,
+          "id": 11869,
           "uid": "poem-22-53",
           "title": "同王昌齡送族弟襄歸桂陽",
           "titledesc": "",
+          "firstline": "爾家何在瀟湘川",
           "poemindex": 53
         },
         {
-          "id": 59338,
+          "id": 11870,
           "uid": "poem-22-54",
           "title": "送蕭三十一之魯中兼問稚子伯禽",
           "titledesc": "",
+          "firstline": "六月南風吹白沙",
           "poemindex": 54
         },
         {
-          "id": 59339,
+          "id": 11871,
           "uid": "poem-22-55",
           "title": "宣州謝朓樓餞別校書叔雲",
           "titledesc": "",
+          "firstline": "棄我去者昨日之日不可留",
           "poemindex": 55
         },
         {
-          "id": 59340,
+          "id": 11872,
           "uid": "poem-22-56",
           "title": "酬中都吏㩦斗酒雙魚於逆旅見贈",
           "titledesc": "",
+          "firstline": "魯酒若琥珀",
           "poemindex": 56
         },
         {
-          "id": 59341,
+          "id": 11873,
           "uid": "poem-22-57",
           "title": "醉後荅丁十八以詩譏余搥碎黃鶴樓",
           "titledesc": "",
+          "firstline": "黄鶴髙樓已搥碎",
           "poemindex": 57
         },
         {
-          "id": 59342,
+          "id": 11874,
           "uid": "poem-22-58",
           "title": "㩦妓登梁王棲霞山孟氏桃園中",
           "titledesc": "",
+          "firstline": "碧草已滿地",
           "poemindex": 58
         },
         {
-          "id": 59343,
+          "id": 11875,
           "uid": "poem-22-59",
           "title": "把酒問月",
           "titledesc": "",
+          "firstline": "青天有月來幾時",
           "poemindex": 59
         },
         {
-          "id": 59344,
+          "id": 11876,
           "uid": "poem-22-60",
           "title": "三五七言",
           "titledesc": "",
+          "firstline": "秋風清秋月",
           "poemindex": 60
         },
         {
-          "id": 59345,
+          "id": 11877,
           "uid": "poem-22-61",
           "title": "寄逺",
           "titledesc": "",
+          "firstline": "憶昨東園桃李紅碧枝",
           "poemindex": 61
         },
         {
-          "id": 59346,
+          "id": 11878,
           "uid": "poem-22-62",
           "title": "寄逺",
           "titledesc": "",
+          "firstline": "美人在時花滿堂",
           "poemindex": 62
         },
         {
-          "id": 59347,
+          "id": 11879,
           "uid": "poem-22-63",
           "title": "寄逺",
           "titledesc": "",
+          "firstline": "愛君芙容嬋姢之",
           "poemindex": 63
         },
         {
-          "id": 59348,
+          "id": 11880,
           "uid": "poem-22-64",
           "title": "對酒",
           "titledesc": "",
+          "firstline": "蒲萄酒金叵羅吳姬十五細馬䭾青黛畫眉紅錦靴…",
           "poemindex": 64
         },
         {
-          "id": 59349,
+          "id": 11881,
           "uid": "poem-22-65",
           "title": "怨情",
           "titledesc": "",
+          "firstline": "新人如花雖可寵",
           "poemindex": 65
         },
         {
-          "id": 59350,
+          "id": 11882,
           "uid": "poem-22-66",
           "title": "思邊",
           "titledesc": "",
+          "firstline": "去年何時君別妾",
           "poemindex": 66
         },
         {
-          "id": 59351,
+          "id": 11883,
           "uid": "poem-22-67",
           "title": "示金陵子",
           "titledesc": "",
+          "firstline": "金陵城東誰家子",
           "poemindex": 67
         }
       ]

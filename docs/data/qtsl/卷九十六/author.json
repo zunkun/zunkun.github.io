@@ -1,203 +1,232 @@
 {
   "張蠙": {
     "author": "張蠙",
-    "authordesc": "蠙字象文清河人初與許棠張喬齊名登乾寧進士第為校書郎櫟陽尉犀浦令王建開國拜膳部員外郎後為金堂令王衍與徐后遊大慈寺見壁間書牆頭細雨埀纎草水面回風聚落花愛之問知蠙句給札令以詩進蠙以二百首獻衍頗重之將召為知制誥宋光嗣以其輕傲止之僅賜白金而罷蠙生而穎秀幼能為詩作登單于臺有白日地中出黄河天外來之句為世所稱\n徐獻忠曰蠙詩稍通格調力去補衲之𡚁遂不復用事然天才本少英㫖未奇至於寫物象情乃多肖似",
+    "authordesc": "蠙，字象文，清河人。初與許棠、張喬齊名，登乾寧進士第，為校書郎、櫟陽尉、犀浦令。王建開國，拜膳部員外郎，後為金堂令。王衍與徐后遊大慈寺，見壁間書“牆頭細雨埀纎草，水面回風聚落花”，愛之，問知蠙句，給札令以詩進。蠙以二百首獻，衍頗重之，將召為知制誥。宋光嗣以其輕傲止之，僅賜白金而罷。蠙生而穎秀，幼能為詩，作《登單于臺》有“白日地中出，黃河天外來”之句，為世所稱。\n徐獻忠曰：“蠙詩稍通格調，力去補衲之弊，遂不復用事。然天才本少，英旨未奇，至於寫物象情，乃多肖似。”",
+    "period": "晚唐",
     "charstyleMap": {
       "近體詩": [
         {
-          "id": 66287,
+          "id": 18839,
           "uid": "poem-96-1",
           "title": "過蕭關",
           "titledesc": "",
+          "firstline": "出得蕭關北",
           "poemindex": 1
         },
         {
-          "id": 66288,
+          "id": 18840,
           "uid": "poem-96-2",
           "title": "登單于臺",
           "titledesc": "",
+          "firstline": "邊兵春盡廻",
           "poemindex": 2
         },
         {
-          "id": 66289,
+          "id": 18841,
           "uid": "poem-96-3",
           "title": "和崔監丞春遊鄭僕射東園",
           "titledesc": "",
+          "firstline": "春興隨花盡",
           "poemindex": 3
         },
         {
-          "id": 66290,
+          "id": 18842,
           "uid": "poem-96-4",
           "title": "宿山驛",
           "titledesc": "",
+          "firstline": "驛在千峰裡",
           "poemindex": 4
         },
         {
-          "id": 66291,
+          "id": 18843,
           "uid": "poem-96-5",
           "title": "雲朔逢山友",
           "titledesc": "",
+          "firstline": "㑹面却生疑",
           "poemindex": 5
         },
         {
-          "id": 66292,
+          "id": 18844,
           "uid": "poem-96-6",
           "title": "邊將",
           "titledesc": "",
+          "firstline": "歴戰燕然北",
           "poemindex": 6
         },
         {
-          "id": 66293,
+          "id": 18845,
           "uid": "poem-96-7",
           "title": "邊將",
           "titledesc": "",
+          "firstline": "按劍立城樓",
           "poemindex": 7
         },
         {
-          "id": 66294,
+          "id": 18846,
           "uid": "poem-96-8",
           "title": "贈聞一上人",
           "titledesc": "",
+          "firstline": "見面雖年少",
           "poemindex": 8
         },
         {
-          "id": 66295,
+          "id": 18847,
           "uid": "poem-96-9",
           "title": "贈道者",
           "titledesc": "",
+          "firstline": "得道疑人識",
           "poemindex": 9
         },
         {
-          "id": 66296,
+          "id": 18848,
           "uid": "poem-96-10",
           "title": "寄友人",
           "titledesc": "",
+          "firstline": "戀道欲何如",
           "poemindex": 10
         },
         {
-          "id": 66297,
+          "id": 18849,
           "uid": "poem-96-11",
           "title": "寄太白禪師",
           "titledesc": "",
+          "firstline": "何年萬仞頂",
           "poemindex": 11
         },
         {
-          "id": 66298,
+          "id": 18850,
           "uid": "poem-96-12",
           "title": "送縉雲尉",
           "titledesc": "",
+          "firstline": "釋褐從仙尉",
           "poemindex": 12
         },
         {
-          "id": 66299,
+          "id": 18851,
           "uid": "poem-96-13",
           "title": "和友人送趙能卿東歸",
           "titledesc": "",
+          "firstline": "一第時難得",
           "poemindex": 13
         },
         {
-          "id": 66300,
+          "id": 18852,
           "uid": "poem-96-14",
           "title": "送友人歸武陵",
           "titledesc": "",
+          "firstline": "聞近桃源住",
           "poemindex": 14
         },
         {
-          "id": 66301,
+          "id": 18853,
           "uid": "poem-96-15",
           "title": "弔孟浩然",
           "titledesc": "",
+          "firstline": "每每撨家説",
           "poemindex": 15
         },
         {
-          "id": 66302,
+          "id": 18854,
           "uid": "poem-96-16",
           "title": "送南海僧遊蜀",
           "titledesc": "",
+          "firstline": "真修絶故鄉",
           "poemindex": 16
         },
         {
-          "id": 66303,
+          "id": 18855,
           "uid": "poem-96-17",
           "title": "和友人許棠題宣平里古藤",
           "titledesc": "",
+          "firstline": "欲結千年茂",
           "poemindex": 17
         },
         {
-          "id": 66304,
+          "id": 18856,
           "uid": "poem-96-18",
           "title": "長安春望",
           "titledesc": "",
+          "firstline": "明時不敢卧烟霞",
           "poemindex": 18
         },
         {
-          "id": 66305,
+          "id": 18857,
           "uid": "poem-96-19",
           "title": "言懷",
           "titledesc": "",
+          "firstline": "十上升沈覺自非",
           "poemindex": 19
         },
         {
-          "id": 66306,
+          "id": 18858,
           "uid": "poem-96-20",
           "title": "夏日題老將林亭",
           "titledesc": "",
+          "firstline": "百戰功成翻愛靜",
           "poemindex": 20
         },
         {
-          "id": 66307,
+          "id": 18859,
           "uid": "poem-96-21",
           "title": "宴駙馬宅",
           "titledesc": "",
+          "firstline": "牙香禁樂鎮相攜",
           "poemindex": 21
         },
         {
-          "id": 66308,
+          "id": 18860,
           "uid": "poem-96-22",
           "title": "錢塘夜宴留別郡守",
           "titledesc": "",
+          "firstline": "四方騷動一州安",
           "poemindex": 22
         },
         {
-          "id": 66309,
+          "id": 18861,
           "uid": "poem-96-23",
           "title": "贈李司徒",
           "titledesc": "",
+          "firstline": "承家拓定隴關西",
           "poemindex": 23
         },
         {
-          "id": 66310,
+          "id": 18862,
           "uid": "poem-96-24",
           "title": "贈九江太守",
           "titledesc": "",
+          "firstline": "江頭蹔駐木蘭船",
           "poemindex": 24
         },
         {
-          "id": 66311,
+          "id": 18863,
           "uid": "poem-96-25",
           "title": "逢道者",
           "titledesc": "",
+          "firstline": "縱意出山無逺近",
           "poemindex": 25
         },
         {
-          "id": 66312,
+          "id": 18864,
           "uid": "poem-96-26",
           "title": "贈段逸人",
           "titledesc": "",
+          "firstline": "長笻自擔藥兼琴",
           "poemindex": 26
         },
         {
-          "id": 66313,
+          "id": 18865,
           "uid": "poem-96-27",
           "title": "別鄭仁表",
           "titledesc": "",
+          "firstline": "春來醉別鏡湖邊",
           "poemindex": 27
         },
         {
-          "id": 66314,
+          "id": 18866,
           "uid": "poem-96-28",
           "title": "青塚",
           "titledesc": "",
+          "firstline": "傾國可能勝効國",
           "poemindex": 28
         }
       ]
@@ -205,21 +234,24 @@
   },
   "歐陽烱": {
     "author": "歐陽烱",
-    "authordesc": "烱益州華陽人少事王衍為中書舍人孟蜀廣政中拜翰林學士歴門下侍郎平章事後從㫤歸宋性坦率守儉素好為歌詩嘗擬白氏諷諫五十篇獻㫤㫤嘉賞之",
+    "authordesc": "烱，益州華陽人。少事王衍，為中書舍人。孟蜀廣政中，拜翰林學士，歴門下侍郎、平章事。後從㫤歸宋，性坦率，守儉素，好為歌詩。嘗擬白氏諷諫五十篇獻㫤，㫤嘉賞之。",
+    "period": "晚唐",
     "charstyleMap": {
       "古體詩": [
         {
-          "id": 66315,
+          "id": 18867,
           "uid": "poem-96-29",
           "title": "貫休應夢羅漢畫歌",
           "titledesc": "",
+          "firstline": "西嶽髙僧名貫休孤情峭拔凌清秋天教水墨畫羅…",
           "poemindex": 29
         },
         {
-          "id": 66316,
+          "id": 18868,
           "uid": "poem-96-30",
           "title": "題景煥畫應天寺壁天王歌",
           "titledesc": "",
+          "firstline": "錦城東北黄金地故跡何人興此寺白眉長老重名…",
           "poemindex": 30
         }
       ]
@@ -227,126 +259,144 @@
   },
   "李中": {
     "author": "李中",
-    "authordesc": "中字有中九江人仕南唐登仕郎守新淦縣令",
+    "authordesc": "中，字有中，九江人，仕南唐，登仕郎，守新淦縣令。",
+    "period": "晚唐",
     "charstyleMap": {
       "近體詩": [
         {
-          "id": 66317,
+          "id": 18869,
           "uid": "poem-96-31",
           "title": "經古寺",
           "titledesc": "",
+          "firstline": "殿宇半隳摧",
           "poemindex": 31
         },
         {
-          "id": 66318,
+          "id": 18870,
           "uid": "poem-96-32",
           "title": "得故人消息",
           "titledesc": "",
+          "firstline": "多難分離久",
           "poemindex": 32
         },
         {
-          "id": 66319,
+          "id": 18871,
           "uid": "poem-96-33",
           "title": "寄劉鈞秀才",
           "titledesc": "",
+          "firstline": "掩户當春晝",
           "poemindex": 33
         },
         {
-          "id": 66320,
+          "id": 18872,
           "uid": "poem-96-34",
           "title": "寄廬山白大師",
           "titledesc": "",
+          "firstline": "長憶尋師處",
           "poemindex": 34
         },
         {
-          "id": 66321,
+          "id": 18873,
           "uid": "poem-96-35",
           "title": "江邊吟",
           "titledesc": "",
+          "firstline": "風暖汀洲吟興生",
           "poemindex": 35
         },
         {
-          "id": 66322,
+          "id": 18874,
           "uid": "poem-96-36",
           "title": "海上從事秋日書懷",
           "titledesc": "",
+          "firstline": "悠悠旅宦役塵埃",
           "poemindex": 36
         },
         {
-          "id": 66323,
+          "id": 18875,
           "uid": "poem-96-37",
           "title": "思九江舊居",
           "titledesc": "",
+          "firstline": "結茅曾在碧江隈",
           "poemindex": 37
         },
         {
-          "id": 66324,
+          "id": 18876,
           "uid": "poem-96-38",
           "title": "思九江舊居",
           "titledesc": "",
+          "firstline": "門前烟水似瀟湘",
           "poemindex": 38
         },
         {
-          "id": 66325,
+          "id": 18877,
           "uid": "poem-96-39",
           "title": "思九江舊居",
           "titledesc": "",
+          "firstline": "無機終日狎沙鷗",
           "poemindex": 39
         },
         {
-          "id": 66326,
+          "id": 18878,
           "uid": "poem-96-40",
           "title": "寄左偃",
           "titledesc": "",
+          "firstline": "蕭條陋巷緑苔侵",
           "poemindex": 40
         },
         {
-          "id": 66327,
+          "id": 18879,
           "uid": "poem-96-41",
           "title": "竹",
           "titledesc": "",
+          "firstline": "森森移得自山莊",
           "poemindex": 41
         },
         {
-          "id": 66328,
+          "id": 18880,
           "uid": "poem-96-42",
           "title": "和潯陽宰感舊",
           "titledesc": "",
+          "firstline": "追感古今情不巳",
           "poemindex": 42
         },
         {
-          "id": 66329,
+          "id": 18881,
           "uid": "poem-96-43",
           "title": "和潯陽宰感舊",
           "titledesc": "",
+          "firstline": "潯陽物景真難及",
           "poemindex": 43
         },
         {
-          "id": 66330,
+          "id": 18882,
           "uid": "poem-96-44",
           "title": "思朐陽春遊感舊寄柴司徒",
           "titledesc": "",
+          "firstline": "南陌風和舞蝶狂",
           "poemindex": 44
         },
         {
-          "id": 66331,
+          "id": 18883,
           "uid": "poem-96-45",
           "title": "思朐陽春遊感舊寄柴司徒",
           "titledesc": "",
+          "firstline": "春郊飲散暮烟收",
           "poemindex": 45
         },
         {
-          "id": 66332,
+          "id": 18884,
           "uid": "poem-96-46",
           "title": "柳",
           "titledesc": "",
+          "firstline": "春來無樹不青青",
           "poemindex": 46
         },
         {
-          "id": 66333,
+          "id": 18885,
           "uid": "poem-96-47",
           "title": "子規",
           "titledesc": "",
+          "firstline": "暮春滴血一聲聲",
           "poemindex": 47
         }
       ]
@@ -354,42 +404,48 @@
   },
   "牛嶠": {
     "author": "牛嶠",
-    "authordesc": "嶠字松卿一字延峰僧孺之孫博學有文以歌詩著名乾符五年第進士歴遺補尚書郎王建鎮蜀辟判官及僭位為給事中",
+    "authordesc": "嶠，字松卿，一字延峰，僧孺之孫。博學有文，以歌詩著名。乾符五年第進士，歴遺補、尚書郎。王建鎮蜀，辟判官，及僭位，為給事中。",
+    "period": "晚唐",
     "charstyleMap": {
       "近體詩": [
         {
-          "id": 66334,
+          "id": 18886,
           "uid": "poem-96-48",
           "title": "楊柳枝",
           "titledesc": "",
+          "firstline": "解凍風來陌上青",
           "poemindex": 48
         },
         {
-          "id": 66335,
+          "id": 18887,
           "uid": "poem-96-49",
           "title": "楊柳枝",
           "titledesc": "",
+          "firstline": "吳王宫裏色偏深",
           "poemindex": 49
         },
         {
-          "id": 66336,
+          "id": 18888,
           "uid": "poem-96-50",
           "title": "楊柳枝",
           "titledesc": "",
+          "firstline": "橋北橋南千萬條",
           "poemindex": 50
         },
         {
-          "id": 66337,
+          "id": 18889,
           "uid": "poem-96-51",
           "title": "楊柳枝",
           "titledesc": "",
+          "firstline": "狂雪隨風撲馬飛",
           "poemindex": 51
         },
         {
-          "id": 66338,
+          "id": 18890,
           "uid": "poem-96-52",
           "title": "楊柳枝",
           "titledesc": "",
+          "firstline": "褭翠籠烟拂暖波",
           "poemindex": 52
         }
       ]

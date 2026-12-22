@@ -20,10 +20,13 @@
         </tr>
       </tbody>
     </table>
+    <BackTop />
   </div>
 </template>
 
 <script setup>
+import BackTop from './BackTop.vue';
+
 const props = defineProps({
   list: Array,
 });

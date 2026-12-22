@@ -1,861 +1,984 @@
 {
   "白居易": {
     "author": "白居易",
-    "authordesc": "",
+    "authordesc": "白居易，字樂天，其先蓋太原人，後徙下邽。居易敏悟絶人，工文章。未冠，謁顧況。況，吳人，恃才少所推可，覩姓名熟視曰：“長安米貴，居大不易。”及讀其芳草詩，至“野火燒不盡，春風吹又生”，嘆曰：“吾謂斯文遂絶，今復得子矣！”貞元中，擢進士、拔萃皆中，補校書郎。元和元年，對制䇿乙等，調盩厔尉，為集賢校理。月中，召入翰林為學士，遷左拾遺。歳滿當遷，帝以資淺，且家素貧，聽自擇官。居易請如姜公輔，以學士兼京兆户曹參軍，以便養，詔可。明年，以母䘮解，還拜左賛善大夫。是時盗殺武元衡，京兆震擾，居易首上疏，請亟捕賊，刷朝廷恥，以必得為期。宰相嫌其出位，不悦。俄有言居易母墮井死，而居易賦新井篇，言浮華無實行，不可用，出為州刺史。中書舍人王涯上言不宜治郡，追貶江州司馬。既失志，能順適所遇，託浮屠生死說，若忘形骸者。久之，徙忠州刺史，入為司門貟外郎，以主客郎中知制誥，俄轉中書舍人。匄外遷，為杭州刺史。久之，以太子左庶子分司東都，復拜蘇州刺史，病免。文宗立，以秘書監召，遷刑部侍郎，封晉陽縣男。太和初，二李黨事興，險利乗之，更相奪移，進退毁譽，若旦暮然。楊虞卿與居易姻家，而善李宗閔，居易惡緣黨人升，乃移病還東都，除太子賔客分司。開成初，起為同州刺史，不拜，改太子少傅，進馮翊縣侯。會昌初，以刑部尚書致仕。六年卒，年七十五，贈尚書右僕射。宣宗以詩吊之，遺命薄塟，毋請謚。與弟行簡、從祖弟敏中友愛。東都所居履道里，疏沼種樹，搆石樓香山，鑿八節灘，自號醉吟先生，為之傳。暮節惑浮屠道尤甚，至經月不食葷，稱香山居士。嘗與胡杲等燕集，皆髙年不事者，人慕之，繪為九老圖。居易於文章精切，然最工詩，頗以規諷得失。及其多，更下偶俗好，至數千篇。當時士人爭傳，雞林行賈售其國相，率篇易一金，其偽者相輒能辨之。初與元稹酬詠，故號元白；稹卒，又與劉禹錫齊名，號劉白。其始生七月能展書，姆指之無兩字，雖試百數不差；九歳暗識聲律。其篤於文章，蓋天稟然。敏中為相，請諡，有司曰文。後履道第卒為佛寺，東都、江州民為立祠焉。\n\n元稹《長慶集叙》云：“揚越間多作書模勒樂天及余雜詩，賣於市肆之中。”又云：“余嘗於平水市中，見邨校諸童競習詩，召而問之，皆對曰：‘先生教我樂天、微之詩。’固亦不知余之為微之也。”\n\n居易與元稹書云：“聞親友間說禮吏部舉選人，多以僕私試賦判傳為凖的，其餘詩句徃徃在人口中。及再來長安，又聞有軍使髙霞寓者，欲聘倡妓，妓大誇曰：‘我誦得白學士《長恨歌》，豈同他妓哉？’由是増價。又足下書云：‘到通州日，見江館柱間有題僕詩者，復何人哉？’又昨過漢南日，適遇主人集衆樂娱，他賔諸妓見僕來，指而相顧曰：‘此是《秦中吟》《長恨歌》主耳。’自長安抵江西三四千里，凡鄉校、佛寺、送旅行舟之中，徃徃有題僕詩者；士庶、僧徒、孀婦、處女之口，每毎有詠僕詩者。此誠雕蟲之戲，不足為多，然今時俗所重，正在此耳。”\n\n《通攷》晁氏云：“居易在杭州，自類詩稾，分諷諭、閒適、感傷、雜律四類，前集五十卷，後集二十卷。”\n\n《墨客揮犀》云：“樂天毎作詩，令一老嫗解之，問曰：‘解否？’嫗曰：‘解。’則錄之；不解，則不復集。故唐末之弊，至俚。”\n\n《全唐詩話》云：“樂天不為賛皇公所喜，毎寄文章，李緘之一筐，未嘗開。劉夢得㦯請之，曰：‘見詞則迴吾心矣。’”",
+    "period": "中唐",
     "charstyleMap": {
       "近體詩": [
         {
-          "id": 63255,
+          "id": 15575,
           "uid": "poem-63-1",
           "title": "社日關路作",
           "titledesc": "",
+          "firstline": "晩景函關路",
           "poemindex": 1
         },
         {
-          "id": 63256,
+          "id": 15576,
           "uid": "poem-63-2",
           "title": "賦得古原草送别",
           "titledesc": "",
+          "firstline": "離離原上草",
           "poemindex": 2
         },
         {
-          "id": 63257,
+          "id": 15577,
           "uid": "poem-63-3",
           "title": "旅次景空寺宿幽上人院",
           "titledesc": "",
+          "firstline": "不與人境接",
           "poemindex": 3
         },
         {
-          "id": 63258,
+          "id": 15578,
           "uid": "poem-63-4",
           "title": "秋暮郊居書懷",
           "titledesc": "",
+          "firstline": "郊居人事少",
           "poemindex": 4
         },
         {
-          "id": 63259,
+          "id": 15579,
           "uid": "poem-63-5",
           "title": "客中守嵗〈在栁家莊〉",
           "titledesc": "",
+          "firstline": "守歳樽無酒",
           "poemindex": 5
         },
         {
-          "id": 63260,
+          "id": 15580,
           "uid": "poem-63-6",
           "title": "涼夜有懷",
           "titledesc": "",
+          "firstline": "念别感時節",
           "poemindex": 6
         },
         {
-          "id": 63261,
+          "id": 15581,
           "uid": "poem-63-7",
           "title": "夜坐",
           "titledesc": "",
+          "firstline": "斜月入前楹",
           "poemindex": 7
         },
         {
-          "id": 63262,
+          "id": 15582,
           "uid": "poem-63-8",
           "title": "江夜舟行",
           "titledesc": "",
+          "firstline": "煙澹月濛濛",
           "poemindex": 8
         },
         {
-          "id": 63263,
+          "id": 15583,
           "uid": "poem-63-9",
           "title": "途中感秋",
           "titledesc": "",
+          "firstline": "節物行搖落",
           "poemindex": 9
         },
         {
-          "id": 63264,
+          "id": 15584,
           "uid": "poem-63-10",
           "title": "江樓偶宴贈同座",
           "titledesc": "",
+          "firstline": "南浦閒行罷",
           "poemindex": 10
         },
         {
-          "id": 63265,
+          "id": 15585,
           "uid": "poem-63-11",
           "title": "櫻桃花下歎白髪",
           "titledesc": "",
+          "firstline": "逐處花皆好",
           "poemindex": 11
         },
         {
-          "id": 63266,
+          "id": 15586,
           "uid": "poem-63-12",
           "title": "官舍閒題",
           "titledesc": "",
+          "firstline": "職散優閒地",
           "poemindex": 12
         },
         {
-          "id": 63267,
+          "id": 15587,
           "uid": "poem-63-13",
           "title": "清明送韋侍郎貶䖍州",
           "titledesc": "",
+          "firstline": "寂寞清明日",
           "poemindex": 13
         },
         {
-          "id": 63268,
+          "id": 15588,
           "uid": "poem-63-14",
           "title": "東亭閒望",
           "titledesc": "",
+          "firstline": "東亭盡日坐",
           "poemindex": 14
         },
         {
-          "id": 63269,
+          "id": 15589,
           "uid": "poem-63-15",
           "title": "中書夜直夢忠州",
           "titledesc": "",
+          "firstline": "閣下燈前夢",
           "poemindex": 15
         },
         {
-          "id": 63270,
+          "id": 15590,
           "uid": "poem-63-16",
           "title": "暮歸",
           "titledesc": "",
+          "firstline": "不覺百年半",
           "poemindex": 16
         },
         {
-          "id": 63271,
+          "id": 15591,
           "uid": "poem-63-17",
           "title": "久不見韓侍郎戲題四韻以寄之",
           "titledesc": "",
+          "firstline": "近來韓閣老",
           "poemindex": 17
         },
         {
-          "id": 63272,
+          "id": 15592,
           "uid": "poem-63-18",
           "title": "代人贈王貟外",
           "titledesc": "",
+          "firstline": "好在王貟外",
           "poemindex": 18
         },
         {
-          "id": 63273,
+          "id": 15593,
           "uid": "poem-63-19",
           "title": "玉真張觀主下小女冠阿容",
           "titledesc": "",
+          "firstline": "綽約小天仙",
           "poemindex": 19
         },
         {
-          "id": 63274,
+          "id": 15594,
           "uid": "poem-63-20",
           "title": "訪陳二",
           "titledesc": "",
+          "firstline": "曉垂朱綬帶",
           "poemindex": 20
         },
         {
-          "id": 63275,
+          "id": 15595,
           "uid": "poem-63-21",
           "title": "晚庭逐涼",
           "titledesc": "",
+          "firstline": "送客出門後",
           "poemindex": 21
         },
         {
-          "id": 63276,
+          "id": 15596,
           "uid": "poem-63-22",
           "title": "夜泊旅望",
           "titledesc": "",
+          "firstline": "少睡多愁客",
           "poemindex": 22
         },
         {
-          "id": 63277,
+          "id": 15597,
           "uid": "poem-63-23",
           "title": "郡樓夜晏留客",
           "titledesc": "",
+          "firstline": "北客來相訪",
           "poemindex": 23
         },
         {
-          "id": 63278,
+          "id": 15598,
           "uid": "poem-63-24",
           "title": "衰病",
           "titledesc": "",
+          "firstline": "老與病相仍",
           "poemindex": 24
         },
         {
-          "id": 63279,
+          "id": 15599,
           "uid": "poem-63-25",
           "title": "小嵗日對酒唫錢湖州所寄詩",
           "titledesc": "",
+          "firstline": "獨酌無多興",
           "poemindex": 25
         },
         {
-          "id": 63280,
+          "id": 15600,
           "uid": "poem-63-26",
           "title": "湖亭晚歸",
           "titledesc": "",
+          "firstline": "盡日湖亭卧",
           "poemindex": 26
         },
         {
-          "id": 63281,
+          "id": 15601,
           "uid": "poem-63-27",
           "title": "閒卧〈一作賈島詩〉",
           "titledesc": "",
+          "firstline": "盡日前軒卧",
           "poemindex": 27
         },
         {
-          "id": 63282,
+          "id": 15602,
           "uid": "poem-63-28",
           "title": "病中書事",
           "titledesc": "",
+          "firstline": "三載卧山城",
           "poemindex": 28
         },
         {
-          "id": 63283,
+          "id": 15603,
           "uid": "poem-63-29",
           "title": "臨池閒卧",
           "titledesc": "",
+          "firstline": "小竹圍庭匝",
           "poemindex": 29
         },
         {
-          "id": 63284,
+          "id": 15604,
           "uid": "poem-63-30",
           "title": "寄皇甫七",
           "titledesc": "",
+          "firstline": "孟夏愛吾廬",
           "poemindex": 30
         },
         {
-          "id": 63285,
+          "id": 15605,
           "uid": "poem-63-31",
           "title": "重詠",
           "titledesc": "",
+          "firstline": "日覺雙眸暗",
           "poemindex": 31
         },
         {
-          "id": 63286,
+          "id": 15606,
           "uid": "poem-63-32",
           "title": "武丘寺路〈去年重開寺路桃李蓮荷約種二千株〉",
           "titledesc": "",
+          "firstline": "自開山寺路",
           "poemindex": 32
         },
         {
-          "id": 63287,
+          "id": 15607,
           "uid": "poem-63-33",
           "title": "河亭晴望",
           "titledesc": "",
+          "firstline": "風轉雲頭斂",
           "poemindex": 33
         },
         {
-          "id": 63288,
+          "id": 15608,
           "uid": "poem-63-34",
           "title": "望亭驛酬别周判官",
           "titledesc": "",
+          "firstline": "何事出長洲",
           "poemindex": 34
         },
         {
-          "id": 63289,
+          "id": 15609,
           "uid": "poem-63-35",
           "title": "聴琵琶妓彈略略",
           "titledesc": "",
+          "firstline": "腕軟撥頭輕",
           "poemindex": 35
         },
         {
-          "id": 63290,
+          "id": 15610,
           "uid": "poem-63-36",
           "title": "閒出",
           "titledesc": "",
+          "firstline": "身外無羈束",
           "poemindex": 36
         },
         {
-          "id": 63291,
+          "id": 15611,
           "uid": "poem-63-37",
           "title": "宴散",
           "titledesc": "",
+          "firstline": "小宴追涼散",
           "poemindex": 37
         },
         {
-          "id": 63292,
+          "id": 15612,
           "uid": "poem-63-38",
           "title": "人定",
           "titledesc": "",
+          "firstline": "人定月朧明",
           "poemindex": 38
         },
         {
-          "id": 63293,
+          "id": 15613,
           "uid": "poem-63-39",
           "title": "賦得烏夜啼",
           "titledesc": "",
+          "firstline": "城上歸時晩",
           "poemindex": 39
         },
         {
-          "id": 63294,
+          "id": 15614,
           "uid": "poem-63-40",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 40
         },
         {
-          "id": 63295,
+          "id": 15615,
           "uid": "poem-63-41",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 41
         },
         {
-          "id": 63296,
+          "id": 15616,
           "uid": "poem-63-42",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 42
         },
         {
-          "id": 63297,
+          "id": 15617,
           "uid": "poem-63-43",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 43
         },
         {
-          "id": 63298,
+          "id": 15618,
           "uid": "poem-63-44",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 44
         },
         {
-          "id": 63299,
+          "id": 15619,
           "uid": "poem-63-45",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 45
         },
         {
-          "id": 63300,
+          "id": 15620,
           "uid": "poem-63-46",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 46
         },
         {
-          "id": 63301,
+          "id": 15621,
           "uid": "poem-63-47",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 47
         },
         {
-          "id": 63302,
+          "id": 15622,
           "uid": "poem-63-48",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 48
         },
         {
-          "id": 63303,
+          "id": 15623,
           "uid": "poem-63-49",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 49
         },
         {
-          "id": 63304,
+          "id": 15624,
           "uid": "poem-63-50",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 50
         },
         {
-          "id": 63305,
+          "id": 15625,
           "uid": "poem-63-51",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 51
         },
         {
-          "id": 63306,
+          "id": 15626,
           "uid": "poem-63-52",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 52
         },
         {
-          "id": 63307,
+          "id": 15627,
           "uid": "poem-63-53",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 53
         },
         {
-          "id": 63308,
+          "id": 15628,
           "uid": "poem-63-54",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 54
         },
         {
-          "id": 63309,
+          "id": 15629,
           "uid": "poem-63-55",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 55
         },
         {
-          "id": 63310,
+          "id": 15630,
           "uid": "poem-63-56",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 56
         },
         {
-          "id": 63311,
+          "id": 15631,
           "uid": "poem-63-57",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 57
         },
         {
-          "id": 63312,
+          "id": 15632,
           "uid": "poem-63-58",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 58
         },
         {
-          "id": 63313,
+          "id": 15633,
           "uid": "poem-63-59",
           "title": "和春深二十首",
           "titledesc": "",
+          "firstline": "何處春深好",
           "poemindex": 59
         },
         {
-          "id": 63314,
+          "id": 15634,
           "uid": "poem-63-60",
           "title": "憶夢得",
           "titledesc": "",
+          "firstline": "齒髪各蹉跎",
           "poemindex": 60
         },
         {
-          "id": 63315,
+          "id": 15635,
           "uid": "poem-63-61",
           "title": "何處難忘酒七首",
           "titledesc": "",
+          "firstline": "何處難忘酒",
           "poemindex": 61
         },
         {
-          "id": 63316,
+          "id": 15636,
           "uid": "poem-63-62",
           "title": "何處難忘酒七首",
           "titledesc": "",
+          "firstline": "何處難忘酒",
           "poemindex": 62
         },
         {
-          "id": 63317,
+          "id": 15637,
           "uid": "poem-63-63",
           "title": "何處難忘酒七首",
           "titledesc": "",
+          "firstline": "何處難忘酒",
           "poemindex": 63
         },
         {
-          "id": 63318,
+          "id": 15638,
           "uid": "poem-63-64",
           "title": "何處難忘酒七首",
           "titledesc": "",
+          "firstline": "何處難忘酒",
           "poemindex": 64
         },
         {
-          "id": 63319,
+          "id": 15639,
           "uid": "poem-63-65",
           "title": "何處難忘酒七首",
           "titledesc": "",
+          "firstline": "何處難忘酒",
           "poemindex": 65
         },
         {
-          "id": 63320,
+          "id": 15640,
           "uid": "poem-63-66",
           "title": "何處難忘酒七首",
           "titledesc": "",
+          "firstline": "何處難忘酒",
           "poemindex": 66
         },
         {
-          "id": 63321,
+          "id": 15641,
           "uid": "poem-63-67",
           "title": "何處難忘酒七首",
           "titledesc": "",
+          "firstline": "何處難忘酒",
           "poemindex": 67
         },
         {
-          "id": 63322,
+          "id": 15642,
           "uid": "poem-63-68",
           "title": "不如來飲酒七首",
           "titledesc": "",
+          "firstline": "莫隠深山去",
           "poemindex": 68
         },
         {
-          "id": 63323,
+          "id": 15643,
           "uid": "poem-63-69",
           "title": "不如來飲酒七首",
           "titledesc": "",
+          "firstline": "莫作農夫去",
           "poemindex": 69
         },
         {
-          "id": 63324,
+          "id": 15644,
           "uid": "poem-63-70",
           "title": "不如來飲酒七首",
           "titledesc": "",
+          "firstline": "莫作商人去",
           "poemindex": 70
         },
         {
-          "id": 63325,
+          "id": 15645,
           "uid": "poem-63-71",
           "title": "不如來飲酒七首",
           "titledesc": "",
+          "firstline": "莫事長征去",
           "poemindex": 71
         },
         {
-          "id": 63326,
+          "id": 15646,
           "uid": "poem-63-72",
           "title": "不如來飲酒七首",
           "titledesc": "",
+          "firstline": "莫學長生去",
           "poemindex": 72
         },
         {
-          "id": 63327,
+          "id": 15647,
           "uid": "poem-63-73",
           "title": "不如來飲酒七首",
           "titledesc": "",
+          "firstline": "莫上青雲去",
           "poemindex": 73
         },
         {
-          "id": 63328,
+          "id": 15648,
           "uid": "poem-63-74",
           "title": "不如來飲酒七首",
           "titledesc": "",
+          "firstline": "莫入紅塵去",
           "poemindex": 74
         },
         {
-          "id": 63329,
+          "id": 15649,
           "uid": "poem-63-75",
           "title": "即事",
           "titledesc": "",
+          "firstline": "見月連宵坐",
           "poemindex": 75
         },
         {
-          "id": 63330,
+          "id": 15650,
           "uid": "poem-63-76",
           "title": "西風",
           "titledesc": "",
+          "firstline": "西風來幾日",
           "poemindex": 76
         },
         {
-          "id": 63331,
+          "id": 15651,
           "uid": "poem-63-77",
           "title": "和夢得冬日晨興",
           "titledesc": "",
+          "firstline": "漏傳初五㸃",
           "poemindex": 77
         },
         {
-          "id": 63332,
+          "id": 15652,
           "uid": "poem-63-78",
           "title": "把酒思閒事",
           "titledesc": "",
+          "firstline": "把酒思閒事",
           "poemindex": 78
         },
         {
-          "id": 63333,
+          "id": 15653,
           "uid": "poem-63-79",
           "title": "把酒思閒事",
           "titledesc": "",
+          "firstline": "把酒思閒事",
           "poemindex": 79
         },
         {
-          "id": 63334,
+          "id": 15654,
           "uid": "poem-63-80",
           "title": "營閒事",
           "titledesc": "",
+          "firstline": "自笑營閒事",
           "poemindex": 80
         },
         {
-          "id": 63335,
+          "id": 15655,
           "uid": "poem-63-81",
           "title": "感春",
           "titledesc": "",
+          "firstline": "老思不禁春",
           "poemindex": 81
         },
         {
-          "id": 63336,
+          "id": 15656,
           "uid": "poem-63-82",
           "title": "閒卧",
           "titledesc": "",
+          "firstline": "薄食當齋戒",
           "poemindex": 82
         },
         {
-          "id": 63337,
+          "id": 15657,
           "uid": "poem-63-83",
           "title": "詶思黯戲贈〈同用狂字〉",
           "titledesc": "",
+          "firstline": "鐘乳三千兩",
           "poemindex": 83
         },
         {
-          "id": 63338,
+          "id": 15658,
           "uid": "poem-63-84",
           "title": "自題酒庫",
           "titledesc": "",
+          "firstline": "野鶴一辭籠",
           "poemindex": 84
         },
         {
-          "id": 63339,
+          "id": 15659,
           "uid": "poem-63-85",
           "title": "雨後秋涼",
           "titledesc": "",
+          "firstline": "夜來秋雨後",
           "poemindex": 85
         },
         {
-          "id": 63340,
+          "id": 15660,
           "uid": "poem-63-86",
           "title": "問諸親友",
           "titledesc": "",
+          "firstline": "七十人難到",
           "poemindex": 86
         },
         {
-          "id": 63341,
+          "id": 15661,
           "uid": "poem-63-87",
           "title": "代書詩一百韻寄㣲之",
           "titledesc": "",
+          "firstline": "憶在貞元嵗",
           "poemindex": 87
         },
         {
-          "id": 63342,
+          "id": 15662,
           "uid": "poem-63-88",
           "title": "題王曹故宅〈宅在檀溪〉",
           "titledesc": "",
+          "firstline": "甲第何年置",
           "poemindex": 88
         },
         {
-          "id": 63343,
+          "id": 15663,
           "uid": "poem-63-89",
           "title": "渭邨退居寄禮部崔侍郎翰林錢舍人詩一百韻",
           "titledesc": "",
+          "firstline": "聖代元和歳",
           "poemindex": 89
         },
         {
-          "id": 63344,
+          "id": 15664,
           "uid": "poem-63-90",
           "title": "題盧秘書夏日新栽竹二十韻",
           "titledesc": "",
+          "firstline": "湘竹初封植",
           "poemindex": 90
         },
         {
-          "id": 63345,
+          "id": 15665,
           "uid": "poem-63-91",
           "title": "題周皓大夫新亭子二十二韻",
           "titledesc": "",
+          "firstline": "東道常為主",
           "poemindex": 91
         },
         {
-          "id": 63346,
+          "id": 15666,
           "uid": "poem-63-92",
           "title": "東南行一百韻寄通州元九侍御澧州李十一舍人果州崔二十二使君開州韋大貟外庾三十二補闕杜十四拾遺李二十助教貟外竇七校書",
           "titledesc": "",
+          "firstline": "南去經三楚",
           "poemindex": 92
         },
         {
-          "id": 63347,
+          "id": 15667,
           "uid": "poem-63-93",
           "title": "霖雨苦多江湖暴漲塊然獨望因題北亭",
           "titledesc": "",
+          "firstline": "自作潯陽客",
           "poemindex": 93
         },
         {
-          "id": 63348,
+          "id": 15668,
           "uid": "poem-63-94",
           "title": "春末夏初閒遊江郭",
           "titledesc": "",
+          "firstline": "踏軟沙觀魚傍湓浦看竹入楊家〈湓浦多魚浦西…",
           "poemindex": 94
         },
         {
-          "id": 63349,
+          "id": 15669,
           "uid": "poem-63-95",
           "title": "春末夏初閒遊江郭",
           "titledesc": "",
+          "firstline": "栁影繁初合",
           "poemindex": 95
         },
         {
-          "id": 63350,
+          "id": 15670,
           "uid": "poem-63-96",
           "title": "寄蘄州簟與元九因題六韻〈時元九鰥居〉",
           "titledesc": "",
+          "firstline": "笛竹出蘄春",
           "poemindex": 96
         },
         {
-          "id": 63351,
+          "id": 15671,
           "uid": "poem-63-97",
           "title": "潯陽秋懷贈許明府",
           "titledesc": "",
+          "firstline": "霜紅二林葉",
           "poemindex": 97
         },
         {
-          "id": 63352,
+          "id": 15672,
           "uid": "poem-63-98",
           "title": "題郡中茘枝詩十八韻兼寄楊萬州八使君",
           "titledesc": "",
+          "firstline": "竒果標南土",
           "poemindex": 98
         },
         {
-          "id": 63353,
+          "id": 15673,
           "uid": "poem-63-99",
           "title": "發白狗峽次黄牛峡登髙寺却望忠州",
           "titledesc": "",
+          "firstline": "白狗次黄牛",
           "poemindex": 99
         },
         {
-          "id": 63354,
+          "id": 15674,
           "uid": "poem-63-100",
           "title": "送客南遷",
           "titledesc": "",
+          "firstline": "我說南中事",
           "poemindex": 100
         },
         {
-          "id": 63355,
+          "id": 15675,
           "uid": "poem-63-101",
           "title": "新昌新居書事四十韻因寄元郎中張博士",
           "titledesc": "",
+          "firstline": "冒寵已三遷",
           "poemindex": 101
         },
         {
-          "id": 63356,
+          "id": 15676,
           "uid": "poem-63-102",
           "title": "重到江州感舊遊題郡樓十一韻",
           "titledesc": "",
+          "firstline": "掌綸知是忝",
           "poemindex": 102
         },
         {
-          "id": 63357,
+          "id": 15677,
           "uid": "poem-63-103",
           "title": "題别遺愛草堂兼呈李十使君〈李亦廬山人常隠白鹿洞〉",
           "titledesc": "",
+          "firstline": "曽住爐峰下",
           "poemindex": 103
         },
         {
-          "id": 63358,
+          "id": 15678,
           "uid": "poem-63-104",
           "title": "初到郡齋寄錢湖州李蘇州〈聊取二郡一哂故有落句之戲〉",
           "titledesc": "",
+          "firstline": "俱來滄海郡",
           "poemindex": 104
         },
         {
-          "id": 63359,
+          "id": 15679,
           "uid": "poem-63-105",
           "title": "對酒自勉",
           "titledesc": "",
+          "firstline": "五十江城守",
           "poemindex": 105
         },
         {
-          "id": 63360,
+          "id": 15680,
           "uid": "poem-63-106",
           "title": "早春西湖閒遊悵然興懐憶與㣲之同賞因思在越官重事殷鏡湖之遊或恐未暇偶成十八韻寄㣲之",
           "titledesc": "",
+          "firstline": "上馬復呼賓",
           "poemindex": 106
         },
         {
-          "id": 63361,
+          "id": 15681,
           "uid": "poem-63-107",
           "title": "留題天竺靈隠兩寺",
           "titledesc": "",
+          "firstline": "在郡六百日",
           "poemindex": 107
         },
         {
-          "id": 63362,
+          "id": 15682,
           "uid": "poem-63-108",
           "title": "洛下寓居",
           "titledesc": "",
+          "firstline": "秋館清涼日",
           "poemindex": 108
         },
         {
-          "id": 63363,
+          "id": 15683,
           "uid": "poem-63-109",
           "title": "秋寄㣲之十二韻",
           "titledesc": "",
+          "firstline": "娃館松江北",
           "poemindex": 109
         },
         {
-          "id": 63364,
+          "id": 15684,
           "uid": "poem-63-110",
           "title": "夜歸",
           "titledesc": "",
+          "firstline": "逐勝移朝宴",
           "poemindex": 110
         },
         {
-          "id": 63365,
+          "id": 15685,
           "uid": "poem-63-111",
           "title": "齊雲樓晚望偶題十韻兼呈馮侍御周殷二恊律〈樓在蘇州〉",
           "titledesc": "",
+          "firstline": "潦倒官僚盡",
           "poemindex": 111
         },
         {
-          "id": 63366,
+          "id": 15686,
           "uid": "poem-63-112",
           "title": "憶洛中所居",
           "titledesc": "",
+          "firstline": "忽憶東都宅",
           "poemindex": 112
         },
         {
-          "id": 63367,
+          "id": 15687,
           "uid": "poem-63-113",
           "title": "有小白馬乗馭多時奉使東行至稠桑驛溘然而斃足可驚傷不能㤀情題二十韻",
           "titledesc": "",
+          "firstline": "能驟復能馳",
           "poemindex": 113
         },
         {
-          "id": 63368,
+          "id": 15688,
           "uid": "poem-63-114",
           "title": "和㣲之春日投簡陽明洞天五十韻",
           "titledesc": "",
+          "firstline": "青陽行已半",
           "poemindex": 114
         },
         {
-          "id": 63369,
+          "id": 15689,
           "uid": "poem-63-115",
           "title": "想東遊五十韻〈并序〉",
-          "titledesc": "大和三年春予病免官後憶遊浙右數郡兼思到越一訪㣲之故兩浙之間一物已上想皆在目吟且成篇不能自休盈五百字亦猶孫興公想天台山而賦之也",
+          "titledesc": "大和三年春，予病免官，後憶遊浙右數郡，兼思到越一訪㣲之故。兩浙之間，一物已上，想皆在目，吟且成篇，不能自休，盈五百字，亦猶孫興公想天台山而賦之也。",
+          "firstline": "海内時無事",
           "poemindex": 115
         },
         {
-          "id": 63370,
+          "id": 15690,
           "uid": "poem-63-116",
           "title": "筝",
           "titledesc": "",
+          "firstline": "雲髻飄蕭緑",
           "poemindex": 116
         },
         {
-          "id": 63371,
+          "id": 15691,
           "uid": "poem-63-117",
           "title": "翫半開花贈皇甫郎中〈八年寒食日池東小樓上作〉",
           "titledesc": "",
+          "firstline": "勿訝春來晩無嫌花發遲人憐全盛日我愛半開時…",
           "poemindex": 117
         },
         {
-          "id": 63372,
+          "id": 15692,
           "uid": "poem-63-118",
           "title": "楊柳枝二十韻〈楊栁枝洛下新聲也洛之小妓有善歌之者詞章音韻聴可動人故賦之〉",
           "titledesc": "",
+          "firstline": "小妓攜桃葉",
           "poemindex": 118
         },
         {
-          "id": 63373,
+          "id": 15693,
           "uid": "poem-63-119",
           "title": "詠老贈夢得",
           "titledesc": "",
+          "firstline": "與君俱老也",
           "poemindex": 119
         },
         {
-          "id": 63374,
+          "id": 15694,
           "uid": "poem-63-120",
           "title": "分司洛中多暇數與諸客宴遊醉後狂吟偶成十韻因招夢得賓客兼呈思闇竒章公",
           "titledesc": "",
+          "firstline": "性與時相逺",
           "poemindex": 120
         },
         {
-          "id": 63375,
+          "id": 15695,
           "uid": "poem-63-121",
           "title": "閒居自題戲招宿客",
           "titledesc": "",
+          "firstline": "水畔竹林邉",
           "poemindex": 121
         },
         {
-          "id": 63376,
+          "id": 15696,
           "uid": "poem-63-122",
           "title": "醉中得上都親友書以予停俸多時憂問貧乏偶乗酒興詠而報之",
           "titledesc": "",
+          "firstline": "頭白醉昏昏",
           "poemindex": 122
         }
       ]

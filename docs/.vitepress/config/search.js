@@ -76,7 +76,7 @@ function renderQtslData(data) {
         }
         html += heading(item.uid, title) + `<div>${escapeHtml(item.author)}</div>`;
       } else {
-        // 按行分析：行内容并入页面段落索引
+        // 按行阅读：行内容并入页面段落索引
         html += `<p>${escapeHtml(item.content)}</p>`;
       }
     }

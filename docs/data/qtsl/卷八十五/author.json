@@ -1,441 +1,504 @@
 {
   "陸龜䝉": {
     "author": "陸龜䝉",
-    "authordesc": "龜䝉字魯望蘇州人博學工歌詩及賦與顏蕘皮日休羅隠吳融為友舉進士不第往從湖州刺史張摶遊摶歴湖蘇二州辟以自佐甞至饒州三日無所詣刺史蔡京率官屬就見之龜䝉不樂拂衣去居松江甫里多所論撰初稱天隨子後自號江湖散人以高士召不至李蔚盧攜素與善及當國召拜左拾遺詔方下龜䝉卒光化中韋莊表龜䝉及孟郊等十人皆贈右補闕\n魯望自撰甫里先生傳曰先生性野逸無羈檢讀書探六籍大義尤樂春秋平居以文章自怡雖幽憂疾病中無旬日生計未甞暫輟㸃竄塗抹投筐篋歴年不能凈寫一本少攻謌詩遇事輟變化不一其體裁始則輘轢波濤穿穴險固囚鎖怪異破\n碎陣敵卒造平淡而後已好潔几格窗户硯席剪然無塵埃得一書詳熟然後置值本即校不以再三為限所藏雖少咸正定可傳借人書有斷壊緝之繆誤刋之樂聞人學講論不倦有田數百屋三十楹田苦下雨潦則與江通由是苦饑躬自畚鍤無休時嗜□置園顧渚山下嵗入茶租為品第繼茶經茶訣後高僧逸人時致惠山石泉虎丘松江水以助其好初病酒再朞後能起有客至亦㓗樽置觶但不復引滿性不喜與俗人交雖詣門不得見不置車馬不預慶弔内外姻黨伏臘喪祭未甞及時往返寒暑得中體性無事時乘小舟設篷席賫一束書茶竈筆床釣具櫂舩郎而已所詣小不㑹意徑還不留性狷急遇事發作尋復悔之無大過亦無出入事不傳姓名世無有得之者豈涪翁漁父江上丈人之流者乎",
+    "authordesc": "龜䝉，字魯望，蘇州人。博學，工歌詩及賦，與顏蕘、皮日休、羅隱、吳融為友。舉進士，不第，往從湖州刺史張摶遊，摶歴湖、蘇二州，辟以自佐。甞至饒州，三日無所詣，刺史蔡京率官屬就見之，龜䝉不樂，拂衣去。居松江甫里，多所論撰。初稱天隨子，後自號江湖散人，以高士召，不至。李蔚、盧攜素與善，及當國，召拜左拾遺，詔方下，龜䝉卒。光化中，韋莊表龜䝉及孟郊等十人，皆贈右補闕。\n\n魯望自撰《甫里先生傳》曰：先生性野逸，無羈檢，讀書探六籍大義，尤樂《春秋》。平居以文章自怡，雖幽憂疾病中，無旬日生計，未甞暫輟點竄塗抹，投筐篋，歴年不能淨寫一本。少攻謌詩，遇事輒變化，不一其體裁，始則輘轢波濤，穿穴險固，囚鎖怪異，破碎陣敵，卒造平淡而後已。好潔几格、窗户、硯席，剪然無塵埃。得一書，詳熟然後置，值本即校，不以再三為限。所藏雖少，咸正定可傳。借人書，有斷壞緝之，繆誤刊之。樂聞人學，講論不倦。有田數百，屋三十楹，田苦下雨潦，則與江通，由是苦饑，躬自畚鍤，無休時。嗜□，置園顧渚山下，歲入茶租，為品第，繼《茶經》《茶訣》後。高僧逸人時致惠山石泉、虎丘松江水，以助其好。初病酒，再朞後能起，有客至，亦潔樽置觶，但不復引滿。性不喜與俗人交，雖詣門不得見。不置車馬，不預慶弔，内外姻黨伏臘喪祭，未甞及時往返。寒暑得中，體性無事，時乘小舟，設篷席，賫一束書、茶竈、筆床、釣具、櫂舩郎而已。所詣小不㑹意，徑還不留。性狷急，遇事發作，尋復悔之。無大過，亦無出入事，不傳姓名，世無有得之者，豈涪翁、漁父、江上丈人之流者乎？",
+    "period": "晚唐",
     "charstyleMap": {
       "古體詩": [
         {
-          "id": 65319,
+          "id": 17664,
           "uid": "poem-85-1",
           "title": "贈逺曲",
           "titledesc": "",
+          "firstline": "茱萸匣中鏡",
           "poemindex": 1
         },
         {
-          "id": 65320,
+          "id": 17665,
           "uid": "poem-85-2",
           "title": "築城詞",
           "titledesc": "",
+          "firstline": "城中一掊土",
           "poemindex": 2
         },
         {
-          "id": 65321,
+          "id": 17666,
           "uid": "poem-85-3",
           "title": "井上桐",
           "titledesc": "",
+          "firstline": "美人傷别離",
           "poemindex": 3
         },
         {
-          "id": 65322,
+          "id": 17667,
           "uid": "poem-85-4",
           "title": "門前路",
           "titledesc": "",
+          "firstline": "門前向城路",
           "poemindex": 4
         },
         {
-          "id": 65323,
+          "id": 17668,
           "uid": "poem-85-5",
           "title": "惜花",
           "titledesc": "",
+          "firstline": "人壽期滿百",
           "poemindex": 5
         },
         {
-          "id": 65324,
+          "id": 17669,
           "uid": "poem-85-6",
           "title": "引泉〈睦州龍興觀老君院作〉",
           "titledesc": "",
+          "firstline": "上嗣位六載",
           "poemindex": 6
         },
         {
-          "id": 65325,
+          "id": 17670,
           "uid": "poem-85-7",
           "title": "紀夢游甘露寺〈寺在京口北固山上〉",
           "titledesc": "",
+          "firstline": "昔臥嵩高雲",
           "poemindex": 7
         },
         {
-          "id": 65326,
+          "id": 17671,
           "uid": "poem-85-8",
           "title": "讀襄陽耆舊傳因作詩五百言寄皮襲美",
           "titledesc": "",
+          "firstline": "漢臯古來雄",
           "poemindex": 8
         },
         {
-          "id": 65327,
+          "id": 17672,
           "uid": "poem-85-9",
           "title": "奉酬襲美先輩初夏見寄次韻",
           "titledesc": "",
+          "firstline": "積雨晦皋圃",
           "poemindex": 9
         },
         {
-          "id": 65328,
+          "id": 17673,
           "uid": "poem-85-10",
           "title": "襲美先輩以龜䝉所獻五百言既䝉見和復示榮唱至于千字提奬之重蔑有稱實再抒鄙懐用伸酬謝",
           "titledesc": "",
+          "firstline": "洪範分九疇",
           "poemindex": 10
         },
         {
-          "id": 65329,
+          "id": 17674,
           "uid": "poem-85-11",
           "title": "和襲美初夏逰楞伽精舎次韻",
           "titledesc": "",
+          "firstline": "吳都涵汀洲",
           "poemindex": 11
         },
         {
-          "id": 65330,
+          "id": 17675,
           "uid": "poem-85-12",
           "title": "奉詶襲美先輩吳中苦雨一百韻",
           "titledesc": "",
+          "firstline": "微生參最靈",
           "poemindex": 12
         },
         {
-          "id": 65331,
+          "id": 17676,
           "uid": "poem-85-13",
           "title": "初入太湖",
           "titledesc": "",
+          "firstline": "東南具區雄",
           "poemindex": 13
         },
         {
-          "id": 65332,
+          "id": 17677,
           "uid": "poem-85-14",
           "title": "曉次神景宫",
           "titledesc": "",
+          "firstline": "曉帆逗碕岸高步入神景灑灑襟褏清如臨蕋珠屏…",
           "poemindex": 14
         },
         {
-          "id": 65333,
+          "id": 17678,
           "uid": "poem-85-15",
           "title": "入林屋洞",
           "titledesc": "",
+          "firstline": "知名十小天",
           "poemindex": 15
         },
         {
-          "id": 65334,
+          "id": 17679,
           "uid": "poem-85-16",
           "title": "雨中遊包山精舎",
           "titledesc": "",
+          "firstline": "包山信神仙",
           "poemindex": 16
         },
         {
-          "id": 65335,
+          "id": 17680,
           "uid": "poem-85-17",
           "title": "三宿神景宫",
           "titledesc": "",
+          "firstline": "靈蹤未徧尋不覺溪色暝迴頭問棲所稍下杉蘿逕…",
           "poemindex": 17
         },
         {
-          "id": 65336,
+          "id": 17681,
           "uid": "poem-85-18",
           "title": "毛公壇",
           "titledesc": "",
+          "firstline": "古有韓終道",
           "poemindex": 18
         },
         {
-          "id": 65337,
+          "id": 17682,
           "uid": "poem-85-19",
           "title": "以毛公泉獻大諫清河公",
           "titledesc": "",
+          "firstline": "先生鍊飛精",
           "poemindex": 19
         },
         {
-          "id": 65338,
+          "id": 17683,
           "uid": "poem-85-20",
           "title": "縹緲峯",
           "titledesc": "",
+          "firstline": "左右皆跳岑",
           "poemindex": 20
         },
         {
-          "id": 65339,
+          "id": 17684,
           "uid": "poem-85-21",
           "title": "明月灣",
           "titledesc": "",
+          "firstline": "昔聞明月觀〈在建業故臺城〉",
           "poemindex": 21
         },
         {
-          "id": 65340,
+          "id": 17685,
           "uid": "poem-85-22",
           "title": "練瀆〈一云呉王開以練兵〉",
           "titledesc": "",
+          "firstline": "越恃君子衆大將壓全呉〈越有私卒君子六千人…",
           "poemindex": 22
         },
         {
-          "id": 65341,
+          "id": 17686,
           "uid": "poem-85-23",
           "title": "孤園寺",
           "titledesc": "",
+          "firstline": "浮屠從西來",
           "poemindex": 23
         },
         {
-          "id": 65342,
+          "id": 17687,
           "uid": "poem-85-24",
           "title": "上真觀",
           "titledesc": "",
+          "firstline": "甞聞昇三清",
           "poemindex": 24
         },
         {
-          "id": 65343,
+          "id": 17688,
           "uid": "poem-85-25",
           "title": "消夏灣",
           "titledesc": "",
+          "firstline": "霞島焰難泊",
           "poemindex": 25
         },
         {
-          "id": 65344,
+          "id": 17689,
           "uid": "poem-85-26",
           "title": "包山祠",
           "titledesc": "",
+          "firstline": "靜境林麓好",
           "poemindex": 26
         },
         {
-          "id": 65345,
+          "id": 17690,
           "uid": "poem-85-27",
           "title": "聖姑廟",
           "titledesc": "",
+          "firstline": "渺𣺌洞庭水",
           "poemindex": 27
         },
         {
-          "id": 65346,
+          "id": 17691,
           "uid": "poem-85-28",
           "title": "太湖石",
           "titledesc": "",
+          "firstline": "他山豈無石",
           "poemindex": 28
         },
         {
-          "id": 65347,
+          "id": 17692,
           "uid": "poem-85-29",
           "title": "崦裏",
           "titledesc": "",
+          "firstline": "山橫路若絶",
           "poemindex": 29
         },
         {
-          "id": 65348,
+          "id": 17693,
           "uid": "poem-85-30",
           "title": "石板",
           "titledesc": "",
+          "firstline": "一片倒山屏",
           "poemindex": 30
         },
         {
-          "id": 65349,
+          "id": 17694,
           "uid": "poem-85-31",
           "title": "徐詩",
           "titledesc": "",
+          "firstline": "甞聞四書曰",
           "poemindex": 31
         },
         {
-          "id": 65350,
+          "id": 17695,
           "uid": "poem-85-32",
           "title": "任詩",
           "titledesc": "",
+          "firstline": "呉之辟疆園",
           "poemindex": 32
         },
         {
-          "id": 65351,
+          "id": 17696,
           "uid": "poem-85-33",
           "title": "網",
           "titledesc": "",
+          "firstline": "大罟網目繁",
           "poemindex": 33
         },
         {
-          "id": 65352,
+          "id": 17697,
           "uid": "poem-85-34",
           "title": "罩",
           "titledesc": "",
+          "firstline": "左手揭圓罛",
           "poemindex": 34
         },
         {
-          "id": 65353,
+          "id": 17698,
           "uid": "poem-85-35",
           "title": "𠉁",
           "titledesc": "",
+          "firstline": "有意烹小鮮",
           "poemindex": 35
         },
         {
-          "id": 65354,
+          "id": 17699,
           "uid": "poem-85-36",
           "title": "釣車",
           "titledesc": "",
+          "firstline": "溪上持雙輪",
           "poemindex": 36
         },
         {
-          "id": 65355,
+          "id": 17700,
           "uid": "poem-85-37",
           "title": "义魚",
           "titledesc": "",
+          "firstline": "春溪正含緑",
           "poemindex": 37
         },
         {
-          "id": 65356,
+          "id": 17701,
           "uid": "poem-85-38",
           "title": "射魚",
           "titledesc": "",
+          "firstline": "彎弓注碧潯",
           "poemindex": 38
         },
         {
-          "id": 65357,
+          "id": 17702,
           "uid": "poem-85-39",
           "title": "鳴桹",
           "titledesc": "",
+          "firstline": "水淺藻荇澁",
           "poemindex": 39
         },
         {
-          "id": 65358,
+          "id": 17703,
           "uid": "poem-85-40",
           "title": "滬〈吳人今謂之籪〉",
           "titledesc": "",
+          "firstline": "萬植禦洪波",
           "poemindex": 40
         },
         {
-          "id": 65359,
+          "id": 17704,
           "uid": "poem-85-41",
           "title": "𥶠〈呉人今謂之叢〉",
           "titledesc": "",
+          "firstline": "斬木置水中",
           "poemindex": 41
         },
         {
-          "id": 65360,
+          "id": 17705,
           "uid": "poem-85-42",
           "title": "種魚",
           "titledesc": "",
+          "firstline": "鑿池收頳鱗",
           "poemindex": 42
         },
         {
-          "id": 65361,
+          "id": 17706,
           "uid": "poem-85-43",
           "title": "舴艋",
           "titledesc": "",
+          "firstline": "篷棹兩三事",
           "poemindex": 43
         },
         {
-          "id": 65362,
+          "id": 17707,
           "uid": "poem-85-44",
           "title": "笭箵",
           "titledesc": "",
+          "firstline": "誰謂笭箵小",
           "poemindex": 44
         },
         {
-          "id": 65363,
+          "id": 17708,
           "uid": "poem-85-45",
           "title": "漁菴",
           "titledesc": "",
+          "firstline": "結茅次烟水",
           "poemindex": 45
         },
         {
-          "id": 65364,
+          "id": 17709,
           "uid": "poem-85-46",
           "title": "釣磯",
           "titledesc": "",
+          "firstline": "揀得白雲根",
           "poemindex": 46
         },
         {
-          "id": 65365,
+          "id": 17710,
           "uid": "poem-85-47",
           "title": "篛笠",
           "titledesc": "",
+          "firstline": "朝攜下楓浦",
           "poemindex": 47
         },
         {
-          "id": 65366,
+          "id": 17711,
           "uid": "poem-85-48",
           "title": "樵家",
           "titledesc": "",
+          "firstline": "草木黃落時",
           "poemindex": 48
         },
         {
-          "id": 65367,
+          "id": 17712,
           "uid": "poem-85-49",
           "title": "樵叟",
           "titledesc": "",
+          "firstline": "自小即胼胝",
           "poemindex": 49
         },
         {
-          "id": 65368,
+          "id": 17713,
           "uid": "poem-85-50",
           "title": "樵子",
           "titledesc": "",
+          "firstline": "生在蒼崖邊",
           "poemindex": 50
         },
         {
-          "id": 65369,
+          "id": 17714,
           "uid": "poem-85-51",
           "title": "樵斧",
           "titledesc": "",
+          "firstline": "淬礪秋水清",
           "poemindex": 51
         },
         {
-          "id": 65370,
+          "id": 17715,
           "uid": "poem-85-52",
           "title": "樵擔",
           "titledesc": "",
+          "firstline": "輕無斗儲價",
           "poemindex": 52
         },
         {
-          "id": 65371,
+          "id": 17716,
           "uid": "poem-85-53",
           "title": "樵風",
           "titledesc": "",
+          "firstline": "朝隨早潮去",
           "poemindex": 53
         },
         {
-          "id": 65372,
+          "id": 17717,
           "uid": "poem-85-54",
           "title": "樵歌",
           "titledesc": "",
+          "firstline": "縱調為野吟",
           "poemindex": 54
         },
         {
-          "id": 65373,
+          "id": 17718,
           "uid": "poem-85-55",
           "title": "置酒行",
           "titledesc": "",
+          "firstline": "落塵花片排香㾗",
           "poemindex": 55
         },
         {
-          "id": 65374,
+          "id": 17719,
           "uid": "poem-85-56",
           "title": "放牛",
           "titledesc": "",
+          "firstline": "江草秋窮似秋半",
           "poemindex": 56
         },
         {
-          "id": 65375,
+          "id": 17720,
           "uid": "poem-85-57",
           "title": "水鳥",
           "titledesc": "",
+          "firstline": "水鳥山禽雖",
           "poemindex": 57
         },
         {
-          "id": 65376,
+          "id": 17721,
           "uid": "poem-85-58",
           "title": "刈穫",
           "titledesc": "",
+          "firstline": "自春徂秋天勿雨",
           "poemindex": 58
         },
         {
-          "id": 65377,
+          "id": 17722,
           "uid": "poem-85-59",
           "title": "雨夜",
           "titledesc": "",
+          "firstline": "屋小茅乾雨聲大",
           "poemindex": 59
         },
         {
-          "id": 65378,
+          "id": 17723,
           "uid": "poem-85-60",
           "title": "食魚",
           "titledesc": "",
+          "firstline": "江南春早魚無澤",
           "poemindex": 60
         },
         {
-          "id": 65379,
+          "id": 17724,
           "uid": "poem-85-61",
           "title": "鶴媒歌",
           "titledesc": "",
+          "firstline": "偶繋漁舟汀樹枝因看射鳥令人悲盤空野鶴忽然…",
           "poemindex": 61
         },
         {
-          "id": 65380,
+          "id": 17725,
           "uid": "poem-85-62",
           "title": "奉酬襲美苦雨見寄",
           "titledesc": "",
+          "firstline": "松篁交加午隂黑",
           "poemindex": 62
         }
       ]

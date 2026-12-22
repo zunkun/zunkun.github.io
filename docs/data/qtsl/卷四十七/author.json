@@ -1,336 +1,384 @@
 {
   "韓愈": {
     "author": "韓愈",
-    "authordesc": "",
+    "authordesc": "愈字退之，鄧州南陽人。生三嵗而孤，隨伯兄㑹貶官嶺表。㑹卒，嫂鄭鞠之。愈自知讀書，日記數千百言。比長，盡能通六經百家學。擢進士第。㑹董晉為宣武節度使，表署觀察推官。晉卒，依武寧節度使張建封，建封辟府推官。操行堅正，鯁言無所忌。調四門博士，遷監察御史。上疏極論宫市，徳宗怒，貶陽山令。有愛在民，民生子多以其姓字之。改江陵法曹叅軍。元和初，權知國子博士，分司東都。三嵗為真，改都官員外郎，即拜河南令。遷職方員外郎，坐桞澗事，復為博士。改比部郎中、史館修撰，轉考功、知制誥，進中書舍人。論淮西事，執政不喜，改太子右庶子。裴度宣慰淮西，奏愈行軍司馬。元濟平，遷刑部侍郎。憲宗迎佛骨入禁中，上表力諌。帝大怒，持示宰相，將抵以死。裴度、崔羣及戚里諸貴皆為愈言，乃貶潮州刺史。尋改袁州，召拜國子祭酒，轉兵部侍郎。鎮州亂，詔愈宣撫。愈歸，轉吏部侍郎。時宰相李逢吉惡李紳，欲逐之，遂以愈為京兆尹兼御史大夫，特詔不臺參，而除紳中丞。紳果劾奏愈，愈以詔自解。其後文刺紛然，宰相以臺府不協，遂罷愈為兵部侍郎，而出紳江西觀察使。紳見帝，得留，愈亦復為吏部侍郎。卒，年五十七，贈禮部尚書，謚曰文。\n\n續世説云：韓愈與人交，榮悴不易，而觀諸權門豪士，如僕隸焉，瞪然不顧。穆宗以愈為京兆尹，六軍不敢犯法，私相謂曰：“是尚欲燒佛骨，何可犯之。”佳話錄云：韓十八愈直是太輕薄，謂李二十六程曰：“某與丞相崔大羣同年往還，直是聰明過人。”李曰：“何處是過人者？”韓曰：“共愈往還二十餘年，不曽共説著文章，此豈不是敏慧過人也。”",
+    "period": "中唐",
     "charstyleMap": {
       "古體詩": [
         {
-          "id": 61905,
+          "id": 14306,
           "uid": "poem-47-1",
           "title": "薦士",
           "titledesc": "",
+          "firstline": "周詩三百篇",
           "poemindex": 1
         },
         {
-          "id": 61906,
+          "id": 14307,
           "uid": "poem-47-2",
           "title": "喜侯喜至贈張籍張徹",
           "titledesc": "",
+          "firstline": "昔我在南時",
           "poemindex": 2
         },
         {
-          "id": 61907,
+          "id": 14308,
           "uid": "poem-47-3",
           "title": "駑驥〈唐本有贈歐陽詹字或作駑驥吟示歐陽詹詹集有答韓十八駑驥吟〉",
           "titledesc": "",
+          "firstline": "駑駘誠齷齪",
           "poemindex": 3
         },
         {
-          "id": 61908,
+          "id": 14309,
           "uid": "poem-47-4",
           "title": "齪齪",
           "titledesc": "",
+          "firstline": "齪齪當世士",
           "poemindex": 4
         },
         {
-          "id": 61909,
+          "id": 14310,
           "uid": "poem-47-5",
           "title": "洞庭湖阻風贈張十一署",
           "titledesc": "",
+          "firstline": "十月隂氣盛",
           "poemindex": 5
         },
         {
-          "id": 61910,
+          "id": 14311,
           "uid": "poem-47-6",
           "title": "縣齋讀書",
           "titledesc": "",
+          "firstline": "出宰山水縣",
           "poemindex": 6
         },
         {
-          "id": 61911,
+          "id": 14312,
           "uid": "poem-47-7",
           "title": "新竹",
           "titledesc": "",
+          "firstline": "筍添南階竹",
           "poemindex": 7
         },
         {
-          "id": 61912,
+          "id": 14313,
           "uid": "poem-47-8",
           "title": "落齒",
           "titledesc": "",
+          "firstline": "去年落一牙",
           "poemindex": 8
         },
         {
-          "id": 61913,
+          "id": 14314,
           "uid": "poem-47-9",
           "title": "苦寒",
           "titledesc": "",
+          "firstline": "四時各平分",
           "poemindex": 9
         },
         {
-          "id": 61914,
+          "id": 14315,
           "uid": "poem-47-10",
           "title": "崔十六少府攝伊陽以詩及書見投因酬三十韻",
           "titledesc": "",
+          "firstline": "崔君初來時",
           "poemindex": 10
         },
         {
-          "id": 61915,
+          "id": 14316,
           "uid": "poem-47-11",
           "title": "送侯叅謀赴河中幕",
           "titledesc": "",
+          "firstline": "憶昔初及第",
           "poemindex": 11
         },
         {
-          "id": 61916,
+          "id": 14317,
           "uid": "poem-47-12",
           "title": "東都遇春",
           "titledesc": "",
+          "firstline": "少年氣真狂",
           "poemindex": 12
         },
         {
-          "id": 61917,
+          "id": 14318,
           "uid": "poem-47-13",
           "title": "送石處士赴河陽幕",
           "titledesc": "",
+          "firstline": "長把種樹書",
           "poemindex": 13
         },
         {
-          "id": 61918,
+          "id": 14319,
           "uid": "poem-47-14",
           "title": "送湖南李正字歸",
           "titledesc": "",
+          "firstline": "長沙入楚深",
           "poemindex": 14
         },
         {
-          "id": 61919,
+          "id": 14320,
           "uid": "poem-47-15",
           "title": "送無本師歸范陽",
           "titledesc": "",
+          "firstline": "無本於為文",
           "poemindex": 15
         },
         {
-          "id": 61920,
+          "id": 14321,
           "uid": "poem-47-16",
           "title": "雙鳥詩",
           "titledesc": "",
+          "firstline": "雙鳥海外來",
           "poemindex": 16
         },
         {
-          "id": 61921,
+          "id": 14322,
           "uid": "poem-47-17",
           "title": "嘲魯連子",
           "titledesc": "",
+          "firstline": "魯連細而黠",
           "poemindex": 17
         },
         {
-          "id": 61922,
+          "id": 14323,
           "uid": "poem-47-18",
           "title": "調張籍",
           "titledesc": "",
+          "firstline": "李杜文章在",
           "poemindex": 18
         },
         {
-          "id": 61923,
+          "id": 14324,
           "uid": "poem-47-19",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "古史散左右",
           "poemindex": 19
         },
         {
-          "id": 61924,
+          "id": 14325,
           "uid": "poem-47-20",
           "title": "寄崔二十六立之",
           "titledesc": "",
+          "firstline": "西城員外丞",
           "poemindex": 20
         },
         {
-          "id": 61925,
+          "id": 14326,
           "uid": "poem-47-21",
           "title": "符讀書城南",
           "titledesc": "",
+          "firstline": "木之就規矩",
           "poemindex": 21
         },
         {
-          "id": 61926,
+          "id": 14327,
           "uid": "poem-47-22",
           "title": "示爽",
           "titledesc": "",
+          "firstline": "宣城去京國",
           "poemindex": 22
         },
         {
-          "id": 61927,
+          "id": 14328,
           "uid": "poem-47-23",
           "title": "人日城南登髙",
           "titledesc": "",
+          "firstline": "初正𠉀纔兆",
           "poemindex": 23
         },
         {
-          "id": 61928,
+          "id": 14329,
           "uid": "poem-47-24",
           "title": "病鴟",
           "titledesc": "",
+          "firstline": "屋東惡水溝",
           "poemindex": 24
         },
         {
-          "id": 61929,
+          "id": 14330,
           "uid": "poem-47-25",
           "title": "瀧吏",
           "titledesc": "",
+          "firstline": "南行逾六旬",
           "poemindex": 25
         },
         {
-          "id": 61930,
+          "id": 14331,
           "uid": "poem-47-26",
           "title": "贈别元十八協律",
           "titledesc": "",
+          "firstline": "英英桂林伯",
           "poemindex": 26
         },
         {
-          "id": 61931,
+          "id": 14332,
           "uid": "poem-47-27",
           "title": "贈别元十八協律",
           "titledesc": "",
+          "firstline": "吾友栁子厚",
           "poemindex": 27
         },
         {
-          "id": 61932,
+          "id": 14333,
           "uid": "poem-47-28",
           "title": "贈别元十八協律",
           "titledesc": "",
+          "firstline": "勢要情所重",
           "poemindex": 28
         },
         {
-          "id": 61933,
+          "id": 14334,
           "uid": "poem-47-29",
           "title": "贈别元十八協律",
           "titledesc": "",
+          "firstline": "寄書龍城守",
           "poemindex": 29
         },
         {
-          "id": 61934,
+          "id": 14335,
           "uid": "poem-47-30",
           "title": "初南食貽元十八協律",
           "titledesc": "",
+          "firstline": "鱟實如惠文",
           "poemindex": 30
         },
         {
-          "id": 61935,
+          "id": 14336,
           "uid": "poem-47-31",
           "title": "宿曽江口示姪孫湘",
           "titledesc": "",
+          "firstline": "雲昬水奔流",
           "poemindex": 31
         },
         {
-          "id": 61936,
+          "id": 14337,
           "uid": "poem-47-32",
           "title": "答栁栁州食蝦蟇",
           "titledesc": "",
+          "firstline": "蝦蟇雖水居",
           "poemindex": 32
         },
         {
-          "id": 61937,
+          "id": 14338,
           "uid": "poem-47-33",
           "title": "除官赴闕至江州寄鄂岳李大夫",
           "titledesc": "",
+          "firstline": "盆城去鄂渚",
           "poemindex": 33
         },
         {
-          "id": 61938,
+          "id": 14339,
           "uid": "poem-47-34",
           "title": "南山有髙樹行贈李宗閔",
           "titledesc": "",
+          "firstline": "南山有髙樹",
           "poemindex": 34
         },
         {
-          "id": 61939,
+          "id": 14340,
           "uid": "poem-47-35",
           "title": "猛虎行",
           "titledesc": "",
+          "firstline": "猛虎雖云惡",
           "poemindex": 35
         },
         {
-          "id": 61940,
+          "id": 14341,
           "uid": "poem-47-36",
           "title": "感春",
           "titledesc": "",
+          "firstline": "偶坐藤樹下",
           "poemindex": 36
         },
         {
-          "id": 61941,
+          "id": 14342,
           "uid": "poem-47-37",
           "title": "感春",
           "titledesc": "",
+          "firstline": "黄黄蕪菁花",
           "poemindex": 37
         },
         {
-          "id": 61942,
+          "id": 14343,
           "uid": "poem-47-38",
           "title": "感春",
           "titledesc": "",
+          "firstline": "晨遊百花林",
           "poemindex": 38
         },
         {
-          "id": 61943,
+          "id": 14344,
           "uid": "poem-47-39",
           "title": "南内朝賀歸呈同官",
           "titledesc": "",
+          "firstline": "薄雲蔽秋曦",
           "poemindex": 39
         },
         {
-          "id": 61944,
+          "id": 14345,
           "uid": "poem-47-40",
           "title": "讀東方朔雜事",
           "titledesc": "",
+          "firstline": "嚴嚴王母宫",
           "poemindex": 40
         },
         {
-          "id": 61945,
+          "id": 14346,
           "uid": "poem-47-41",
           "title": "譴瘧鬼",
           "titledesc": "",
+          "firstline": "屑屑水帝魂",
           "poemindex": 41
         },
         {
-          "id": 61946,
+          "id": 14347,
           "uid": "poem-47-42",
           "title": "示兒",
           "titledesc": "",
+          "firstline": "始我來京師",
           "poemindex": 42
         },
         {
-          "id": 61947,
+          "id": 14348,
           "uid": "poem-47-43",
           "title": "庭楸",
           "titledesc": "",
+          "firstline": "庭楸止五株",
           "poemindex": 43
         },
         {
-          "id": 61948,
+          "id": 14349,
           "uid": "poem-47-44",
           "title": "送諸葛覺徃隨州讀書",
           "titledesc": "",
+          "firstline": "鄴侯家多書",
           "poemindex": 44
         },
         {
-          "id": 61949,
+          "id": 14350,
           "uid": "poem-47-45",
           "title": "南溪始泛",
           "titledesc": "",
+          "firstline": "榜舟南山下",
           "poemindex": 45
         },
         {
-          "id": 61950,
+          "id": 14351,
           "uid": "poem-47-46",
           "title": "南溪始泛",
           "titledesc": "",
+          "firstline": "南溪亦清駛",
           "poemindex": 46
         },
         {
-          "id": 61951,
+          "id": 14352,
           "uid": "poem-47-47",
           "title": "南溪始泛",
           "titledesc": "",
+          "firstline": "足弱不能步",
           "poemindex": 47
         }
       ]

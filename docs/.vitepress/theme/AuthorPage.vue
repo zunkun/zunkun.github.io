@@ -3,6 +3,7 @@
     <div class="authorlist" v-for="(author, key) in props.authorMap" :key="key">
       <div class="author-head" :id="author.author">
         <a :href="`#${author.author}`" class="authorlink">{{ author.author }}</a>
+        <span class="author-period" v-if="author.period">{{ author.period }}</span>
         <span class="poem-count">共 {{ countPoems(author) }} 首</span>
       </div>
       <div class="authordesc" v-if="author.authordesc">{{ author.authordesc }}</div>
@@ -20,15 +21,18 @@
             :key="key"
           >
             <span class="idx">{{ poem.poemindex }}</span>
-            <span class="t">{{ poem.title }}</span>
+            <span class="t">{{ poem.title }}<span v-if="needFirstline(poem, poems) && poem.firstline" class="firstline">[{{ poem.firstline }}]</span></span>
           </a>
         </div>
       </div>
     </div>
+    <BackTop />
   </div>
 </template>
 
 <script setup>
+import BackTop from './BackTop.vue';
+
 const props = defineProps({
   chapternum: Number,
   authorMap: Object,
@@ -36,6 +40,9 @@ const props = defineProps({
 
 const countPoems = author =>
   Object.values(author.charstyleMap || {}).reduce((sum, poems) => sum + poems.length, 0);
+
+const needFirstline = (poem, poems) =>
+  poems.filter(item => item.title === poem.title).length > 1;
 </script>
 
 <style scoped lang="less">
@@ -68,6 +75,17 @@ const countPoems = author =>
 
 .authorlink:hover {
   color: var(--vp-c-brand-1);
+}
+
+.author-period {
+  font-size: 0.78rem;
+  line-height: 1.6;
+  letter-spacing: 0.08em;
+  color: var(--vp-c-brand-1);
+  background: color-mix(in srgb, var(--vp-c-brand-1) 12%, transparent);
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+  white-space: nowrap;
 }
 
 .poem-count {
@@ -150,6 +168,17 @@ const countPoems = author =>
 
 .poemtitle:hover .t {
   color: var(--vp-c-brand-1);
+}
+
+.firstline {
+  margin-left: 0.15em;
+  font-size: 0.82em;
+  letter-spacing: 0.02em;
+  color: var(--vp-c-text-3);
+}
+
+.poemtitle:hover .firstline {
+  color: var(--vp-c-text-2);
 }
 
 @media (max-width: 640px) {

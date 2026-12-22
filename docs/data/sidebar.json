@@ -46,16 +46,12 @@
 							"link": "/qtsl//read/chapter1/poem"
 						},
 						{
-							"text": "卷一按行分析",
+							"text": "卷一按行阅读",
 							"link": "/qtsl//read/chapter1/line"
 						},
 						{
 							"text": "卷一诗人作者",
 							"link": "/qtsl//read/chapter1/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter1/notmarked"
 						}
 					]
 				},
@@ -69,7 +65,7 @@
 							"link": "/qtsl//read/chapter2/poem"
 						},
 						{
-							"text": "卷二按行分析",
+							"text": "卷二按行阅读",
 							"link": "/qtsl//read/chapter2/line"
 						},
 						{
@@ -88,16 +84,12 @@
 							"link": "/qtsl//read/chapter3/poem"
 						},
 						{
-							"text": "卷三按行分析",
+							"text": "卷三按行阅读",
 							"link": "/qtsl//read/chapter3/line"
 						},
 						{
 							"text": "卷三诗人作者",
 							"link": "/qtsl//read/chapter3/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter3/notmarked"
 						}
 					]
 				},
@@ -111,16 +103,12 @@
 							"link": "/qtsl//read/chapter4/poem"
 						},
 						{
-							"text": "卷四按行分析",
+							"text": "卷四按行阅读",
 							"link": "/qtsl//read/chapter4/line"
 						},
 						{
 							"text": "卷四诗人作者",
 							"link": "/qtsl//read/chapter4/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter4/notmarked"
 						}
 					]
 				},
@@ -134,16 +122,12 @@
 							"link": "/qtsl//read/chapter5/poem"
 						},
 						{
-							"text": "卷五按行分析",
+							"text": "卷五按行阅读",
 							"link": "/qtsl//read/chapter5/line"
 						},
 						{
 							"text": "卷五诗人作者",
 							"link": "/qtsl//read/chapter5/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter5/notmarked"
 						}
 					]
 				},
@@ -157,7 +141,7 @@
 							"link": "/qtsl//read/chapter6/poem"
 						},
 						{
-							"text": "卷六按行分析",
+							"text": "卷六按行阅读",
 							"link": "/qtsl//read/chapter6/line"
 						},
 						{
@@ -176,16 +160,12 @@
 							"link": "/qtsl//read/chapter7/poem"
 						},
 						{
-							"text": "卷七按行分析",
+							"text": "卷七按行阅读",
 							"link": "/qtsl//read/chapter7/line"
 						},
 						{
 							"text": "卷七诗人作者",
 							"link": "/qtsl//read/chapter7/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter7/notmarked"
 						}
 					]
 				},
@@ -199,16 +179,12 @@
 							"link": "/qtsl//read/chapter8/poem"
 						},
 						{
-							"text": "卷八按行分析",
+							"text": "卷八按行阅读",
 							"link": "/qtsl//read/chapter8/line"
 						},
 						{
 							"text": "卷八诗人作者",
 							"link": "/qtsl//read/chapter8/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter8/notmarked"
 						}
 					]
 				},
@@ -222,7 +198,7 @@
 							"link": "/qtsl//read/chapter9/poem"
 						},
 						{
-							"text": "卷九按行分析",
+							"text": "卷九按行阅读",
 							"link": "/qtsl//read/chapter9/line"
 						},
 						{
@@ -241,16 +217,12 @@
 							"link": "/qtsl//read/chapter10/poem"
 						},
 						{
-							"text": "卷十按行分析",
+							"text": "卷十按行阅读",
 							"link": "/qtsl//read/chapter10/line"
 						},
 						{
 							"text": "卷十诗人作者",
 							"link": "/qtsl//read/chapter10/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter10/notmarked"
 						}
 					]
 				},
@@ -264,16 +236,12 @@
 							"link": "/qtsl//read/chapter11/poem"
 						},
 						{
-							"text": "卷十一按行分析",
+							"text": "卷十一按行阅读",
 							"link": "/qtsl//read/chapter11/line"
 						},
 						{
 							"text": "卷十一诗人作者",
 							"link": "/qtsl//read/chapter11/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter11/notmarked"
 						}
 					]
 				},
@@ -287,7 +255,7 @@
 							"link": "/qtsl//read/chapter12/poem"
 						},
 						{
-							"text": "卷十二按行分析",
+							"text": "卷十二按行阅读",
 							"link": "/qtsl//read/chapter12/line"
 						},
 						{
@@ -306,16 +274,12 @@
 							"link": "/qtsl//read/chapter13/poem"
 						},
 						{
-							"text": "卷十三按行分析",
+							"text": "卷十三按行阅读",
 							"link": "/qtsl//read/chapter13/line"
 						},
 						{
 							"text": "卷十三诗人作者",
 							"link": "/qtsl//read/chapter13/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter13/notmarked"
 						}
 					]
 				},
@@ -329,16 +293,12 @@
 							"link": "/qtsl//read/chapter14/poem"
 						},
 						{
-							"text": "卷十四按行分析",
+							"text": "卷十四按行阅读",
 							"link": "/qtsl//read/chapter14/line"
 						},
 						{
 							"text": "卷十四诗人作者",
 							"link": "/qtsl//read/chapter14/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter14/notmarked"
 						}
 					]
 				},
@@ -352,16 +312,12 @@
 							"link": "/qtsl//read/chapter15/poem"
 						},
 						{
-							"text": "卷十五按行分析",
+							"text": "卷十五按行阅读",
 							"link": "/qtsl//read/chapter15/line"
 						},
 						{
 							"text": "卷十五诗人作者",
 							"link": "/qtsl//read/chapter15/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter15/notmarked"
 						}
 					]
 				},
@@ -375,16 +331,12 @@
 							"link": "/qtsl//read/chapter16/poem"
 						},
 						{
-							"text": "卷十六按行分析",
+							"text": "卷十六按行阅读",
 							"link": "/qtsl//read/chapter16/line"
 						},
 						{
 							"text": "卷十六诗人作者",
 							"link": "/qtsl//read/chapter16/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter16/notmarked"
 						}
 					]
 				},
@@ -398,16 +350,12 @@
 							"link": "/qtsl//read/chapter17/poem"
 						},
 						{
-							"text": "卷十七按行分析",
+							"text": "卷十七按行阅读",
 							"link": "/qtsl//read/chapter17/line"
 						},
 						{
 							"text": "卷十七诗人作者",
 							"link": "/qtsl//read/chapter17/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter17/notmarked"
 						}
 					]
 				},
@@ -421,16 +369,12 @@
 							"link": "/qtsl//read/chapter18/poem"
 						},
 						{
-							"text": "卷十八按行分析",
+							"text": "卷十八按行阅读",
 							"link": "/qtsl//read/chapter18/line"
 						},
 						{
 							"text": "卷十八诗人作者",
 							"link": "/qtsl//read/chapter18/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter18/notmarked"
 						}
 					]
 				},
@@ -444,16 +388,12 @@
 							"link": "/qtsl//read/chapter19/poem"
 						},
 						{
-							"text": "卷十九按行分析",
+							"text": "卷十九按行阅读",
 							"link": "/qtsl//read/chapter19/line"
 						},
 						{
 							"text": "卷十九诗人作者",
 							"link": "/qtsl//read/chapter19/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter19/notmarked"
 						}
 					]
 				},
@@ -467,16 +407,12 @@
 							"link": "/qtsl//read/chapter20/poem"
 						},
 						{
-							"text": "卷二十按行分析",
+							"text": "卷二十按行阅读",
 							"link": "/qtsl//read/chapter20/line"
 						},
 						{
 							"text": "卷二十诗人作者",
 							"link": "/qtsl//read/chapter20/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter20/notmarked"
 						}
 					]
 				},
@@ -490,16 +426,12 @@
 							"link": "/qtsl//read/chapter21/poem"
 						},
 						{
-							"text": "卷二十一按行分析",
+							"text": "卷二十一按行阅读",
 							"link": "/qtsl//read/chapter21/line"
 						},
 						{
 							"text": "卷二十一诗人作者",
 							"link": "/qtsl//read/chapter21/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter21/notmarked"
 						}
 					]
 				},
@@ -513,16 +445,12 @@
 							"link": "/qtsl//read/chapter22/poem"
 						},
 						{
-							"text": "卷二十二按行分析",
+							"text": "卷二十二按行阅读",
 							"link": "/qtsl//read/chapter22/line"
 						},
 						{
 							"text": "卷二十二诗人作者",
 							"link": "/qtsl//read/chapter22/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter22/notmarked"
 						}
 					]
 				},
@@ -536,7 +464,7 @@
 							"link": "/qtsl//read/chapter23/poem"
 						},
 						{
-							"text": "卷二十三按行分析",
+							"text": "卷二十三按行阅读",
 							"link": "/qtsl//read/chapter23/line"
 						},
 						{
@@ -555,7 +483,7 @@
 							"link": "/qtsl//read/chapter24/poem"
 						},
 						{
-							"text": "卷二十四按行分析",
+							"text": "卷二十四按行阅读",
 							"link": "/qtsl//read/chapter24/line"
 						},
 						{
@@ -574,16 +502,12 @@
 							"link": "/qtsl//read/chapter25/poem"
 						},
 						{
-							"text": "卷二十五按行分析",
+							"text": "卷二十五按行阅读",
 							"link": "/qtsl//read/chapter25/line"
 						},
 						{
 							"text": "卷二十五诗人作者",
 							"link": "/qtsl//read/chapter25/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter25/notmarked"
 						}
 					]
 				},
@@ -597,16 +521,12 @@
 							"link": "/qtsl//read/chapter26/poem"
 						},
 						{
-							"text": "卷二十六按行分析",
+							"text": "卷二十六按行阅读",
 							"link": "/qtsl//read/chapter26/line"
 						},
 						{
 							"text": "卷二十六诗人作者",
 							"link": "/qtsl//read/chapter26/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter26/notmarked"
 						}
 					]
 				},
@@ -620,16 +540,12 @@
 							"link": "/qtsl//read/chapter27/poem"
 						},
 						{
-							"text": "卷二十七按行分析",
+							"text": "卷二十七按行阅读",
 							"link": "/qtsl//read/chapter27/line"
 						},
 						{
 							"text": "卷二十七诗人作者",
 							"link": "/qtsl//read/chapter27/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter27/notmarked"
 						}
 					]
 				},
@@ -643,7 +559,7 @@
 							"link": "/qtsl//read/chapter28/poem"
 						},
 						{
-							"text": "卷二十八按行分析",
+							"text": "卷二十八按行阅读",
 							"link": "/qtsl//read/chapter28/line"
 						},
 						{
@@ -662,7 +578,7 @@
 							"link": "/qtsl//read/chapter29/poem"
 						},
 						{
-							"text": "卷二十九按行分析",
+							"text": "卷二十九按行阅读",
 							"link": "/qtsl//read/chapter29/line"
 						},
 						{
@@ -681,7 +597,7 @@
 							"link": "/qtsl//read/chapter30/poem"
 						},
 						{
-							"text": "卷三十按行分析",
+							"text": "卷三十按行阅读",
 							"link": "/qtsl//read/chapter30/line"
 						},
 						{
@@ -700,7 +616,7 @@
 							"link": "/qtsl//read/chapter31/poem"
 						},
 						{
-							"text": "卷三十一按行分析",
+							"text": "卷三十一按行阅读",
 							"link": "/qtsl//read/chapter31/line"
 						},
 						{
@@ -719,7 +635,7 @@
 							"link": "/qtsl//read/chapter32/poem"
 						},
 						{
-							"text": "卷三十二按行分析",
+							"text": "卷三十二按行阅读",
 							"link": "/qtsl//read/chapter32/line"
 						},
 						{
@@ -738,7 +654,7 @@
 							"link": "/qtsl//read/chapter33/poem"
 						},
 						{
-							"text": "卷三十三按行分析",
+							"text": "卷三十三按行阅读",
 							"link": "/qtsl//read/chapter33/line"
 						},
 						{
@@ -757,7 +673,7 @@
 							"link": "/qtsl//read/chapter34/poem"
 						},
 						{
-							"text": "卷三十四按行分析",
+							"text": "卷三十四按行阅读",
 							"link": "/qtsl//read/chapter34/line"
 						},
 						{
@@ -776,7 +692,7 @@
 							"link": "/qtsl//read/chapter35/poem"
 						},
 						{
-							"text": "卷三十五按行分析",
+							"text": "卷三十五按行阅读",
 							"link": "/qtsl//read/chapter35/line"
 						},
 						{
@@ -795,16 +711,12 @@
 							"link": "/qtsl//read/chapter36/poem"
 						},
 						{
-							"text": "卷三十六按行分析",
+							"text": "卷三十六按行阅读",
 							"link": "/qtsl//read/chapter36/line"
 						},
 						{
 							"text": "卷三十六诗人作者",
 							"link": "/qtsl//read/chapter36/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter36/notmarked"
 						}
 					]
 				},
@@ -818,16 +730,12 @@
 							"link": "/qtsl//read/chapter37/poem"
 						},
 						{
-							"text": "卷三十七按行分析",
+							"text": "卷三十七按行阅读",
 							"link": "/qtsl//read/chapter37/line"
 						},
 						{
 							"text": "卷三十七诗人作者",
 							"link": "/qtsl//read/chapter37/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter37/notmarked"
 						}
 					]
 				},
@@ -841,16 +749,12 @@
 							"link": "/qtsl//read/chapter38/poem"
 						},
 						{
-							"text": "卷三十八按行分析",
+							"text": "卷三十八按行阅读",
 							"link": "/qtsl//read/chapter38/line"
 						},
 						{
 							"text": "卷三十八诗人作者",
 							"link": "/qtsl//read/chapter38/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter38/notmarked"
 						}
 					]
 				},
@@ -864,16 +768,12 @@
 							"link": "/qtsl//read/chapter39/poem"
 						},
 						{
-							"text": "卷三十九按行分析",
+							"text": "卷三十九按行阅读",
 							"link": "/qtsl//read/chapter39/line"
 						},
 						{
 							"text": "卷三十九诗人作者",
 							"link": "/qtsl//read/chapter39/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter39/notmarked"
 						}
 					]
 				},
@@ -887,7 +787,7 @@
 							"link": "/qtsl//read/chapter40/poem"
 						},
 						{
-							"text": "卷四十按行分析",
+							"text": "卷四十按行阅读",
 							"link": "/qtsl//read/chapter40/line"
 						},
 						{
@@ -906,7 +806,7 @@
 							"link": "/qtsl//read/chapter41/poem"
 						},
 						{
-							"text": "卷四十一按行分析",
+							"text": "卷四十一按行阅读",
 							"link": "/qtsl//read/chapter41/line"
 						},
 						{
@@ -925,16 +825,12 @@
 							"link": "/qtsl//read/chapter42/poem"
 						},
 						{
-							"text": "卷四十二按行分析",
+							"text": "卷四十二按行阅读",
 							"link": "/qtsl//read/chapter42/line"
 						},
 						{
 							"text": "卷四十二诗人作者",
 							"link": "/qtsl//read/chapter42/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter42/notmarked"
 						}
 					]
 				},
@@ -948,16 +844,12 @@
 							"link": "/qtsl//read/chapter43/poem"
 						},
 						{
-							"text": "卷四十三按行分析",
+							"text": "卷四十三按行阅读",
 							"link": "/qtsl//read/chapter43/line"
 						},
 						{
 							"text": "卷四十三诗人作者",
 							"link": "/qtsl//read/chapter43/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter43/notmarked"
 						}
 					]
 				},
@@ -971,7 +863,7 @@
 							"link": "/qtsl//read/chapter44/poem"
 						},
 						{
-							"text": "卷四十四按行分析",
+							"text": "卷四十四按行阅读",
 							"link": "/qtsl//read/chapter44/line"
 						},
 						{
@@ -990,16 +882,12 @@
 							"link": "/qtsl//read/chapter45/poem"
 						},
 						{
-							"text": "卷四十五按行分析",
+							"text": "卷四十五按行阅读",
 							"link": "/qtsl//read/chapter45/line"
 						},
 						{
 							"text": "卷四十五诗人作者",
 							"link": "/qtsl//read/chapter45/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter45/notmarked"
 						}
 					]
 				},
@@ -1013,16 +901,12 @@
 							"link": "/qtsl//read/chapter46/poem"
 						},
 						{
-							"text": "卷四十六按行分析",
+							"text": "卷四十六按行阅读",
 							"link": "/qtsl//read/chapter46/line"
 						},
 						{
 							"text": "卷四十六诗人作者",
 							"link": "/qtsl//read/chapter46/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter46/notmarked"
 						}
 					]
 				},
@@ -1036,7 +920,7 @@
 							"link": "/qtsl//read/chapter47/poem"
 						},
 						{
-							"text": "卷四十七按行分析",
+							"text": "卷四十七按行阅读",
 							"link": "/qtsl//read/chapter47/line"
 						},
 						{
@@ -1055,16 +939,12 @@
 							"link": "/qtsl//read/chapter48/poem"
 						},
 						{
-							"text": "卷四十八按行分析",
+							"text": "卷四十八按行阅读",
 							"link": "/qtsl//read/chapter48/line"
 						},
 						{
 							"text": "卷四十八诗人作者",
 							"link": "/qtsl//read/chapter48/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter48/notmarked"
 						}
 					]
 				},
@@ -1078,16 +958,12 @@
 							"link": "/qtsl//read/chapter49/poem"
 						},
 						{
-							"text": "卷四十九按行分析",
+							"text": "卷四十九按行阅读",
 							"link": "/qtsl//read/chapter49/line"
 						},
 						{
 							"text": "卷四十九诗人作者",
 							"link": "/qtsl//read/chapter49/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter49/notmarked"
 						}
 					]
 				},
@@ -1101,16 +977,12 @@
 							"link": "/qtsl//read/chapter50/poem"
 						},
 						{
-							"text": "卷五十按行分析",
+							"text": "卷五十按行阅读",
 							"link": "/qtsl//read/chapter50/line"
 						},
 						{
 							"text": "卷五十诗人作者",
 							"link": "/qtsl//read/chapter50/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter50/notmarked"
 						}
 					]
 				},
@@ -1124,16 +996,12 @@
 							"link": "/qtsl//read/chapter51/poem"
 						},
 						{
-							"text": "卷五十一按行分析",
+							"text": "卷五十一按行阅读",
 							"link": "/qtsl//read/chapter51/line"
 						},
 						{
 							"text": "卷五十一诗人作者",
 							"link": "/qtsl//read/chapter51/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter51/notmarked"
 						}
 					]
 				},
@@ -1147,16 +1015,12 @@
 							"link": "/qtsl//read/chapter52/poem"
 						},
 						{
-							"text": "卷五十二按行分析",
+							"text": "卷五十二按行阅读",
 							"link": "/qtsl//read/chapter52/line"
 						},
 						{
 							"text": "卷五十二诗人作者",
 							"link": "/qtsl//read/chapter52/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter52/notmarked"
 						}
 					]
 				},
@@ -1170,7 +1034,7 @@
 							"link": "/qtsl//read/chapter53/poem"
 						},
 						{
-							"text": "卷五十三按行分析",
+							"text": "卷五十三按行阅读",
 							"link": "/qtsl//read/chapter53/line"
 						},
 						{
@@ -1189,16 +1053,12 @@
 							"link": "/qtsl//read/chapter54/poem"
 						},
 						{
-							"text": "卷五十四按行分析",
+							"text": "卷五十四按行阅读",
 							"link": "/qtsl//read/chapter54/line"
 						},
 						{
 							"text": "卷五十四诗人作者",
 							"link": "/qtsl//read/chapter54/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter54/notmarked"
 						}
 					]
 				},
@@ -1212,16 +1072,12 @@
 							"link": "/qtsl//read/chapter55/poem"
 						},
 						{
-							"text": "卷五十五按行分析",
+							"text": "卷五十五按行阅读",
 							"link": "/qtsl//read/chapter55/line"
 						},
 						{
 							"text": "卷五十五诗人作者",
 							"link": "/qtsl//read/chapter55/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter55/notmarked"
 						}
 					]
 				},
@@ -1235,7 +1091,7 @@
 							"link": "/qtsl//read/chapter56/poem"
 						},
 						{
-							"text": "卷五十六按行分析",
+							"text": "卷五十六按行阅读",
 							"link": "/qtsl//read/chapter56/line"
 						},
 						{
@@ -1254,16 +1110,12 @@
 							"link": "/qtsl//read/chapter57/poem"
 						},
 						{
-							"text": "卷五十七按行分析",
+							"text": "卷五十七按行阅读",
 							"link": "/qtsl//read/chapter57/line"
 						},
 						{
 							"text": "卷五十七诗人作者",
 							"link": "/qtsl//read/chapter57/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter57/notmarked"
 						}
 					]
 				},
@@ -1277,16 +1129,12 @@
 							"link": "/qtsl//read/chapter58/poem"
 						},
 						{
-							"text": "卷五十八按行分析",
+							"text": "卷五十八按行阅读",
 							"link": "/qtsl//read/chapter58/line"
 						},
 						{
 							"text": "卷五十八诗人作者",
 							"link": "/qtsl//read/chapter58/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter58/notmarked"
 						}
 					]
 				},
@@ -1300,7 +1148,7 @@
 							"link": "/qtsl//read/chapter59/poem"
 						},
 						{
-							"text": "卷五十九按行分析",
+							"text": "卷五十九按行阅读",
 							"link": "/qtsl//read/chapter59/line"
 						},
 						{
@@ -1319,16 +1167,12 @@
 							"link": "/qtsl//read/chapter60/poem"
 						},
 						{
-							"text": "卷六十按行分析",
+							"text": "卷六十按行阅读",
 							"link": "/qtsl//read/chapter60/line"
 						},
 						{
 							"text": "卷六十诗人作者",
 							"link": "/qtsl//read/chapter60/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter60/notmarked"
 						}
 					]
 				},
@@ -1342,16 +1186,12 @@
 							"link": "/qtsl//read/chapter61/poem"
 						},
 						{
-							"text": "卷六十一按行分析",
+							"text": "卷六十一按行阅读",
 							"link": "/qtsl//read/chapter61/line"
 						},
 						{
 							"text": "卷六十一诗人作者",
 							"link": "/qtsl//read/chapter61/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter61/notmarked"
 						}
 					]
 				},
@@ -1365,16 +1205,12 @@
 							"link": "/qtsl//read/chapter62/poem"
 						},
 						{
-							"text": "卷六十二按行分析",
+							"text": "卷六十二按行阅读",
 							"link": "/qtsl//read/chapter62/line"
 						},
 						{
 							"text": "卷六十二诗人作者",
 							"link": "/qtsl//read/chapter62/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter62/notmarked"
 						}
 					]
 				},
@@ -1388,16 +1224,12 @@
 							"link": "/qtsl//read/chapter63/poem"
 						},
 						{
-							"text": "卷六十三按行分析",
+							"text": "卷六十三按行阅读",
 							"link": "/qtsl//read/chapter63/line"
 						},
 						{
 							"text": "卷六十三诗人作者",
 							"link": "/qtsl//read/chapter63/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter63/notmarked"
 						}
 					]
 				},
@@ -1411,7 +1243,7 @@
 							"link": "/qtsl//read/chapter64/poem"
 						},
 						{
-							"text": "卷六十四按行分析",
+							"text": "卷六十四按行阅读",
 							"link": "/qtsl//read/chapter64/line"
 						},
 						{
@@ -1430,7 +1262,7 @@
 							"link": "/qtsl//read/chapter65/poem"
 						},
 						{
-							"text": "卷六十五按行分析",
+							"text": "卷六十五按行阅读",
 							"link": "/qtsl//read/chapter65/line"
 						},
 						{
@@ -1449,7 +1281,7 @@
 							"link": "/qtsl//read/chapter66/poem"
 						},
 						{
-							"text": "卷六十六按行分析",
+							"text": "卷六十六按行阅读",
 							"link": "/qtsl//read/chapter66/line"
 						},
 						{
@@ -1468,7 +1300,7 @@
 							"link": "/qtsl//read/chapter67/poem"
 						},
 						{
-							"text": "卷六十七按行分析",
+							"text": "卷六十七按行阅读",
 							"link": "/qtsl//read/chapter67/line"
 						},
 						{
@@ -1487,16 +1319,12 @@
 							"link": "/qtsl//read/chapter68/poem"
 						},
 						{
-							"text": "卷六十八按行分析",
+							"text": "卷六十八按行阅读",
 							"link": "/qtsl//read/chapter68/line"
 						},
 						{
 							"text": "卷六十八诗人作者",
 							"link": "/qtsl//read/chapter68/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter68/notmarked"
 						}
 					]
 				},
@@ -1510,16 +1338,12 @@
 							"link": "/qtsl//read/chapter69/poem"
 						},
 						{
-							"text": "卷六十九按行分析",
+							"text": "卷六十九按行阅读",
 							"link": "/qtsl//read/chapter69/line"
 						},
 						{
 							"text": "卷六十九诗人作者",
 							"link": "/qtsl//read/chapter69/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter69/notmarked"
 						}
 					]
 				},
@@ -1533,7 +1357,7 @@
 							"link": "/qtsl//read/chapter70/poem"
 						},
 						{
-							"text": "卷七十按行分析",
+							"text": "卷七十按行阅读",
 							"link": "/qtsl//read/chapter70/line"
 						},
 						{
@@ -1552,7 +1376,7 @@
 							"link": "/qtsl//read/chapter71/poem"
 						},
 						{
-							"text": "卷七十一按行分析",
+							"text": "卷七十一按行阅读",
 							"link": "/qtsl//read/chapter71/line"
 						},
 						{
@@ -1571,7 +1395,7 @@
 							"link": "/qtsl//read/chapter72/poem"
 						},
 						{
-							"text": "卷七十二按行分析",
+							"text": "卷七十二按行阅读",
 							"link": "/qtsl//read/chapter72/line"
 						},
 						{
@@ -1590,16 +1414,12 @@
 							"link": "/qtsl//read/chapter73/poem"
 						},
 						{
-							"text": "卷七十三按行分析",
+							"text": "卷七十三按行阅读",
 							"link": "/qtsl//read/chapter73/line"
 						},
 						{
 							"text": "卷七十三诗人作者",
 							"link": "/qtsl//read/chapter73/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter73/notmarked"
 						}
 					]
 				},
@@ -1613,7 +1433,7 @@
 							"link": "/qtsl//read/chapter74/poem"
 						},
 						{
-							"text": "卷七十四按行分析",
+							"text": "卷七十四按行阅读",
 							"link": "/qtsl//read/chapter74/line"
 						},
 						{
@@ -1632,16 +1452,12 @@
 							"link": "/qtsl//read/chapter75/poem"
 						},
 						{
-							"text": "卷七十五按行分析",
+							"text": "卷七十五按行阅读",
 							"link": "/qtsl//read/chapter75/line"
 						},
 						{
 							"text": "卷七十五诗人作者",
 							"link": "/qtsl//read/chapter75/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter75/notmarked"
 						}
 					]
 				},
@@ -1655,16 +1471,12 @@
 							"link": "/qtsl//read/chapter76/poem"
 						},
 						{
-							"text": "卷七十六按行分析",
+							"text": "卷七十六按行阅读",
 							"link": "/qtsl//read/chapter76/line"
 						},
 						{
 							"text": "卷七十六诗人作者",
 							"link": "/qtsl//read/chapter76/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter76/notmarked"
 						}
 					]
 				},
@@ -1678,7 +1490,7 @@
 							"link": "/qtsl//read/chapter77/poem"
 						},
 						{
-							"text": "卷七十七按行分析",
+							"text": "卷七十七按行阅读",
 							"link": "/qtsl//read/chapter77/line"
 						},
 						{
@@ -1697,16 +1509,12 @@
 							"link": "/qtsl//read/chapter78/poem"
 						},
 						{
-							"text": "卷七十八按行分析",
+							"text": "卷七十八按行阅读",
 							"link": "/qtsl//read/chapter78/line"
 						},
 						{
 							"text": "卷七十八诗人作者",
 							"link": "/qtsl//read/chapter78/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter78/notmarked"
 						}
 					]
 				},
@@ -1720,7 +1528,7 @@
 							"link": "/qtsl//read/chapter79/poem"
 						},
 						{
-							"text": "卷七十九按行分析",
+							"text": "卷七十九按行阅读",
 							"link": "/qtsl//read/chapter79/line"
 						},
 						{
@@ -1739,7 +1547,7 @@
 							"link": "/qtsl//read/chapter80/poem"
 						},
 						{
-							"text": "卷八十按行分析",
+							"text": "卷八十按行阅读",
 							"link": "/qtsl//read/chapter80/line"
 						},
 						{
@@ -1758,7 +1566,7 @@
 							"link": "/qtsl//read/chapter81/poem"
 						},
 						{
-							"text": "卷八十一按行分析",
+							"text": "卷八十一按行阅读",
 							"link": "/qtsl//read/chapter81/line"
 						},
 						{
@@ -1777,7 +1585,7 @@
 							"link": "/qtsl//read/chapter82/poem"
 						},
 						{
-							"text": "卷八十二按行分析",
+							"text": "卷八十二按行阅读",
 							"link": "/qtsl//read/chapter82/line"
 						},
 						{
@@ -1796,16 +1604,12 @@
 							"link": "/qtsl//read/chapter83/poem"
 						},
 						{
-							"text": "卷八十三按行分析",
+							"text": "卷八十三按行阅读",
 							"link": "/qtsl//read/chapter83/line"
 						},
 						{
 							"text": "卷八十三诗人作者",
 							"link": "/qtsl//read/chapter83/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter83/notmarked"
 						}
 					]
 				},
@@ -1819,16 +1623,12 @@
 							"link": "/qtsl//read/chapter84/poem"
 						},
 						{
-							"text": "卷八十四按行分析",
+							"text": "卷八十四按行阅读",
 							"link": "/qtsl//read/chapter84/line"
 						},
 						{
 							"text": "卷八十四诗人作者",
 							"link": "/qtsl//read/chapter84/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter84/notmarked"
 						}
 					]
 				},
@@ -1842,16 +1642,12 @@
 							"link": "/qtsl//read/chapter85/poem"
 						},
 						{
-							"text": "卷八十五按行分析",
+							"text": "卷八十五按行阅读",
 							"link": "/qtsl//read/chapter85/line"
 						},
 						{
 							"text": "卷八十五诗人作者",
 							"link": "/qtsl//read/chapter85/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter85/notmarked"
 						}
 					]
 				},
@@ -1865,16 +1661,12 @@
 							"link": "/qtsl//read/chapter86/poem"
 						},
 						{
-							"text": "卷八十六按行分析",
+							"text": "卷八十六按行阅读",
 							"link": "/qtsl//read/chapter86/line"
 						},
 						{
 							"text": "卷八十六诗人作者",
 							"link": "/qtsl//read/chapter86/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter86/notmarked"
 						}
 					]
 				},
@@ -1888,16 +1680,12 @@
 							"link": "/qtsl//read/chapter87/poem"
 						},
 						{
-							"text": "卷八十七按行分析",
+							"text": "卷八十七按行阅读",
 							"link": "/qtsl//read/chapter87/line"
 						},
 						{
 							"text": "卷八十七诗人作者",
 							"link": "/qtsl//read/chapter87/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter87/notmarked"
 						}
 					]
 				},
@@ -1911,16 +1699,12 @@
 							"link": "/qtsl//read/chapter88/poem"
 						},
 						{
-							"text": "卷八十八按行分析",
+							"text": "卷八十八按行阅读",
 							"link": "/qtsl//read/chapter88/line"
 						},
 						{
 							"text": "卷八十八诗人作者",
 							"link": "/qtsl//read/chapter88/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter88/notmarked"
 						}
 					]
 				},
@@ -1934,16 +1718,12 @@
 							"link": "/qtsl//read/chapter89/poem"
 						},
 						{
-							"text": "卷八十九按行分析",
+							"text": "卷八十九按行阅读",
 							"link": "/qtsl//read/chapter89/line"
 						},
 						{
 							"text": "卷八十九诗人作者",
 							"link": "/qtsl//read/chapter89/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter89/notmarked"
 						}
 					]
 				},
@@ -1957,7 +1737,7 @@
 							"link": "/qtsl//read/chapter90/poem"
 						},
 						{
-							"text": "卷九十按行分析",
+							"text": "卷九十按行阅读",
 							"link": "/qtsl//read/chapter90/line"
 						},
 						{
@@ -1976,16 +1756,12 @@
 							"link": "/qtsl//read/chapter91/poem"
 						},
 						{
-							"text": "卷九十一按行分析",
+							"text": "卷九十一按行阅读",
 							"link": "/qtsl//read/chapter91/line"
 						},
 						{
 							"text": "卷九十一诗人作者",
 							"link": "/qtsl//read/chapter91/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter91/notmarked"
 						}
 					]
 				},
@@ -1999,16 +1775,12 @@
 							"link": "/qtsl//read/chapter92/poem"
 						},
 						{
-							"text": "卷九十二按行分析",
+							"text": "卷九十二按行阅读",
 							"link": "/qtsl//read/chapter92/line"
 						},
 						{
 							"text": "卷九十二诗人作者",
 							"link": "/qtsl//read/chapter92/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter92/notmarked"
 						}
 					]
 				},
@@ -2022,16 +1794,12 @@
 							"link": "/qtsl//read/chapter93/poem"
 						},
 						{
-							"text": "卷九十三按行分析",
+							"text": "卷九十三按行阅读",
 							"link": "/qtsl//read/chapter93/line"
 						},
 						{
 							"text": "卷九十三诗人作者",
 							"link": "/qtsl//read/chapter93/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter93/notmarked"
 						}
 					]
 				},
@@ -2045,16 +1813,12 @@
 							"link": "/qtsl//read/chapter94/poem"
 						},
 						{
-							"text": "卷九十四按行分析",
+							"text": "卷九十四按行阅读",
 							"link": "/qtsl//read/chapter94/line"
 						},
 						{
 							"text": "卷九十四诗人作者",
 							"link": "/qtsl//read/chapter94/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter94/notmarked"
 						}
 					]
 				},
@@ -2068,7 +1832,7 @@
 							"link": "/qtsl//read/chapter95/poem"
 						},
 						{
-							"text": "卷九十五按行分析",
+							"text": "卷九十五按行阅读",
 							"link": "/qtsl//read/chapter95/line"
 						},
 						{
@@ -2087,16 +1851,12 @@
 							"link": "/qtsl//read/chapter96/poem"
 						},
 						{
-							"text": "卷九十六按行分析",
+							"text": "卷九十六按行阅读",
 							"link": "/qtsl//read/chapter96/line"
 						},
 						{
 							"text": "卷九十六诗人作者",
 							"link": "/qtsl//read/chapter96/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter96/notmarked"
 						}
 					]
 				},
@@ -2110,16 +1870,12 @@
 							"link": "/qtsl//read/chapter97/poem"
 						},
 						{
-							"text": "卷九十七按行分析",
+							"text": "卷九十七按行阅读",
 							"link": "/qtsl//read/chapter97/line"
 						},
 						{
 							"text": "卷九十七诗人作者",
 							"link": "/qtsl//read/chapter97/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter97/notmarked"
 						}
 					]
 				},
@@ -2133,16 +1889,12 @@
 							"link": "/qtsl//read/chapter98/poem"
 						},
 						{
-							"text": "卷九十八按行分析",
+							"text": "卷九十八按行阅读",
 							"link": "/qtsl//read/chapter98/line"
 						},
 						{
 							"text": "卷九十八诗人作者",
 							"link": "/qtsl//read/chapter98/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter98/notmarked"
 						}
 					]
 				},
@@ -2156,16 +1908,12 @@
 							"link": "/qtsl//read/chapter99/poem"
 						},
 						{
-							"text": "卷九十九按行分析",
+							"text": "卷九十九按行阅读",
 							"link": "/qtsl//read/chapter99/line"
 						},
 						{
 							"text": "卷九十九诗人作者",
 							"link": "/qtsl//read/chapter99/author"
-						},
-						{
-							"text": "未注标点诗歌",
-							"link": "/qtsl//read/chapter99/notmarked"
 						}
 					]
 				},
@@ -2179,7 +1927,7 @@
 							"link": "/qtsl//read/chapter100/poem"
 						},
 						{
-							"text": "卷一百按行分析",
+							"text": "卷一百按行阅读",
 							"link": "/qtsl//read/chapter100/line"
 						},
 						{

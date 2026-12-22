@@ -1,688 +1,786 @@
 {
   "儲光羲": {
     "author": "儲光羲",
-    "authordesc": "光羲兖州人登開元進士第又詔中書試文章歴監察御史禄山反受偽署賊平貶死\n顧况序云儲公進士高第與崔國輔員外綦母潛著作同時其明年擢侍御史常建少府王龍標昌齡皆當時之秀而侍御聲價隱隱轥轢諸子其文篇賦論七十卷雖無雲雷之㑹而意氣相感扶危急病有賢達之風失身賊廷竟陷危邦士生不融何以言命然窺其鴻黄窈邃之氣金石管磬之聲如登瑤臺而進玉府靈篇邃宇景物寥映緑流翠草嘉禾瑞鳥不足稱珍\n殷璠云儲公詩格高調逸趣逺情深削盡常言挾風騷之迹得浩然之氣\n欒城遺言云儲公高處似陶淵明平處似王摩詰",
+    "authordesc": "光羲，兖州人。登開元進士第，又詔中書試文章，歴監察御史。禄山反，受偽署，賊平，貶死。\n\n顧况序云：儲公進士高第，與崔國輔員外、綦母潛著作同時。其明年，擢侍御史。常建少府、王龍標昌齡，皆當時之秀，而侍御聲價隱隱轥轢諸子。其文篇賦論七十卷，雖無雲雷之㑹，而意氣相感，扶危急病，有賢達之風。失身賊廷，竟陷危邦，士生不融，何以言命？然窺其鴻黄窈邃之氣，金石管磬之聲，如登瑤臺而進玉府，靈篇邃宇，景物寥映，緑流翠草，嘉禾瑞鳥，不足稱珍。\n\n殷璠云：儲公詩格高調逸，趣逺情深，削盡常言，挾風騷之迹，得浩然之氣。\n\n欒城遺言云：儲公高處似陶淵明，平處似王摩詰。",
+    "period": "盛唐",
     "charstyleMap": {
       "古體詩": [
         {
-          "id": 58892,
+          "id": 11315,
           "uid": "poem-17-1",
           "title": "野田黄雀行",
           "titledesc": "",
+          "firstline": "嘖嘖野田雀",
           "poemindex": 1
         },
         {
-          "id": 58893,
+          "id": 11316,
           "uid": "poem-17-2",
           "title": "樵父詞",
           "titledesc": "",
+          "firstline": "山北饒朽木",
           "poemindex": 2
         },
         {
-          "id": 58894,
+          "id": 11317,
           "uid": "poem-17-3",
           "title": "漁父詞",
           "titledesc": "",
+          "firstline": "澤魚好鳴水",
           "poemindex": 3
         },
         {
-          "id": 58895,
+          "id": 11318,
           "uid": "poem-17-4",
           "title": "牧童詞",
           "titledesc": "",
+          "firstline": "不言牧田逺不道牧陂深所念牛馴擾不亂牧童心…",
           "poemindex": 4
         },
         {
-          "id": 58896,
+          "id": 11319,
           "uid": "poem-17-5",
           "title": "采蓮詞",
           "titledesc": "",
+          "firstline": "淺渚荇花繁",
           "poemindex": 5
         },
         {
-          "id": 58897,
+          "id": 11320,
           "uid": "poem-17-6",
           "title": "采菱詞",
           "titledesc": "",
+          "firstline": "濁水菱葉肥",
           "poemindex": 6
         },
         {
-          "id": 58898,
+          "id": 11321,
           "uid": "poem-17-7",
           "title": "射雉詞",
           "titledesc": "",
+          "firstline": "曝暄理新翳",
           "poemindex": 7
         },
         {
-          "id": 58899,
+          "id": 11322,
           "uid": "poem-17-8",
           "title": "猛虎詞",
           "titledesc": "",
+          "firstline": "寒亦不憂雪",
           "poemindex": 8
         },
         {
-          "id": 58900,
+          "id": 11323,
           "uid": "poem-17-9",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "混沌本無象",
           "poemindex": 9
         },
         {
-          "id": 58901,
+          "id": 11324,
           "uid": "poem-17-10",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "秋氣肅天地",
           "poemindex": 10
         },
         {
-          "id": 58902,
+          "id": 11325,
           "uid": "poem-17-11",
           "title": "效古",
           "titledesc": "",
+          "firstline": "晨登涼風臺",
           "poemindex": 11
         },
         {
-          "id": 58903,
+          "id": 11326,
           "uid": "poem-17-12",
           "title": "效古",
           "titledesc": "",
+          "firstline": "東風吹大河",
           "poemindex": 12
         },
         {
-          "id": 58904,
+          "id": 11327,
           "uid": "poem-17-13",
           "title": "酬綦母校書夢遊耶溪見贈之作",
           "titledesc": "",
+          "firstline": "校文在仙掖",
           "poemindex": 13
         },
         {
-          "id": 58905,
+          "id": 11328,
           "uid": "poem-17-14",
           "title": "使過彈箏峽作",
           "titledesc": "",
+          "firstline": "烏雀知天雪羣飛復羣鳴原田無遺粟日暮滿空城…",
           "poemindex": 14
         },
         {
-          "id": 58906,
+          "id": 11329,
           "uid": "poem-17-15",
           "title": "述華清宫〈天寶六載冬十月皇帝如驪山温泉宫名其宫曰華清〉",
           "titledesc": "",
+          "firstline": "上在蓬萊宫",
           "poemindex": 15
         },
         {
-          "id": 58907,
+          "id": 11330,
           "uid": "poem-17-16",
           "title": "述華清宫〈天寶六載冬十月皇帝如驪山温泉宫名其宫曰華清〉",
           "titledesc": "",
+          "firstline": "上出蓬萊時",
           "poemindex": 16
         },
         {
-          "id": 58908,
+          "id": 11331,
           "uid": "poem-17-17",
           "title": "述華清宫〈天寶六載冬十月皇帝如驪山温泉宫名其宫曰華清〉",
           "titledesc": "",
+          "firstline": "昔在軒轅朝",
           "poemindex": 17
         },
         {
-          "id": 58909,
+          "id": 11332,
           "uid": "poem-17-18",
           "title": "述華清宫〈天寶六載冬十月皇帝如驪山温泉宫名其宫曰華清〉",
           "titledesc": "",
+          "firstline": "正月開陽和",
           "poemindex": 18
         },
         {
-          "id": 58910,
+          "id": 11333,
           "uid": "poem-17-19",
           "title": "述華清宫〈天寶六載冬十月皇帝如驪山温泉宫名其宫曰華清〉",
           "titledesc": "",
+          "firstline": "上林神君宫",
           "poemindex": 19
         },
         {
-          "id": 58911,
+          "id": 11334,
           "uid": "poem-17-20",
           "title": "池邊鶴",
           "titledesc": "",
+          "firstline": "舞鶴傍池邊",
           "poemindex": 20
         },
         {
-          "id": 58912,
+          "id": 11335,
           "uid": "poem-17-21",
           "title": "釣魚灣",
           "titledesc": "",
+          "firstline": "垂釣緑灣春",
           "poemindex": 21
         },
         {
-          "id": 58913,
+          "id": 11336,
           "uid": "poem-17-22",
           "title": "題太玄觀",
           "titledesc": "",
+          "firstline": "門外車馬喧",
           "poemindex": 22
         },
         {
-          "id": 58914,
+          "id": 11337,
           "uid": "poem-17-23",
           "title": "喫茗粥作",
           "titledesc": "",
+          "firstline": "當晝暑氣盛",
           "poemindex": 23
         },
         {
-          "id": 58915,
+          "id": 11338,
           "uid": "poem-17-24",
           "title": "泛茅山東谿",
           "titledesc": "",
+          "firstline": "清晨登仙峯",
           "poemindex": 24
         },
         {
-          "id": 58916,
+          "id": 11339,
           "uid": "poem-17-25",
           "title": "過新豐道中〈二十八年有詔種果〉",
           "titledesc": "",
+          "firstline": "西下長樂坂",
           "poemindex": 25
         },
         {
-          "id": 58917,
+          "id": 11340,
           "uid": "poem-17-26",
           "title": "泊舟貽潘少府〈時潘在後浦〉",
           "titledesc": "",
+          "firstline": "行子苦風潮",
           "poemindex": 26
         },
         {
-          "id": 58918,
+          "id": 11341,
           "uid": "poem-17-27",
           "title": "仲夏入園中東陂",
           "titledesc": "",
+          "firstline": "方塘深且廣",
           "poemindex": 27
         },
         {
-          "id": 58919,
+          "id": 11342,
           "uid": "poem-17-28",
           "title": "終南幽居獻蘓侍郎〈時拜太祝未上〉",
           "titledesc": "",
+          "firstline": "暮春天氣和",
           "poemindex": 28
         },
         {
-          "id": 58920,
+          "id": 11343,
           "uid": "poem-17-29",
           "title": "終南幽居獻蘓侍郎〈時拜太祝未上〉",
           "titledesc": "",
+          "firstline": "中嵗尚㣲道始知將谷神抗䇿還南山水木自相親…",
           "poemindex": 29
         },
         {
-          "id": 58921,
+          "id": 11344,
           "uid": "poem-17-30",
           "title": "終南幽居獻蘓侍郎〈時拜太祝未上〉",
           "titledesc": "",
+          "firstline": "卜築青巖裏",
           "poemindex": 30
         },
         {
-          "id": 58922,
+          "id": 11345,
           "uid": "poem-17-31",
           "title": "田家即事",
           "titledesc": "",
+          "firstline": "蒲葉日已長",
           "poemindex": 31
         },
         {
-          "id": 58923,
+          "id": 11346,
           "uid": "poem-17-32",
           "title": "同王十三維偶然作",
           "titledesc": "",
+          "firstline": "仲夏日中時",
           "poemindex": 32
         },
         {
-          "id": 58924,
+          "id": 11347,
           "uid": "poem-17-33",
           "title": "同王十三維偶然作",
           "titledesc": "",
+          "firstline": "北山種松栢南山種蒺藜出入雖同趣所尚各有宜…",
           "poemindex": 33
         },
         {
-          "id": 58925,
+          "id": 11348,
           "uid": "poem-17-34",
           "title": "同王十三維偶然作",
           "titledesc": "",
+          "firstline": "野老本貧賤",
           "poemindex": 34
         },
         {
-          "id": 58926,
+          "id": 11349,
           "uid": "poem-17-35",
           "title": "同王十三維偶然作",
           "titledesc": "",
+          "firstline": "浮雲在空虚",
           "poemindex": 35
         },
         {
-          "id": 58927,
+          "id": 11350,
           "uid": "poem-17-36",
           "title": "同王十三維偶然作",
           "titledesc": "",
+          "firstline": "黃河流向東",
           "poemindex": 36
         },
         {
-          "id": 58928,
+          "id": 11351,
           "uid": "poem-17-37",
           "title": "同王十三維偶然作",
           "titledesc": "",
+          "firstline": "日暮登春山",
           "poemindex": 37
         },
         {
-          "id": 58929,
+          "id": 11352,
           "uid": "poem-17-38",
           "title": "同王十三維偶然作",
           "titledesc": "",
+          "firstline": "空山暮雨來",
           "poemindex": 38
         },
         {
-          "id": 58930,
+          "id": 11353,
           "uid": "poem-17-39",
           "title": "田家雜興",
           "titledesc": "",
+          "firstline": "春至鶬鶊鳴",
           "poemindex": 39
         },
         {
-          "id": 58931,
+          "id": 11354,
           "uid": "poem-17-40",
           "title": "田家雜興",
           "titledesc": "",
+          "firstline": "衆人恥貧賤",
           "poemindex": 40
         },
         {
-          "id": 58932,
+          "id": 11355,
           "uid": "poem-17-41",
           "title": "田家雜興",
           "titledesc": "",
+          "firstline": "逍遙阡陌上",
           "poemindex": 41
         },
         {
-          "id": 58933,
+          "id": 11356,
           "uid": "poem-17-42",
           "title": "田家雜興",
           "titledesc": "",
+          "firstline": "田家趣隴畆當晝掩虚闗鄰里無煙火兒童共幽閒…",
           "poemindex": 42
         },
         {
-          "id": 58934,
+          "id": 11357,
           "uid": "poem-17-43",
           "title": "田家雜興",
           "titledesc": "",
+          "firstline": "貧士養情性不復知憂樂去年行賣畚留滯南陽郭…",
           "poemindex": 43
         },
         {
-          "id": 58935,
+          "id": 11358,
           "uid": "poem-17-44",
           "title": "田家雜興",
           "titledesc": "",
+          "firstline": "楚山有高士",
           "poemindex": 44
         },
         {
-          "id": 58936,
+          "id": 11359,
           "uid": "poem-17-45",
           "title": "田家雜興",
           "titledesc": "",
+          "firstline": "梧桐蔭我門",
           "poemindex": 45
         },
         {
-          "id": 58937,
+          "id": 11360,
           "uid": "poem-17-46",
           "title": "田家雜興",
           "titledesc": "",
+          "firstline": "種桑百餘樹",
           "poemindex": 46
         },
         {
-          "id": 58938,
+          "id": 11361,
           "uid": "poem-17-47",
           "title": "題辨覺精舎",
           "titledesc": "",
+          "firstline": "朝隨秋雲陰",
           "poemindex": 47
         },
         {
-          "id": 58939,
+          "id": 11362,
           "uid": "poem-17-48",
           "title": "行次田家澳梁作",
           "titledesc": "",
+          "firstline": "田家俯長道",
           "poemindex": 48
         },
         {
-          "id": 58940,
+          "id": 11363,
           "uid": "poem-17-49",
           "title": "秋次灞亭寄申大",
           "titledesc": "",
+          "firstline": "橘柚植寒陵",
           "poemindex": 49
         },
         {
-          "id": 58941,
+          "id": 11364,
           "uid": "poem-17-50",
           "title": "晩霽中園喜赦作",
           "titledesc": "",
+          "firstline": "五月黄梅時",
           "poemindex": 50
         },
         {
-          "id": 58942,
+          "id": 11365,
           "uid": "poem-17-51",
           "title": "夏日尋藍田唐丞登髙宴集",
           "titledesc": "",
+          "firstline": "東望春明門",
           "poemindex": 51
         },
         {
-          "id": 58943,
+          "id": 11366,
           "uid": "poem-17-52",
           "title": "同諸公登慈恩寺塔",
           "titledesc": "",
+          "firstline": "金祠起眞宇",
           "poemindex": 52
         },
         {
-          "id": 58944,
+          "id": 11367,
           "uid": "poem-17-53",
           "title": "同諸公秋霽曲江俯見南山",
           "titledesc": "",
+          "firstline": "天靜終南髙",
           "poemindex": 53
         },
         {
-          "id": 58945,
+          "id": 11368,
           "uid": "poem-17-54",
           "title": "貽劉髙士别",
           "titledesc": "",
+          "firstline": "夙駕出東城",
           "poemindex": 54
         },
         {
-          "id": 58946,
+          "id": 11369,
           "uid": "poem-17-55",
           "title": "山中貽崔六琪華",
           "titledesc": "",
+          "firstline": "恍惚登髙嶺",
           "poemindex": 55
         },
         {
-          "id": 58947,
+          "id": 11370,
           "uid": "poem-17-56",
           "title": "鞏城南河作寄徐三景暉",
           "titledesc": "",
+          "firstline": "初年雨𠉀遲",
           "poemindex": 56
         },
         {
-          "id": 58948,
+          "id": 11371,
           "uid": "poem-17-57",
           "title": "華陰作貽祖三詠",
           "titledesc": "",
+          "firstline": "朝行敷水上",
           "poemindex": 57
         },
         {
-          "id": 58949,
+          "id": 11372,
           "uid": "poem-17-58",
           "title": "閒居",
           "titledesc": "",
+          "firstline": "薄遊何所愧",
           "poemindex": 58
         },
         {
-          "id": 58950,
+          "id": 11373,
           "uid": "poem-17-59",
           "title": "同王十三維哭殷遙",
           "titledesc": "",
+          "firstline": "生理無不盡",
           "poemindex": 59
         },
         {
-          "id": 58951,
+          "id": 11374,
           "uid": "poem-17-60",
           "title": "新豐主人",
           "titledesc": "",
+          "firstline": "新豐主人新酒熟",
           "poemindex": 60
         },
         {
-          "id": 58952,
+          "id": 11375,
           "uid": "poem-17-61",
           "title": "薔薇篇",
           "titledesc": "",
+          "firstline": "裊裊長數尋",
           "poemindex": 61
         }
       ],
       "近體詩": [
         {
-          "id": 58953,
+          "id": 11376,
           "uid": "poem-17-62",
           "title": "臨江亭五咏〈并序〉",
-          "titledesc": "建業為都舊矣晉主來此而禮物盡備雖云在徳亦云在險京口其地也嗚呼有邦國者有廢興焉自晉及陳五世遞嬗以今懷古五篇為咏臨江亭得其勝槩寄以興言雖未及乎辯士亦其志也",
+          "titledesc": "建業為都舊矣，晉主來此，而禮物盡備。雖云在徳，亦云在險，京口其地也。嗚呼！有邦國者，有廢興焉。自晉及陳，五世遞嬗。以今懷古，五篇為咏。臨江亭得其勝槩，寄以興言，雖未及乎辯士，亦其志也。",
+          "firstline": "晉家南作帝",
           "poemindex": 62
         },
         {
-          "id": 58954,
+          "id": 11377,
           "uid": "poem-17-63",
           "title": "臨江亭五咏〈并序〉",
-          "titledesc": "建業為都舊矣晉主來此而禮物盡備雖云在徳亦云在險京口其地也嗚呼有邦國者有廢興焉自晉及陳五世遞嬗以今懷古五篇為咏臨江亭得其勝槩寄以興言雖未及乎辯士亦其志也",
+          "titledesc": "建業為都舊矣，晉主來此，而禮物盡備。雖云在徳，亦云在險，京口其地也。嗚呼！有邦國者，有廢興焉。自晉及陳，五世遞嬗。以今懷古，五篇為咏。臨江亭得其勝槩，寄以興言，雖未及乎辯士，亦其志也。",
+          "firstline": "山横小苑前",
           "poemindex": 63
         },
         {
-          "id": 58955,
+          "id": 11378,
           "uid": "poem-17-64",
           "title": "臨江亭五咏〈并序〉",
-          "titledesc": "建業為都舊矣晉主來此而禮物盡備雖云在徳亦云在險京口其地也嗚呼有邦國者有廢興焉自晉及陳五世遞嬗以今懷古五篇為咏臨江亭得其勝槩寄以興言雖未及乎辯士亦其志也",
+          "titledesc": "建業為都舊矣，晉主來此，而禮物盡備。雖云在徳，亦云在險，京口其地也。嗚呼！有邦國者，有廢興焉。自晉及陳，五世遞嬗。以今懷古，五篇為咏。臨江亭得其勝槩，寄以興言，雖未及乎辯士，亦其志也。",
+          "firstline": "城頭落暮暉",
           "poemindex": 64
         },
         {
-          "id": 58956,
+          "id": 11379,
           "uid": "poem-17-65",
           "title": "臨江亭五咏〈并序〉",
-          "titledesc": "建業為都舊矣晉主來此而禮物盡備雖云在徳亦云在險京口其地也嗚呼有邦國者有廢興焉自晉及陳五世遞嬗以今懷古五篇為咏臨江亭得其勝槩寄以興言雖未及乎辯士亦其志也",
+          "titledesc": "建業為都舊矣，晉主來此，而禮物盡備。雖云在徳，亦云在險，京口其地也。嗚呼！有邦國者，有廢興焉。自晉及陳，五世遞嬗。以今懷古，五篇為咏。臨江亭得其勝槩，寄以興言，雖未及乎辯士，亦其志也。",
+          "firstline": "古木嘯寒禽",
           "poemindex": 65
         },
         {
-          "id": 58957,
+          "id": 11380,
           "uid": "poem-17-66",
           "title": "臨江亭五咏〈并序〉",
-          "titledesc": "建業為都舊矣晉主來此而禮物盡備雖云在徳亦云在險京口其地也嗚呼有邦國者有廢興焉自晉及陳五世遞嬗以今懷古五篇為咏臨江亭得其勝槩寄以興言雖未及乎辯士亦其志也",
+          "titledesc": "建業為都舊矣，晉主來此，而禮物盡備。雖云在徳，亦云在險，京口其地也。嗚呼！有邦國者，有廢興焉。自晉及陳，五世遞嬗。以今懷古，五篇為咏。臨江亭得其勝槩，寄以興言，雖未及乎辯士，亦其志也。",
+          "firstline": "京山千里過",
           "poemindex": 66
         },
         {
-          "id": 58958,
+          "id": 11381,
           "uid": "poem-17-67",
           "title": "泊江潭貽馬校書",
           "titledesc": "",
+          "firstline": "明月掛青天",
           "poemindex": 67
         },
         {
-          "id": 58959,
+          "id": 11382,
           "uid": "poem-17-68",
           "title": "夜觀妓",
           "titledesc": "",
+          "firstline": "白雪宜新舞",
           "poemindex": 68
         },
         {
-          "id": 58960,
+          "id": 11383,
           "uid": "poem-17-69",
           "title": "官莊池觀競渡",
           "titledesc": "",
+          "firstline": "落日吹簫管",
           "poemindex": 69
         },
         {
-          "id": 58961,
+          "id": 11384,
           "uid": "poem-17-70",
           "title": "霽後貽馬十二巽",
           "titledesc": "",
+          "firstline": "髙天風雨散",
           "poemindex": 70
         },
         {
-          "id": 58962,
+          "id": 11385,
           "uid": "poem-17-71",
           "title": "題山中流泉",
           "titledesc": "",
+          "firstline": "山中有流水",
           "poemindex": 71
         },
         {
-          "id": 58963,
+          "id": 11386,
           "uid": "poem-17-72",
           "title": "題陸山人樓",
           "titledesc": "",
+          "firstline": "暮聲雜初雁",
           "poemindex": 72
         },
         {
-          "id": 58964,
+          "id": 11387,
           "uid": "poem-17-73",
           "title": "漢陽即事",
           "titledesc": "",
+          "firstline": "楚國千里逺",
           "poemindex": 73
         },
         {
-          "id": 58965,
+          "id": 11388,
           "uid": "poem-17-74",
           "title": "寒夜江口泊舟",
           "titledesc": "",
+          "firstline": "寒潮信未起",
           "poemindex": 74
         },
         {
-          "id": 58966,
+          "id": 11389,
           "uid": "poem-17-75",
           "title": "苑外至龍興院作",
           "titledesc": "",
+          "firstline": "朝遊天苑外",
           "poemindex": 75
         },
         {
-          "id": 58967,
+          "id": 11390,
           "uid": "poem-17-76",
           "title": "隴頭水送别",
           "titledesc": "",
+          "firstline": "相送隴山頭",
           "poemindex": 76
         },
         {
-          "id": 58968,
+          "id": 11391,
           "uid": "poem-17-77",
           "title": "洛橋送别",
           "titledesc": "",
+          "firstline": "河橋送客舟",
           "poemindex": 77
         },
         {
-          "id": 58969,
+          "id": 11392,
           "uid": "poem-17-78",
           "title": "洛潭送人覲省",
           "titledesc": "",
+          "firstline": "清洛帶芝田",
           "poemindex": 78
         },
         {
-          "id": 58970,
+          "id": 11393,
           "uid": "poem-17-79",
           "title": "張谷田舎",
           "titledesc": "",
+          "firstline": "縣官清且儉",
           "poemindex": 79
         },
         {
-          "id": 58971,
+          "id": 11394,
           "uid": "poem-17-80",
           "title": "藍上芳茨期王維補闕〈見王維集〉",
           "titledesc": "",
+          "firstline": "山中人不見",
           "poemindex": 80
         },
         {
-          "id": 58972,
+          "id": 11395,
           "uid": "poem-17-81",
           "title": "田家即事",
           "titledesc": "",
+          "firstline": "桑柘悠悠水蘸堤",
           "poemindex": 81
         },
         {
-          "id": 58973,
+          "id": 11396,
           "uid": "poem-17-82",
           "title": "長安道",
           "titledesc": "",
+          "firstline": "鳴鞭過酒肆",
           "poemindex": 82
         },
         {
-          "id": 58974,
+          "id": 11397,
           "uid": "poem-17-83",
           "title": "長安道",
           "titledesc": "",
+          "firstline": "西行一千里",
           "poemindex": 83
         },
         {
-          "id": 58975,
+          "id": 11398,
           "uid": "poem-17-84",
           "title": "洛陽道獻吕四郎中",
           "titledesc": "",
+          "firstline": "洛水春氷開",
           "poemindex": 84
         },
         {
-          "id": 58976,
+          "id": 11399,
           "uid": "poem-17-85",
           "title": "洛陽道獻吕四郎中",
           "titledesc": "",
+          "firstline": "春風二月時",
           "poemindex": 85
         },
         {
-          "id": 58977,
+          "id": 11400,
           "uid": "poem-17-86",
           "title": "洛陽道獻吕四郎中",
           "titledesc": "",
+          "firstline": "洛水照千門",
           "poemindex": 86
         },
         {
-          "id": 58978,
+          "id": 11401,
           "uid": "poem-17-87",
           "title": "江南曲",
           "titledesc": "",
+          "firstline": "緑江深見底",
           "poemindex": 87
         },
         {
-          "id": 58979,
+          "id": 11402,
           "uid": "poem-17-88",
           "title": "江南曲",
           "titledesc": "",
+          "firstline": "逐流牽荇葉",
           "poemindex": 88
         },
         {
-          "id": 58980,
+          "id": 11403,
           "uid": "poem-17-89",
           "title": "江南曲",
           "titledesc": "",
+          "firstline": "日暮長江裏",
           "poemindex": 89
         },
         {
-          "id": 58981,
+          "id": 11404,
           "uid": "poem-17-90",
           "title": "江南曲",
           "titledesc": "",
+          "firstline": "隔江看樹色",
           "poemindex": 90
         },
         {
-          "id": 58982,
+          "id": 11405,
           "uid": "poem-17-91",
           "title": "同武平一員外遊湖",
           "titledesc": "",
+          "firstline": "竹吹留歌扇",
           "poemindex": 91
         },
         {
-          "id": 58983,
+          "id": 11406,
           "uid": "poem-17-92",
           "title": "明妃曲",
           "titledesc": "",
+          "firstline": "日暮驚沙亂雪飛",
           "poemindex": 92
         },
         {
-          "id": 58984,
+          "id": 11407,
           "uid": "poem-17-93",
           "title": "同武平一員外遊湖",
           "titledesc": "",
+          "firstline": "青林碧嶼暗相期",
           "poemindex": 93
         },
         {
-          "id": 58985,
+          "id": 11408,
           "uid": "poem-17-94",
           "title": "同武平一員外遊湖",
           "titledesc": "",
+          "firstline": "朝來仙閣聽絃歌",
           "poemindex": 94
         },
         {
-          "id": 58986,
+          "id": 11409,
           "uid": "poem-17-95",
           "title": "同武平一員外遊湖",
           "titledesc": "",
+          "firstline": "朦朧竹影蔽巖扉",
           "poemindex": 95
         },
         {
-          "id": 58987,
+          "id": 11410,
           "uid": "poem-17-96",
           "title": "同武平一員外遊湖",
           "titledesc": "",
+          "firstline": "花潭竹嶼傍幽溪",
           "poemindex": 96
         },
         {
-          "id": 58988,
+          "id": 11411,
           "uid": "poem-17-97",
           "title": "寄孫山人",
           "titledesc": "",
+          "firstline": "新林二月孤舟還",
           "poemindex": 97
         }
       ]
@@ -690,44 +788,50 @@
   },
   "嚴武": {
     "author": "嚴武",
-    "authordesc": "武字季鷹華州人中書侍郎挺之之子神氣儁朗敏於見聞弱冠哥舒翰奏充判官遷侍御史至徳中累為劍南東川節度成都尹兼御史大夫尋遷黄門侍郎復拜成都尹劍南節度等使廣徳中破吐蕃改檢校吏部尚書封鄭國公\n紀事云武年二十二為給事黄門郎明年擁旄西蜀杜甫乗醉言不謂嚴挺之乃有此子也武恚目久之曰杜審言孫子擬捋虎鬚合坐皆笑以彌縫之房太尉琯㣲有所忤憂怖成疾李太白作蜀道難為房杜危之也",
+    "authordesc": "武字季鷹，華州人。中書侍郎挺之之子。神氣儁朗，敏於見聞。弱冠，哥舒翰奏充判官，遷侍御史。至德中，累為劍南東川節度、成都尹，兼御史大夫。尋遷黄門侍郎，復拜成都尹、劍南節度等使。廣德中，破吐蕃，改檢校吏部尚書，封鄭國公。\n紀事云：武年二十二為給事黄門郎，明年擁旄西蜀。杜甫乘醉言：“不謂嚴挺之乃有此子也。”武恚目久之，曰：“杜審言孫子擬捋虎鬚。”合坐皆笑以彌縫之。房太尉琯微有所忤，憂怖成疾。李太白作《蜀道難》，為房、杜危之也。",
+    "period": "盛唐",
     "charstyleMap": {
       "古體詩": [
         {
-          "id": 58989,
+          "id": 11412,
           "uid": "poem-17-98",
           "title": "題巴州光禄寺楠木",
           "titledesc": "",
+          "firstline": "楚江長流對楚寺",
           "poemindex": 98
         }
       ],
       "近體詩": [
         {
-          "id": 58990,
+          "id": 11413,
           "uid": "poem-17-99",
           "title": "酬别杜二",
           "titledesc": "",
+          "firstline": "獨逢堯典日",
           "poemindex": 99
         },
         {
-          "id": 58991,
+          "id": 11414,
           "uid": "poem-17-100",
           "title": "寄題杜拾遺錦江野亭",
           "titledesc": "",
+          "firstline": "漫向江頭把釣竿",
           "poemindex": 100
         },
         {
-          "id": 58992,
+          "id": 11415,
           "uid": "poem-17-101",
           "title": "巴嶺答杜二見憶",
           "titledesc": "",
+          "firstline": "卧向巴山落月時",
           "poemindex": 101
         },
         {
-          "id": 58993,
+          "id": 11416,
           "uid": "poem-17-102",
           "title": "軍城早秋",
           "titledesc": "",
+          "firstline": "昨夜秋風入漢闗",
           "poemindex": 102
         }
       ]
@@ -735,14 +839,16 @@
   },
   "鄭䖍": {
     "author": "鄭䖍",
-    "authordesc": "䖍鄭州滎陽人天寶初為協律郎或告其私撰國史坐謫十年還京以不事事更為置廣文館以䖍為博士自冩其詩畫以獻帝署曰鄭䖍三絶後貶台州司户㕘軍",
+    "authordesc": "䖍，鄭州滎陽人。天寶初為協律郎，或告其私撰國史，坐謫十年。還京，以不事事，更為置廣文館，以䖍為博士。自冩其詩畫以獻，帝署曰“鄭䖍三絶”。後貶台州司户㕘軍。",
+    "period": "盛唐",
     "charstyleMap": {
       "近體詩": [
         {
-          "id": 58994,
+          "id": 11417,
           "uid": "poem-17-103",
           "title": "閨情",
           "titledesc": "",
+          "firstline": "銀鑰開香閣",
           "poemindex": 103
         }
       ]
@@ -750,14 +856,16 @@
   },
   "崔成甫": {
     "author": "崔成甫",
-    "authordesc": "成甫開元末為陜縣尉李白澤畔吟序云澤畔吟者逐臣崔公所作云代業文宗早茂才秀起家校書蓬山再尉闗輔中佐於憲車因貶湘陰流離沅湘摧悴草莽忠憤義烈形於清辭其怨者之流乎",
+    "authordesc": "成甫，開元末為陜縣尉。李白《澤畔吟序》云：“澤畔吟者，逐臣崔公所作。”云：“代業文宗，早茂才秀。起家校書蓬山，再尉闗輔，中佐於憲車，因貶湘陰。流離沅湘，摧悴草莽，忠憤義烈，形於清辭。其怨者之流乎！”",
+    "period": "盛唐",
     "charstyleMap": {
       "近體詩": [
         {
-          "id": 58995,
+          "id": 11418,
           "uid": "poem-17-104",
           "title": "贈李十二白",
           "titledesc": "",
+          "firstline": "我是瀟湘放逐臣",
           "poemindex": 104
         }
       ]
@@ -765,14 +873,16 @@
   },
   "奚賈": {
     "author": "奚賈",
-    "authordesc": "賈常建同時人",
+    "authordesc": "賈，常建同時人。",
+    "period": "盛唐",
     "charstyleMap": {
       "近體詩": [
         {
-          "id": 58996,
+          "id": 11419,
           "uid": "poem-17-105",
           "title": "尋許山人亭子",
           "titledesc": "",
+          "firstline": "桃源若逺近",
           "poemindex": 105
         }
       ]
@@ -780,21 +890,24 @@
   },
   "李康成": {
     "author": "李康成",
-    "authordesc": "康成天寶中與李杜同時撰玉臺後集",
+    "authordesc": "康成，天寶中與李、杜同時，撰《玉臺後集》。",
+    "period": "盛唐",
     "charstyleMap": {
       "古體詩": [
         {
-          "id": 58997,
+          "id": 11420,
           "uid": "poem-17-106",
           "title": "采蓮曲",
           "titledesc": "",
+          "firstline": "采蓮去月没春江曙翠鈿紅袖水中央青荷蓮子雜…",
           "poemindex": 106
         },
         {
-          "id": 58998,
+          "id": 11421,
           "uid": "poem-17-107",
           "title": "自君之出矣",
           "titledesc": "",
+          "firstline": "自君之出矣",
           "poemindex": 107
         }
       ]

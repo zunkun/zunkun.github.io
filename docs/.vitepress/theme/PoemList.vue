@@ -1,5 +1,6 @@
 <template>
   <div class="poemlists">
+    <div class="poem-main">
     <div v-for="group in groups" :key="group.key">
       <div class="group" :id="`G${group.key}`" v-if="group.type === 'collection'">
         <div class="collection-row">
@@ -37,11 +38,33 @@
         <div class="content">{{ group.content }}</div>
       </div>
     </div>
+    </div>
+
+    <aside class="poem-sidebar" aria-label="本卷诗歌目录">
+      <div class="poem-sidebar-inner">
+        <div class="poem-sidebar-title">本卷诗歌</div>
+        <nav>
+          <a
+            v-for="item in sidebarItems"
+            :key="item.uid"
+            :href="`#${item.uid}`"
+            class="poem-sidebar-link"
+            :title="item.title"
+          >
+            <span class="poem-sidebar-index">{{ item.poemindex }}</span>
+            <span class="poem-sidebar-text">{{ item.title }}</span>
+          </a>
+        </nav>
+      </div>
+    </aside>
+
+    <BackTop />
   </div>
 </template>
 
 <script setup>
-import { reactive } from 'vue';
+import { computed, reactive } from 'vue';
+import BackTop from './BackTop.vue';
 
 const props = defineProps({
   list: Array,
@@ -80,12 +103,36 @@ props?.list?.forEach(poem => {
     groups.push(poem);
   }
 });
+
+const sidebarItems = computed(() => {
+  const items = [];
+  groups.forEach(group => {
+    if (group.type === 'collection') {
+      group.list.forEach(poem => {
+        items.push({ uid: poem.uid, poemindex: poem.poemindex, title: poem.title });
+      });
+    } else {
+      items.push({ uid: group.uid, poemindex: group.poemindex, title: group.title });
+    }
+  });
+  return items;
+});
 </script>
 
 <style scoped lang="less">
 .poemlists {
   --serif: 'Noto Serif SC', 'Source Han Serif SC', 'Source Han Serif CN', 'STSong', 'SimSun', 'Songti SC', serif;
+  --poem-title-color: #1f2328;
+  position: relative;
   margin-top: 1rem;
+}
+
+:global(html.dark) .poemlists {
+  --poem-title-color: #f2f3f5;
+}
+
+.poem-sidebar {
+  display: none;
 }
 
 /* ---------- 组诗（乐府等）标题 ---------- */
@@ -124,31 +171,44 @@ props?.list?.forEach(poem => {
   margin-bottom: 1rem;
 }
 
-/* ---------- 单首诗：左对齐排版 ---------- */
+/* ---------- 单首诗：文章式排版 ---------- */
 .poem {
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr);
+  column-gap: 0.9rem;
+  row-gap: 0.55rem;
   text-align: left;
-  padding: 1.5rem 0.25rem 1.4rem;
-  border-bottom: 1px dashed var(--vp-c-divider);
+  padding: 1.5rem 0.25rem;
+  border-top: 1px dashed var(--vp-c-divider);
+  scroll-margin-top: calc(var(--vp-nav-height) + 1rem);
 }
 
-.poemlists > div:last-child .poem:last-child {
-  border-bottom: none;
+.poemlists > div:first-child > .poem:first-child {
+  border-top: none;
+  padding-top: 0.75rem;
 }
 
 .poemindex {
-  display: inline-block;
-  font-size: 0.8rem;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.1em;
+  grid-column: 1;
+  grid-row: 1;
+  align-self: stretch;
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
   color: var(--vp-c-text-3);
-  margin-right: 0.6rem;
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+  line-height: 1;
 }
 
 .poem-head {
-  display: inline-flex;
+  grid-column: 2;
+  display: flex;
   align-items: baseline;
   flex-wrap: wrap;
-  gap: 0.35rem 0.9rem;
+  gap: 0.35rem 0.85rem;
 }
 
 .title-link {
@@ -164,70 +224,163 @@ props?.list?.forEach(poem => {
 
 .poem-title {
   font-family: var(--serif);
-  font-size: 1.3rem;
+  font-size: 1.24rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   line-height: 1.6;
-  color: var(--vp-c-text-1);
-}
-
-.title-link:hover .poem-title {
-  color: var(--vp-c-brand-1);
+  color: var(--poem-title-color);
 }
 
 .authorlink {
-  font-size: 0.88rem;
-  letter-spacing: 0.15em;
-  color: var(--vp-c-text-2);
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+  color: var(--vp-c-brand-1);
   text-decoration: none;
 }
 
 .authorlink::before {
   content: '〔';
-  color: var(--vp-c-text-3);
+  color: color-mix(in srgb, var(--vp-c-brand-1) 45%, transparent);
 }
 
 .authorlink::after {
   content: '〕';
-  color: var(--vp-c-text-3);
+  color: color-mix(in srgb, var(--vp-c-brand-1) 45%, transparent);
 }
 
 .authorlink:hover {
-  color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-2);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .titledesc {
+  grid-column: 2;
+  max-width: 42em;
+  margin-top: 0.1rem;
+  padding: 0.15rem 0 0.15rem 0.85rem;
+  border-left: 2px solid color-mix(in srgb, var(--vp-c-brand-1) 35%, transparent);
   font-size: 0.88rem;
   line-height: 1.9;
   color: var(--vp-c-text-3);
-  margin-top: 0.55rem;
-  max-width: 42em;
 }
 
 .content {
+  grid-column: 2;
+  max-width: 46em;
+  margin-top: 0.25rem;
   font-family: var(--serif);
-  font-size: 1.08rem;
-  line-height: 2.4;
+  font-size: 1.06rem;
+  line-height: 2.3;
   letter-spacing: 0.08em;
   white-space: pre-wrap;
   color: var(--vp-c-text-1);
-  margin-top: 0.9rem;
+}
+
+/* ---------- 右侧诗歌目录 ---------- */
+@media (min-width: 1200px) {
+  .poemlists {
+    display: grid;
+    grid-template-columns: minmax(0, 48rem) 12.5rem;
+    justify-content: center;
+    gap: 2.5rem;
+    align-items: stretch;
+  }
+
+  .poem-sidebar {
+    display: block;
+    align-self: stretch;
+    border-left: 1px solid var(--vp-c-divider);
+  }
+
+  .poem-sidebar-inner {
+    position: sticky;
+    top: calc(var(--vp-nav-height) + 1.5rem);
+    max-height: calc(100vh - var(--vp-nav-height) - 3rem);
+    overflow-y: auto;
+    padding: 0.25rem 0 0.5rem 0.9rem;
+    scrollbar-width: thin;
+  }
+}
+
+.poem-sidebar-title {
+  margin-bottom: 0.65rem;
+  font-size: 0.76rem;
+  letter-spacing: 0.2em;
+  color: var(--vp-c-text-3);
+}
+
+.poem-sidebar nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.poem-sidebar-link {
+  display: flex;
+  gap: 0.45rem;
+  padding: 0.28rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--vp-c-text-2);
+  text-decoration: none;
+}
+
+.poem-sidebar-link:hover {
+  color: var(--vp-c-brand-1);
+  background: var(--vp-c-bg-soft);
+}
+
+.poem-sidebar-index {
+  flex-shrink: 0;
+  min-width: 1.6em;
+  text-align: right;
+  color: var(--vp-c-text-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.poem-sidebar-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 /* ---------- 锚点定位高亮 ---------- */
-.poem:target .poem-title {
+.poem:target .poemindex {
   color: var(--vp-c-brand-1);
+}
+
+.poem:target .poem-title {
+  color: var(--poem-title-color);
+  text-decoration: underline;
+  text-decoration-color: var(--vp-c-brand-1);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.28em;
 }
 
 /* ---------- 移动端 ---------- */
 @media (max-width: 640px) {
+  .poem {
+    grid-template-columns: 1.8rem minmax(0, 1fr);
+    column-gap: 0.6rem;
+    padding: 1.2rem 0.1rem;
+  }
+
+  .poemindex {
+    font-size: 0.72rem;
+  }
+
   .poem-title {
-    font-size: 1.15rem;
+    font-size: 1.12rem;
   }
 
   .content {
-    font-size: 1.02rem;
-    line-height: 2.2;
+    font-size: 1rem;
+    line-height: 2.15;
+  }
+
+  .titledesc {
+    padding-left: 0.7rem;
   }
 }
 </style>

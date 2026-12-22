@@ -1,574 +1,656 @@
 {
   "元稹": {
     "author": "元稹",
-    "authordesc": "",
+    "authordesc": "稹，字微之，河南人。幼孤，母鄭賢而文，親授書傳。九嵗工屬文，十五擢明經，判入等，補校書郎。元和元年，舉制科，對䇿第一，拜左拾遺。當路者惡之，出為河南尉。以母喪解，服除，拜監察御史。按獄東川，因劾奏節度使嚴礪，七刺史皆奪俸。礪黨怒，俄分司東都。復論奏韓臯等十餘事。會河南尹房式坐罪，稹舉劾，按故事追攝，移書停務。詔薄式罪，召稹還。次敷水驛，中人仇士良夜至，稹不讓，中人怒，擊稹敗面。宰相以稹年少輕樹威，失憲臣體，貶江陵士曹參軍。而李絳、崔羣、白居易皆論其枉，久乃徙通州司馬，改虢州長史。元和末，召拜膳部員外郎。稹尤長於詩，與居易名相埒，天下傳諷，號元和體，往往播樂府。穆宗在東宫，妃嬪近習皆誦之，宫中呼元才子。稹之謫江陵，善監軍崔潭浚。長慶初，潭浚方親幸，以稹歌辭數十百篇奏御，帝大悦，問稹今安在，曰為南宫散郎，即擢祠部郎中知制誥。俄遷中書舍人、翰林承㫖學士。裴度劾稹傾亂國政，因出為工部侍郎，然眷倚不衰。未幾，進同中書門下平章事，朝野雜然輕笑。李逢吉搆之，罷宰相，出為同州刺史。再朞，徙浙東觀察使。太和三年，召為尚書左丞，俄拜武昌節度使，卒，贈尚書右僕射。所論著甚多，行於世。在越時，辟竇鞏。鞏，天下工為詩，與之酬和，故鏡湖、秦望之竒益傳，時號蘭亭絶唱。\n\n《全唐詩話》云：稹聞西蜀薛濤有辭辯，及為監察使蜀，以御史推鞫，難得見焉。嚴司空潜知其意，每遣薛往。洎登翰林，以詩寄曰：“錦江滑膩蛾眉秀，幻出文君與薛濤。言語巧偷鸚鵡舌，文章分得鳳凰毛。紛紛詞客多停筆，箇箇公侯欲夢刀。别後相思隔煙水，菖蒲花發五雲髙。”後亷問浙東，乃有劉採春自淮甸而來，容華莫比。元贈詩曰：“新妝巧樣畫雙蛾，慢裹常州透額羅。正面偷勻光滑笏，緩行輕踏皺紋波。言辭雅措風流足，舉止低徊秀媚多。更有惱人腸斷處，選詞能唱望夫歌。”即羅嗊之曲也。元在浙河七年，因醉題東武亭，其詩曰：“役役行人事，紛紛碎簿書。功夫兩衙盡，留滯七年餘。病痛梅天發，親情海㟁疎。因循未歸得，不是戀鱸魚。”盧侍郎簡永戲曰：“丞相雖不為鱸魚，為好鏡湖春色耳。”謂採春也。\n\n《本事詩》云：元相公稹為御史，鞫獄梓潼。時白尚書在京，與名輩遊慈恩，小酌花下，為詩寄元曰：“花時同醉破春愁，醉折花枝當酒籌。忽憶故人天際去，計程今日到梁州。”時元果及褒城，亦寄夢遊詩曰：“夢君兄弟曲江頭，也向慈恩院裏遊。驛吏喚人排馬去，忽驚身在古梁州。”千里神交，合若符契，自有《感夢記》備記其事。",
+    "period": "中唐",
     "charstyleMap": {
       "近體詩": [
         {
-          "id": 63514,
+          "id": 15937,
           "uid": "poem-67-1",
           "title": "晩秋",
           "titledesc": "",
+          "firstline": "竹露滴寒聲",
           "poemindex": 1
         },
         {
-          "id": 63515,
+          "id": 15938,
           "uid": "poem-67-2",
           "title": "縁路",
           "titledesc": "",
+          "firstline": "總是玲瓏竹",
           "poemindex": 2
         },
         {
-          "id": 63516,
+          "id": 15939,
           "uid": "poem-67-3",
           "title": "景申秋",
           "titledesc": "",
+          "firstline": "蚊幌雨來卷",
           "poemindex": 3
         },
         {
-          "id": 63517,
+          "id": 15940,
           "uid": "poem-67-4",
           "title": "景申秋",
           "titledesc": "",
+          "firstline": "瓶㵼高簷雨",
           "poemindex": 4
         },
         {
-          "id": 63518,
+          "id": 15941,
           "uid": "poem-67-5",
           "title": "景申秋",
           "titledesc": "",
+          "firstline": "經雨籬落壊",
           "poemindex": 5
         },
         {
-          "id": 63519,
+          "id": 15942,
           "uid": "poem-67-6",
           "title": "景申秋",
           "titledesc": "",
+          "firstline": "雨栁枝枝弱",
           "poemindex": 6
         },
         {
-          "id": 63520,
+          "id": 15943,
           "uid": "poem-67-7",
           "title": "生春",
           "titledesc": "",
+          "firstline": "何處生春早",
           "poemindex": 7
         },
         {
-          "id": 63521,
+          "id": 15944,
           "uid": "poem-67-8",
           "title": "生春",
           "titledesc": "",
+          "firstline": "何處生春早",
           "poemindex": 8
         },
         {
-          "id": 63522,
+          "id": 15945,
           "uid": "poem-67-9",
           "title": "生春",
           "titledesc": "",
+          "firstline": "何處生春早",
           "poemindex": 9
         },
         {
-          "id": 63523,
+          "id": 15946,
           "uid": "poem-67-10",
           "title": "戲酬副使中丞見示四韻",
           "titledesc": "",
+          "firstline": "莫恨暫櫜鞬",
           "poemindex": 10
         },
         {
-          "id": 63524,
+          "id": 15947,
           "uid": "poem-67-11",
           "title": "贈柔之",
           "titledesc": "",
+          "firstline": "窮冬到鄉國",
           "poemindex": 11
         },
         {
-          "id": 63525,
+          "id": 15948,
           "uid": "poem-67-12",
           "title": "新秋",
           "titledesc": "",
+          "firstline": "旦暮已凄涼",
           "poemindex": 12
         },
         {
-          "id": 63526,
+          "id": 15949,
           "uid": "poem-67-13",
           "title": "贈雙文",
           "titledesc": "",
+          "firstline": "艶極翻含怨",
           "poemindex": 13
         },
         {
-          "id": 63527,
+          "id": 15950,
           "uid": "poem-67-14",
           "title": "酬樂天東南行詩一百韻〈并序〉",
-          "titledesc": "元和十年三月二十五日予司馬通州二十九日與樂天於鄠東蒲池村别各賦一絶到通州後予又寄一篇尋而樂天貺予八首予時瘧病將死一見外不復記憶十三年予以赦當遷簡省書籍得是八篇吟歎方極適崔果州使至為予致樂天去年十二月二日書書中寄予百韻至兩韻凡二十四章屬李景信校書自忠州訪予連牀遞飲之間悲咤使酒不三兩日盡和去年已來三十二章皆畢李生視草而去四月十三日予手寫為上下卷仍依次重用本韻亦不知何時得見樂天因人或寄去通之人莫可與言詩者唯妻淑在旁知狀 其本卷尋時於峽州面付樂天别本都在唱和卷中此卷唯五言大律詩二首而已",
+          "titledesc": "元和十年三月二十五日，予司馬通州。二十九日，與樂天於鄠東蒲池村别，各賦一絶。到通州後，予又寄一篇。尋而樂天貺予八首。予時瘧病將死，一見外不復記憶。十三年，予以赦當遷簡省書籍，得是八篇，吟歎方極。適崔果州使至，為予致樂天去年十二月二日書。書中寄予百韻至兩韻，凡二十四章。屬李景信校書自忠州訪予，連牀遞飲之間，悲咤使酒，不三兩日，盡和去年已來三十二章，皆畢。李生視草而去。四月十三日，予手寫為上下卷，仍依次重用本韻，亦不知何時得見樂天。因人或寄去，通之人莫可與言詩者，唯妻淑在旁知狀。其本卷尋時於峽州面付樂天，别本都在唱和卷中。此卷唯五言大律詩二首而已。",
+          "firstline": "我病方吟越",
           "poemindex": 14
         },
         {
-          "id": 63528,
+          "id": 15951,
           "uid": "poem-67-15",
           "title": "和樂天送客遊嶺南二十韻〈次用本韻〉",
           "titledesc": "",
+          "firstline": "我自離鄉乆",
           "poemindex": 15
         },
         {
-          "id": 63529,
+          "id": 15952,
           "uid": "poem-67-16",
           "title": "㑹真詩三十韻",
           "titledesc": "",
+          "firstline": "微月透簾櫳",
           "poemindex": 16
         },
         {
-          "id": 63530,
+          "id": 15953,
           "uid": "poem-67-17",
           "title": "清都春霽寄胡三吴十一",
           "titledesc": "",
+          "firstline": "蘂珠宫殿經微雨",
           "poemindex": 17
         },
         {
-          "id": 63531,
+          "id": 15954,
           "uid": "poem-67-18",
           "title": "送友封工首〈黔府竇鞏字友封〉",
           "titledesc": "",
+          "firstline": "桃葉成陰燕引雛",
           "poemindex": 18
         },
         {
-          "id": 63532,
+          "id": 15955,
           "uid": "poem-67-19",
           "title": "送友封工首〈黔府竇鞏字友封〉",
           "titledesc": "",
+          "firstline": "惠和坊裏當時别",
           "poemindex": 19
         },
         {
-          "id": 63533,
+          "id": 15956,
           "uid": "poem-67-20",
           "title": "放言",
           "titledesc": "",
+          "firstline": "近來逢酒便高歌",
           "poemindex": 20
         },
         {
-          "id": 63534,
+          "id": 15957,
           "uid": "poem-67-21",
           "title": "放言",
           "titledesc": "",
+          "firstline": "莫將心事厭長沙",
           "poemindex": 21
         },
         {
-          "id": 63535,
+          "id": 15958,
           "uid": "poem-67-22",
           "title": "放言",
           "titledesc": "",
+          "firstline": "霆轟電烻數聲頻",
           "poemindex": 22
         },
         {
-          "id": 63536,
+          "id": 15959,
           "uid": "poem-67-23",
           "title": "放言",
           "titledesc": "",
+          "firstline": "安得心源處處安",
           "poemindex": 23
         },
         {
-          "id": 63537,
+          "id": 15960,
           "uid": "poem-67-24",
           "title": "放言",
           "titledesc": "",
+          "firstline": "三十年來世上行",
           "poemindex": 24
         },
         {
-          "id": 63538,
+          "id": 15961,
           "uid": "poem-67-25",
           "title": "送友封",
           "titledesc": "",
+          "firstline": "輕風畧畧栁欣欣",
           "poemindex": 25
         },
         {
-          "id": 63539,
+          "id": 15962,
           "uid": "poem-67-26",
           "title": "早春尋李校書",
           "titledesc": "",
+          "firstline": "欵欵春風澹澹雲",
           "poemindex": 26
         },
         {
-          "id": 63540,
+          "id": 15963,
           "uid": "poem-67-27",
           "title": "贈嚴童子〈嚴司空孫字照郎十嵗能賦詩往往有竒句書題有成人風〉",
           "titledesc": "",
+          "firstline": "衛瓘諸孫衛玠珍",
           "poemindex": 27
         },
         {
-          "id": 63541,
+          "id": 15964,
           "uid": "poem-67-28",
           "title": "酬樂天得微之詩知通州事因成四首",
           "titledesc": "",
+          "firstline": "茅簷屋舍竹籬州",
           "poemindex": 28
         },
         {
-          "id": 63542,
+          "id": 15965,
           "uid": "poem-67-29",
           "title": "酬樂天得微之詩知通州事因成四首",
           "titledesc": "",
+          "firstline": "平地才應一頃餘",
           "poemindex": 29
         },
         {
-          "id": 63543,
+          "id": 15966,
           "uid": "poem-67-30",
           "title": "酬樂天得微之詩知通州事因成四首",
           "titledesc": "",
+          "firstline": "哭鳥晝飛人見少",
           "poemindex": 30
         },
         {
-          "id": 63544,
+          "id": 15967,
           "uid": "poem-67-31",
           "title": "酬樂天得微之詩知通州事因成四首",
           "titledesc": "",
+          "firstline": "荒蕪滿院不能鋤",
           "poemindex": 31
         },
         {
-          "id": 63545,
+          "id": 15968,
           "uid": "poem-67-32",
           "title": "以州宅夸於樂天",
           "titledesc": "",
+          "firstline": "州城迴繞拂雲堆",
           "poemindex": 32
         },
         {
-          "id": 63546,
+          "id": 15969,
           "uid": "poem-67-33",
           "title": "重夸州宅旦暮景色兼酬前篇末句",
           "titledesc": "",
+          "firstline": "仙都難畫亦難書",
           "poemindex": 33
         },
         {
-          "id": 63547,
+          "id": 15970,
           "uid": "poem-67-34",
           "title": "和樂天早春見寄",
           "titledesc": "",
+          "firstline": "雨香雲澹覺微和",
           "poemindex": 34
         },
         {
-          "id": 63548,
+          "id": 15971,
           "uid": "poem-67-35",
           "title": "初除浙東妻有阻色因以四韻曉之",
           "titledesc": "",
+          "firstline": "嫁時五月歸巴地",
           "poemindex": 35
         },
         {
-          "id": 63549,
+          "id": 15972,
           "uid": "poem-67-36",
           "title": "鶯鶯詩",
           "titledesc": "",
+          "firstline": "殷紅淺碧舊衣裳",
           "poemindex": 36
         },
         {
-          "id": 63550,
+          "id": 15973,
           "uid": "poem-67-37",
           "title": "友封體",
           "titledesc": "",
+          "firstline": "雨送浮涼夏簟清",
           "poemindex": 37
         },
         {
-          "id": 63551,
+          "id": 15974,
           "uid": "poem-67-38",
           "title": "追昔遊",
           "titledesc": "",
+          "firstline": "謝傅堂前音樂和",
           "poemindex": 38
         },
         {
-          "id": 63552,
+          "id": 15975,
           "uid": "poem-67-39",
           "title": "遣悲懷",
           "titledesc": "",
+          "firstline": "謝公最小偏憐女",
           "poemindex": 39
         },
         {
-          "id": 63553,
+          "id": 15976,
           "uid": "poem-67-40",
           "title": "遣悲懷",
           "titledesc": "",
+          "firstline": "昔日戲言身後意",
           "poemindex": 40
         },
         {
-          "id": 63554,
+          "id": 15977,
           "uid": "poem-67-41",
           "title": "遣悲懷",
           "titledesc": "",
+          "firstline": "閒坐悲君亦自悲",
           "poemindex": 41
         },
         {
-          "id": 63555,
+          "id": 15978,
           "uid": "poem-67-42",
           "title": "菊花",
           "titledesc": "",
+          "firstline": "秋叢遶舍似陶家",
           "poemindex": 42
         },
         {
-          "id": 63556,
+          "id": 15979,
           "uid": "poem-67-43",
           "title": "晩春",
           "titledesc": "",
+          "firstline": "晝靜簷疎燕語頻",
           "poemindex": 43
         },
         {
-          "id": 63557,
+          "id": 15980,
           "uid": "poem-67-44",
           "title": "梁州夢〈是夜宿漢川驛夢與杓直樂天同遊曲江兼入慈恩寺諸院儵然而寤則遞乗及階郵吏已傳呼報曉矣〉",
           "titledesc": "",
+          "firstline": "夢君同遶曲江頭",
           "poemindex": 44
         },
         {
-          "id": 63558,
+          "id": 15981,
           "uid": "poem-67-45",
           "title": "仁風李著作園醉後寄李十",
           "titledesc": "",
+          "firstline": "朧明春月照花枝",
           "poemindex": 45
         },
         {
-          "id": 63559,
+          "id": 15982,
           "uid": "poem-67-46",
           "title": "書樂天紙",
           "titledesc": "",
+          "firstline": "金鑾殿裏書殘紙",
           "poemindex": 46
         },
         {
-          "id": 63560,
+          "id": 15983,
           "uid": "poem-67-47",
           "title": "桐孫詩〈并序〉",
-          "titledesc": "元和五年予貶掾江陵三月二十四日宿曽峰館山月曉時見桐花滿地因有八韻寄白翰林詩當時草蹙未暇紀題及今六年詔許西歸去時桐樹上孫枝已拱矣予亦白鬚兩莖而蒼然斑鬢感念前事因題舊詩仍賦桐孫詩一絶又不知何年復來商山道中元和十年正月題",
+          "titledesc": "元和五年，予貶掾江陵。三月二十四日，宿曽峰館，山月曉時，見桐花滿地，因有八韻寄白翰林詩。當時草蹙，未暇紀題。及今六年，詔許西歸，去時桐樹上孫枝已拱矣。予亦白鬚兩莖，而蒼然斑鬢。感念前事，因題舊詩，仍賦《桐孫詩》一絶。又不知何年復來商山道中。元和十年正月題。",
+          "firstline": "去日桐花半桐葉",
           "poemindex": 47
         },
         {
-          "id": 63561,
+          "id": 15984,
           "uid": "poem-67-48",
           "title": "西歸絶句",
           "titledesc": "",
+          "firstline": "雙堠頻頻減去程",
           "poemindex": 48
         },
         {
-          "id": 63562,
+          "id": 15985,
           "uid": "poem-67-49",
           "title": "西歸絶句",
           "titledesc": "",
+          "firstline": "五年江上損容顔",
           "poemindex": 49
         },
         {
-          "id": 63563,
+          "id": 15986,
           "uid": "poem-67-50",
           "title": "西歸絶句",
           "titledesc": "",
+          "firstline": "同歸諫院韋丞相〈韋丞相貫之〉",
           "poemindex": 50
         },
         {
-          "id": 63564,
+          "id": 15987,
           "uid": "poem-67-51",
           "title": "西歸絶句",
           "titledesc": "",
+          "firstline": "只去長安六日期",
           "poemindex": 51
         },
         {
-          "id": 63565,
+          "id": 15988,
           "uid": "poem-67-52",
           "title": "西歸絶句",
           "titledesc": "",
+          "firstline": "閒遊寺觀從容到",
           "poemindex": 52
         },
         {
-          "id": 63566,
+          "id": 15989,
           "uid": "poem-67-53",
           "title": "西歸絶句",
           "titledesc": "",
+          "firstline": "寒窓風雪擁深爐",
           "poemindex": 53
         },
         {
-          "id": 63567,
+          "id": 15990,
           "uid": "poem-67-54",
           "title": "西歸絶句",
           "titledesc": "",
+          "firstline": "雲覆藍橋雪滿溪",
           "poemindex": 54
         },
         {
-          "id": 63568,
+          "id": 15991,
           "uid": "poem-67-55",
           "title": "見樂天詩",
           "titledesc": "",
+          "firstline": "通州到日日平西",
           "poemindex": 55
         },
         {
-          "id": 63569,
+          "id": 15992,
           "uid": "poem-67-56",
           "title": "聞樂天授江州司馬",
           "titledesc": "",
+          "firstline": "殘燈無焰影幢幢",
           "poemindex": 56
         },
         {
-          "id": 63570,
+          "id": 15993,
           "uid": "poem-67-57",
           "title": "得樂天書",
           "titledesc": "",
+          "firstline": "逺信入門先有淚",
           "poemindex": 57
         },
         {
-          "id": 63571,
+          "id": 15994,
           "uid": "poem-67-58",
           "title": "重贈商玲瓏兼寄樂天",
           "titledesc": "",
+          "firstline": "休遣玲瓏唱我詩",
           "poemindex": 58
         },
         {
-          "id": 63572,
+          "id": 15995,
           "uid": "poem-67-59",
           "title": "寄浙西李大夫",
           "titledesc": "",
+          "firstline": "栁眼梅心漸欲春",
           "poemindex": 59
         },
         {
-          "id": 63573,
+          "id": 15996,
           "uid": "poem-67-60",
           "title": "寄浙西李大夫",
           "titledesc": "",
+          "firstline": "蘂珠深處少人知",
           "poemindex": 60
         },
         {
-          "id": 63574,
+          "id": 15997,
           "uid": "poem-67-61",
           "title": "寄浙西李大夫",
           "titledesc": "",
+          "firstline": "禁林同直話交情",
           "poemindex": 61
         },
         {
-          "id": 63575,
+          "id": 15998,
           "uid": "poem-67-62",
           "title": "為樂天自勘詩集因思頃年城南醉歸馬上遞唱艷曲十餘里不絶長慶初俱以制誥侍宿南郊齋宫夜後偶吟數十篇兩掖諸公洎翰林學士三十餘人驚起就聴逮至卒吏莫不衆觀羣公直至侍從行禮之時不復聚寐予與樂天吟哦竟亦不絶因書於樂天卷後越中冬夜風雨不覺將曉諸門互啟闗鎖即事成篇",
           "titledesc": "",
+          "firstline": "春野醉吟十里程",
           "poemindex": 62
         },
         {
-          "id": 63576,
+          "id": 15999,
           "uid": "poem-67-63",
           "title": "和嚴給事聞唐昌觀玉蘂花下有遊仙",
           "titledesc": "",
+          "firstline": "弄玉潛過玉樹時",
           "poemindex": 63
         },
         {
-          "id": 63577,
+          "id": 16000,
           "uid": "poem-67-64",
           "title": "六年春遣懷",
           "titledesc": "",
+          "firstline": "傷禽我是籠中鶴",
           "poemindex": 64
         },
         {
-          "id": 63578,
+          "id": 16001,
           "uid": "poem-67-65",
           "title": "六年春遣懷",
           "titledesc": "",
+          "firstline": "檢得舊書三四紙",
           "poemindex": 65
         },
         {
-          "id": 63579,
+          "id": 16002,
           "uid": "poem-67-66",
           "title": "六年春遣懷",
           "titledesc": "",
+          "firstline": "公無渡河〈樂府題〉音響絶",
           "poemindex": 66
         },
         {
-          "id": 63580,
+          "id": 16003,
           "uid": "poem-67-67",
           "title": "六年春遣懷",
           "titledesc": "",
+          "firstline": "婢僕曬君餘服用",
           "poemindex": 67
         },
         {
-          "id": 63581,
+          "id": 16004,
           "uid": "poem-67-68",
           "title": "劉阮妻",
           "titledesc": "",
+          "firstline": "芙蓉脂肉緑雲鬟",
           "poemindex": 68
         },
         {
-          "id": 63582,
+          "id": 16005,
           "uid": "poem-67-69",
           "title": "壓牆花",
           "titledesc": "",
+          "firstline": "野性大都迷里巷",
           "poemindex": 69
         },
         {
-          "id": 63583,
+          "id": 16006,
           "uid": "poem-67-70",
           "title": "憶事",
           "titledesc": "",
+          "firstline": "夜深閒到㦸門邉",
           "poemindex": 70
         },
         {
-          "id": 63584,
+          "id": 16007,
           "uid": "poem-67-71",
           "title": "春曉",
           "titledesc": "",
+          "firstline": "半欲天明半未明",
           "poemindex": 71
         },
         {
-          "id": 63585,
+          "id": 16008,
           "uid": "poem-67-72",
           "title": "離思詩",
           "titledesc": "",
+          "firstline": "自愛殘妝曉鏡中",
           "poemindex": 72
         },
         {
-          "id": 63586,
+          "id": 16009,
           "uid": "poem-67-73",
           "title": "離思詩",
           "titledesc": "",
+          "firstline": "山泉散漫遶堦流",
           "poemindex": 73
         },
         {
-          "id": 63587,
+          "id": 16010,
           "uid": "poem-67-74",
           "title": "離思詩",
           "titledesc": "",
+          "firstline": "紅羅著壓逐時新",
           "poemindex": 74
         },
         {
-          "id": 63588,
+          "id": 16011,
           "uid": "poem-67-75",
           "title": "離思詩",
           "titledesc": "",
+          "firstline": "曽經滄海難為水",
           "poemindex": 75
         },
         {
-          "id": 63589,
+          "id": 16012,
           "uid": "poem-67-76",
           "title": "離思詩",
           "titledesc": "",
+          "firstline": "尋常百種花齊發",
           "poemindex": 76
         },
         {
-          "id": 63590,
+          "id": 16013,
           "uid": "poem-67-77",
           "title": "雜憶五首",
           "titledesc": "",
+          "firstline": "今年寒食月無光",
           "poemindex": 77
         },
         {
-          "id": 63591,
+          "id": 16014,
           "uid": "poem-67-78",
           "title": "雜憶五首",
           "titledesc": "",
+          "firstline": "花籠微月竹籠煙",
           "poemindex": 78
         },
         {
-          "id": 63592,
+          "id": 16015,
           "uid": "poem-67-79",
           "title": "雜憶五首",
           "titledesc": "",
+          "firstline": "寒輕夜淺遶迴廊",
           "poemindex": 79
         },
         {
-          "id": 63593,
+          "id": 16016,
           "uid": "poem-67-80",
           "title": "雜憶五首",
           "titledesc": "",
+          "firstline": "山榴似火葉相兼",
           "poemindex": 80
         },
         {
-          "id": 63594,
+          "id": 16017,
           "uid": "poem-67-81",
           "title": "雜憶五首",
           "titledesc": "",
+          "firstline": "春氷消盡碧波湖",
           "poemindex": 81
         }
       ]

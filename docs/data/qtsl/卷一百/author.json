@@ -2,13 +2,15 @@
   "太上隠者": {
     "author": "太上隠者",
     "authordesc": "",
+    "period": "中唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66731,
+          "id": 19335,
           "uid": "poem-100-1",
           "title": "答人",
           "titledesc": "",
+          "firstline": "偶來松樹下",
           "poemindex": 1
         }
       ]
@@ -16,28 +18,32 @@
   },
   "許宣平": {
     "author": "許宣平",
-    "authordesc": "宣平新安歙人景雲中隱城陽山不食行如奔馬時或負薪賣擔掛一花瓠及曲竹杖每醉騰騰拄之以歸有詩題菴壁時行長安於驛路洛陽同華間傳舍亦題之李白東遊覽之曰此仙詩也及新安累訪之不得咸通七年郡人許明奴家有嫗入山採樵見一人坐石上食桃甚大自稱宣平即明奴之祖與一桃食之後嫗却食輕健入山不歸",
+    "authordesc": "宣平，新安歙人。景雲中，隱城陽山，不食，行如奔馬。時或負薪賣擔，掛一花瓠及曲竹杖，每醉騰騰，拄之以歸。有詩題菴壁，時行長安，於驛路洛陽同華間傳舍亦題之。李白東遊覽之，曰：“此仙詩也。”及新安，累訪之不得。咸通七年，郡人許明奴家有嫗，入山採樵，見一人坐石上，食桃甚大，自稱宣平，即明奴之祖。與一桃食之，後嫗却食輕健，入山不歸。",
+    "period": "盛唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66732,
+          "id": 19336,
           "uid": "poem-100-2",
           "title": "負薪吟",
           "titledesc": "",
+          "firstline": "負薪朝出賣",
           "poemindex": 2
         },
         {
-          "id": 66733,
+          "id": 19337,
           "uid": "poem-100-3",
           "title": "菴壁題詩",
           "titledesc": "",
+          "firstline": "隱居三十載",
           "poemindex": 3
         },
         {
-          "id": 66734,
+          "id": 19338,
           "uid": "poem-100-4",
           "title": "見李白詩又吟",
           "titledesc": "",
+          "firstline": "一池荷葉衣無盡",
           "poemindex": 4
         }
       ]
@@ -45,21 +51,24 @@
   },
   "芙蓉峰古丈夫毛女": {
     "author": "芙蓉峰古丈夫毛女",
-    "authordesc": "古丈夫者秦時驪山役夫毛女秦宫女殉葬驪山者並以計得脱入山食木實日久毛髪紺綠能凌虛而翔大中初有陶太白尹子虛者采藥入芙蓉峰遇之自嫌貌醜怪返穴易衣一古服儼雅一鬟髻綵衣二子相與傾壺而飲飲盡古丈夫折松枝叩壺而吟毛女和之贈藥而别",
+    "authordesc": "芙蓉峰古丈夫、毛女。古丈夫者，秦時驪山役夫；毛女，秦宫女殉葬驪山者。並以計得脱，入山食木實，日久毛髪紺綠，能凌虛而翔。大中初，有陶太白、尹子虛者，采藥入芙蓉峰遇之。自嫌貌醜怪，返穴易衣，一古服儼雅，一鬟髻綵衣。二子相與傾壺而飲，飲盡，古丈夫折松枝叩壺而吟，毛女和之，贈藥而别。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66735,
+          "id": 19339,
           "uid": "poem-100-5",
           "title": "古丈夫吟",
           "titledesc": "",
+          "firstline": "餌柏身輕疊嶂間",
           "poemindex": 5
         },
         {
-          "id": 66736,
+          "id": 19340,
           "uid": "poem-100-6",
           "title": "毛女吟",
           "titledesc": "",
+          "firstline": "誰知古是與今非",
           "poemindex": 6
         }
       ]
@@ -67,21 +76,24 @@
   },
   "鍾離權": {
     "author": "鍾離權",
-    "authordesc": "權唐處士咸陽人遇老人授仙訣又遇華陽真人上仙王元甫傳道入崆峒山自號雲房先生",
+    "authordesc": "鍾離權，唐處士，咸陽人。遇老人授仙訣，又遇華陽真人、上仙王元甫傳道，入崆峒山，自號雲房先生。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66737,
+          "id": 19341,
           "uid": "poem-100-7",
           "title": "題邢州開元寺",
           "titledesc": "",
+          "firstline": "得道高僧不易逢",
           "poemindex": 7
         },
         {
-          "id": 66738,
+          "id": 19342,
           "uid": "poem-100-8",
           "title": "題邢州開元寺",
           "titledesc": "",
+          "firstline": "莫怪追歡笑語頻",
           "poemindex": 8
         }
       ]
@@ -89,49 +101,56 @@
   },
   "吕巖": {
     "author": "吕巖",
-    "authordesc": "巖字洞賓京兆人舉進士不第隱終南山從鍾離權得道尤精劍術關右途路間往往有逢之者",
+    "authordesc": "巖，字洞賓，京兆人。舉進士不第，隱終南山，從鍾離權得道，尤精劍術。關右途路間，往往有逢之者。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66739,
+          "id": 19343,
           "uid": "poem-100-9",
           "title": "贈薛道士",
           "titledesc": "",
+          "firstline": "落魄薛道士",
           "poemindex": 9
         },
         {
-          "id": 66740,
+          "id": 19344,
           "uid": "poem-100-10",
           "title": "送鍾離先生",
           "titledesc": "",
+          "firstline": "得道來來相見難",
           "poemindex": 10
         },
         {
-          "id": 66741,
+          "id": 19345,
           "uid": "poem-100-11",
           "title": "贈人",
           "titledesc": "",
+          "firstline": "羅浮道士誰同流",
           "poemindex": 11
         },
         {
-          "id": 66742,
+          "id": 19346,
           "uid": "poem-100-12",
           "title": "題壁",
           "titledesc": "",
+          "firstline": "朝遊岳鄂暮蒼梧",
           "poemindex": 12
         },
         {
-          "id": 66743,
+          "id": 19347,
           "uid": "poem-100-13",
           "title": "題沈東老壁",
           "titledesc": "",
+          "firstline": "西隣已富憂不足",
           "poemindex": 13
         },
         {
-          "id": 66744,
+          "id": 19348,
           "uid": "poem-100-14",
           "title": "令牧童答鍾弱翁",
           "titledesc": "",
+          "firstline": "草鋪横野六七里",
           "poemindex": 14
         }
       ]
@@ -139,14 +158,16 @@
   },
   "許碏": {
     "author": "許碏",
-    "authordesc": "碏高陽人累舉不第學道於王屋周遊名山洞府到處於石崕峭壁人不及處題云許碏自峨嵋山尋偃月子到此筆跡神異竟莫詳偃月子也遊廬江醉吟云云人皆笑為風狂後揷花作舞上酒樓醉歌昇仙去",
+    "authordesc": "碏，高陽人。累舉不第，學道於王屋，周遊名山洞府。到處於石崕峭壁人不及處，題云：“許碏自峨嵋山尋偃月子到此。”筆跡神異，竟莫詳偃月子也。遊廬江，醉吟云云，人皆笑為風狂。後插花作舞，上酒樓醉歌，昇仙去。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66745,
+          "id": 19349,
           "uid": "poem-100-15",
           "title": "醉吟",
           "titledesc": "",
+          "firstline": "閬苑花前是醉鄉",
           "poemindex": 15
         }
       ]
@@ -154,14 +175,16 @@
   },
   "譚峭": {
     "author": "譚峭",
-    "authordesc": "峭字景昇國子司業洙之子好道術辭父逺遊師嵩山道士辟榖養氣後居南岳煉丹成能隱化復入青城而去",
+    "authordesc": "峭，字景昇，国子司业洙之子。好道术，辞父远游，师嵩山道士，辟谷养气。后居南岳，炼丹成，能隐化，复入青城而去。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66746,
+          "id": 19350,
           "uid": "poem-100-16",
           "title": "行吟",
           "titledesc": "",
+          "firstline": "線作長江扇作天",
           "poemindex": 16
         }
       ]
@@ -169,14 +192,16 @@
   },
   "沈廷瑞": {
     "author": "沈廷瑞",
-    "authordesc": "廷瑞吏部侍郎彬之子高安人有道術嗜酒却粒寒暑一單褐數十年不易常跣行日數百里林棲路宿多在玉笥浮雲二山化後人猶常見之",
+    "authordesc": "廷瑞，吏部侍郎彬之子，高安人。有道術，嗜酒却粒，寒暑一單褐，數十年不易。常跣行日數百里，林棲路宿，多在玉笥、浮雲二山。化後，人猶常見之。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66747,
+          "id": 19351,
           "uid": "poem-100-17",
           "title": "贈僧昭瑩",
           "titledesc": "",
+          "firstline": "南北東西路",
           "poemindex": 17
         }
       ]
@@ -184,21 +209,24 @@
   },
   "許堅": {
     "author": "許堅",
-    "authordesc": "堅字介石廬江人",
+    "authordesc": "堅，字介石，廬江人。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66748,
+          "id": 19352,
           "uid": "poem-100-18",
           "title": "幽棲觀",
           "titledesc": "",
+          "firstline": "仙翁上昇去",
           "poemindex": 18
         },
         {
-          "id": 66749,
+          "id": 19353,
           "uid": "poem-100-19",
           "title": "題茆山觀",
           "titledesc": "",
+          "firstline": "嘗恨清風千載鬱",
           "poemindex": 19
         }
       ]
@@ -206,14 +234,16 @@
   },
   "伊用昌": {
     "author": "伊用昌",
-    "authordesc": "用昌不知何許人與其妻乞食多在江左廬陵宜春諸郡出語輕忽常為人毆擊愛作望江南詞與妻倡和詞皆有㫖妻有殊色人以言笑戲調不可犯夫妻在南城縣丐死牛肉食之死後有見之者夫妻皆躡虛而行發視所埋處唯爛牛肉無别物留",
+    "authordesc": "用昌，不知何許人。與其妻乞食，多在江左廬陵、宜春諸郡。出語輕忽，常為人毆擊。愛作《望江南》詞，與妻倡和，詞皆有㫖。妻有殊色，人以言笑戲調，不可犯。夫妻在南城縣丐死牛肉食之，死後有見之者，夫妻皆躡虛而行。發視所埋處，唯爛牛肉，無别物。留。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66750,
+          "id": 19354,
           "uid": "poem-100-20",
           "title": "題閣皂觀",
           "titledesc": "",
+          "firstline": "花洞門前吠似雷",
           "poemindex": 20
         }
       ]
@@ -222,13 +252,15 @@
   "紫微孫處士": {
     "author": "紫微孫處士",
     "authordesc": "",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66751,
+          "id": 19355,
           "uid": "poem-100-21",
           "title": "送青城丈人酒",
           "titledesc": "",
+          "firstline": "深羨青城好洞天",
           "poemindex": 21
         }
       ]
@@ -237,13 +269,15 @@
   "裴航": {
     "author": "裴航",
     "authordesc": "",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66752,
+          "id": 19356,
           "uid": "poem-100-22",
           "title": "贈樊夫人",
           "titledesc": "",
+          "firstline": "向為胡越猶懷想",
           "poemindex": 22
         }
       ]
@@ -252,13 +286,15 @@
   "樊夫人": {
     "author": "樊夫人",
     "authordesc": "",
+    "period": "中唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66753,
+          "id": 19357,
           "uid": "poem-100-23",
           "title": "答裴航",
           "titledesc": "",
+          "firstline": "一飲瓊漿百感生",
           "poemindex": 23
         }
       ]
@@ -267,13 +303,15 @@
   "吳彩鸞": {
     "author": "吳彩鸞",
     "authordesc": "",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66754,
+          "id": 19358,
           "uid": "poem-100-24",
           "title": "贈文簫",
           "titledesc": "",
+          "firstline": "若能相伴陟仙壇",
           "poemindex": 24
         }
       ]
@@ -282,20 +320,23 @@
   "慈恩塔院女仙": {
     "author": "慈恩塔院女仙",
     "authordesc": "",
+    "period": "中唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66755,
+          "id": 19359,
           "uid": "poem-100-25",
           "title": "題寺廊柱",
           "titledesc": "",
+          "firstline": "皇子陂頭好月明",
           "poemindex": 25
         },
         {
-          "id": 66756,
+          "id": 19360,
           "uid": "poem-100-26",
           "title": "題寺廊柱",
           "titledesc": "",
+          "firstline": "湖水團團夜如鏡",
           "poemindex": 26
         }
       ]
@@ -303,14 +344,16 @@
   },
   "郎子神": {
     "author": "郎子神",
-    "authordesc": "郎子神於大厯中降於桐廬女子王法智自言姓滕名傳𦙍京兆萬年人",
+    "authordesc": "郎子神於大厯中，降於桐廬女子王法智，自言姓滕，名傳胤，京兆萬年人。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66757,
+          "id": 19361,
           "uid": "poem-100-27",
           "title": "桐廬令鄭鋒宅賦",
           "titledesc": "",
+          "firstline": "忽然湖上片雲飛",
           "poemindex": 27
         }
       ]
@@ -319,13 +362,15 @@
   "清逺道士": {
     "author": "清逺道士",
     "authordesc": "",
+    "period": "中唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66758,
+          "id": 19362,
           "uid": "poem-100-28",
           "title": "同沈恭子遊虎丘寺有作",
           "titledesc": "",
+          "firstline": "我本長殷周",
           "poemindex": 28
         }
       ]
@@ -334,13 +379,15 @@
   "夢中美人": {
     "author": "夢中美人",
     "authordesc": "",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66759,
+          "id": 19363,
           "uid": "poem-100-29",
           "title": "春陽曲",
           "titledesc": "",
+          "firstline": "長安少女踏春陽",
           "poemindex": 29
         }
       ]
@@ -349,13 +396,15 @@
   "碧衣女子": {
     "author": "碧衣女子",
     "authordesc": "",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66760,
+          "id": 19364,
           "uid": "poem-100-30",
           "title": "白蘋洲吟",
           "titledesc": "",
+          "firstline": "碧水色堪染",
           "poemindex": 30
         }
       ]
@@ -363,14 +412,16 @@
   },
   "殷七七": {
     "author": "殷七七",
-    "authordesc": "七七名文祥又名道筌嘗自稱七七俗因呼之不知何所人遊行天下人久見之不測其年壽每日醉歌云云周寳鎮浙西師敬之嘗試其術於九月令開鶴林寺杜鵑花有驗",
+    "authordesc": "七七，名文祥，又名道筌。嘗自稱七七，俗因呼之。不知何所人，遊行天下，人久見之，不測其年壽。每日醉歌云云。周寶鎮浙西，師敬之。嘗試其術於九月，令開鶴林寺杜鵑花，有驗。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66761,
+          "id": 19365,
           "uid": "poem-100-31",
           "title": "陽春曲",
           "titledesc": "",
+          "firstline": "愁見唱陽春",
           "poemindex": 31
         }
       ]
@@ -378,14 +429,16 @@
   },
   "李真": {
     "author": "李真",
-    "authordesc": "真唐末仙人",
+    "authordesc": "真，唐末仙人。",
+    "period": "晚唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66762,
+          "id": 19366,
           "uid": "poem-100-32",
           "title": "丈人山詩",
           "titledesc": "",
+          "firstline": "春凍曉韉露重",
           "poemindex": 32
         }
       ]
@@ -394,13 +447,15 @@
   "崔常侍": {
     "author": "崔常侍",
     "authordesc": "",
+    "period": "盛唐",
     "charstyleMap": {
       "神仙詩": [
         {
-          "id": 66763,
+          "id": 19367,
           "uid": "poem-100-33",
           "title": "聯句",
           "titledesc": "",
+          "firstline": "牀頭錦衾斑復斑",
           "poemindex": 33
         }
       ]
@@ -409,13 +464,15 @@
   "西鄙人": {
     "author": "西鄙人",
     "authordesc": "",
+    "period": "盛唐",
     "charstyleMap": {
       "近體詩": [
         {
-          "id": 66764,
+          "id": 19368,
           "uid": "poem-100-34",
           "title": "哥舒歌",
           "titledesc": "",
+          "firstline": "北斗七星高",
           "poemindex": 34
         }
       ]
@@ -424,288 +481,329 @@
   "無名氏": {
     "author": "無名氏",
     "authordesc": "",
+    "period": "中唐",
     "charstyleMap": {
       "古體詩": [
         {
-          "id": 66765,
+          "id": 19369,
           "uid": "poem-100-35",
           "title": "春",
           "titledesc": "",
+          "firstline": "褭褭春風吹水國",
           "poemindex": 35
         },
         {
-          "id": 66766,
+          "id": 19370,
           "uid": "poem-100-36",
           "title": "春",
           "titledesc": "",
+          "firstline": "烏足遲遲日宫裏",
           "poemindex": 36
         },
         {
-          "id": 66767,
+          "id": 19371,
           "uid": "poem-100-37",
           "title": "夏",
           "titledesc": "",
+          "firstline": "赤帝旗迎火雲起",
           "poemindex": 37
         },
         {
-          "id": 66768,
+          "id": 19372,
           "uid": "poem-100-38",
           "title": "秋",
           "titledesc": "",
+          "firstline": "月色驅秋下穹昊",
           "poemindex": 38
         },
         {
-          "id": 66769,
+          "id": 19373,
           "uid": "poem-100-39",
           "title": "冬",
           "titledesc": "",
+          "firstline": "蒼茫枯磧陰雲滿",
           "poemindex": 39
         },
         {
-          "id": 66770,
+          "id": 19374,
           "uid": "poem-100-40",
           "title": "雞頭",
           "titledesc": "",
+          "firstline": "湖浪參差疊寒玉",
           "poemindex": 40
         },
         {
-          "id": 66771,
+          "id": 19375,
           "uid": "poem-100-41",
           "title": "紅薔薇",
           "titledesc": "",
+          "firstline": "九天碎霞明澤國",
           "poemindex": 41
         },
         {
-          "id": 66772,
+          "id": 19376,
           "uid": "poem-100-42",
           "title": "斑竹簟",
           "titledesc": "",
+          "firstline": "龍鱗滿牀波浪濕",
           "poemindex": 42
         },
         {
-          "id": 66773,
+          "id": 19377,
           "uid": "poem-100-43",
           "title": "聽琴",
           "titledesc": "",
+          "firstline": "六律鏗鏘間宫徵",
           "poemindex": 43
         },
         {
-          "id": 66774,
+          "id": 19378,
           "uid": "poem-100-44",
           "title": "石榴",
           "titledesc": "",
+          "firstline": "蟬嘯秋雲槐葉齊",
           "poemindex": 44
         },
         {
-          "id": 66775,
+          "id": 19379,
           "uid": "poem-100-45",
           "title": "小蘇家",
           "titledesc": "",
+          "firstline": "雙月謳䛩輾秋碧",
           "poemindex": 45
         },
         {
-          "id": 66776,
+          "id": 19380,
           "uid": "poem-100-46",
           "title": "斑竹",
           "titledesc": "",
+          "firstline": "濃綠疎莖遶湘水",
           "poemindex": 46
         },
         {
-          "id": 66777,
+          "id": 19381,
           "uid": "poem-100-47",
           "title": "天竺國胡僧水晶念珠",
           "titledesc": "",
+          "firstline": "天竺胡僧踏雲立",
           "poemindex": 47
         },
         {
-          "id": 66778,
+          "id": 19382,
           "uid": "poem-100-48",
           "title": "白雪歌",
           "titledesc": "",
+          "firstline": "皇穹何處飛瓊屑",
           "poemindex": 48
         },
         {
-          "id": 66779,
+          "id": 19383,
           "uid": "poem-100-49",
           "title": "琵琶",
           "titledesc": "",
+          "firstline": "粉胸繡臆誰家女",
           "poemindex": 49
         }
       ],
       "近體詩": [
         {
-          "id": 66780,
+          "id": 19384,
           "uid": "poem-100-50",
           "title": "留贈偃師主人",
           "titledesc": "",
+          "firstline": "孤城漏未殘",
           "poemindex": 50
         },
         {
-          "id": 66781,
+          "id": 19385,
           "uid": "poem-100-51",
           "title": "宴李家宅",
           "titledesc": "",
+          "firstline": "畫屏深掩瑞雲光",
           "poemindex": 51
         },
         {
-          "id": 66782,
+          "id": 19386,
           "uid": "poem-100-52",
           "title": "長信宫",
           "titledesc": "",
+          "firstline": "細草侵堦亂碧鮮",
           "poemindex": 52
         },
         {
-          "id": 66783,
+          "id": 19387,
           "uid": "poem-100-53",
           "title": "驪山感懷",
           "titledesc": "",
+          "firstline": "武帝尋仙駕海遊",
           "poemindex": 53
         },
         {
-          "id": 66784,
+          "id": 19388,
           "uid": "poem-100-54",
           "title": "遊朱坡故少保杜公林亭",
           "titledesc": "",
+          "firstline": "杜陵池館洛城東",
           "poemindex": 54
         },
         {
-          "id": 66785,
+          "id": 19389,
           "uid": "poem-100-55",
           "title": "經漢武泉",
           "titledesc": "",
+          "firstline": "芙蓉池苑起清秋",
           "poemindex": 55
         },
         {
-          "id": 66786,
+          "id": 19390,
           "uid": "poem-100-56",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "近寒食雨草萋萋",
           "poemindex": 56
         },
         {
-          "id": 66787,
+          "id": 19391,
           "uid": "poem-100-57",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "春光冉冉歸何處",
           "poemindex": 57
         },
         {
-          "id": 66788,
+          "id": 19392,
           "uid": "poem-100-58",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "水紋珍簟思悠悠",
           "poemindex": 58
         },
         {
-          "id": 66789,
+          "id": 19393,
           "uid": "poem-100-59",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "數日相隨兩不忘",
           "poemindex": 59
         },
         {
-          "id": 66790,
+          "id": 19394,
           "uid": "poem-100-60",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "無定河邊暮角聲",
           "poemindex": 60
         },
         {
-          "id": 66791,
+          "id": 19395,
           "uid": "poem-100-61",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "花落長川草色青",
           "poemindex": 61
         },
         {
-          "id": 66792,
+          "id": 19396,
           "uid": "poem-100-62",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "洛陽才子鄰簫恨",
           "poemindex": 62
         },
         {
-          "id": 66793,
+          "id": 19397,
           "uid": "poem-100-63",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "浙江輕浪去悠悠",
           "poemindex": 63
         },
         {
-          "id": 66794,
+          "id": 19398,
           "uid": "poem-100-64",
           "title": "聽唱鷓鴣",
           "titledesc": "",
+          "firstline": "金谷歌傳第一流",
           "poemindex": 64
         },
         {
-          "id": 66795,
+          "id": 19399,
           "uid": "poem-100-65",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "青天無雲月如燭",
           "poemindex": 65
         },
         {
-          "id": 66796,
+          "id": 19400,
           "uid": "poem-100-66",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "空賜羅衣不賜恩",
           "poemindex": 66
         },
         {
-          "id": 66797,
+          "id": 19401,
           "uid": "poem-100-67",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "不洗殘粧凭繡牀",
           "poemindex": 67
         },
         {
-          "id": 66798,
+          "id": 19402,
           "uid": "poem-100-68",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "眼想心思夢裏驚",
           "poemindex": 68
         },
         {
-          "id": 66799,
+          "id": 19403,
           "uid": "poem-100-69",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "一去遼陽繫夢魂",
           "poemindex": 69
         },
         {
-          "id": 66800,
+          "id": 19404,
           "uid": "poem-100-70",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "鶯啼露冷酒初醒",
           "poemindex": 70
         },
         {
-          "id": 66801,
+          "id": 19405,
           "uid": "poem-100-71",
           "title": "雜詩",
           "titledesc": "",
+          "firstline": "兩心不語暗知情",
           "poemindex": 71
         },
         {
-          "id": 66802,
+          "id": 19406,
           "uid": "poem-100-72",
           "title": "雜詞",
           "titledesc": "",
+          "firstline": "行人南北分征路",
           "poemindex": 72
         },
         {
-          "id": 66803,
+          "id": 19407,
           "uid": "poem-100-73",
           "title": "雜詞",
           "titledesc": "",
+          "firstline": "偏倚繡牀愁不起",
           "poemindex": 73
         },
         {
-          "id": 66804,
+          "id": 19408,
           "uid": "poem-100-74",
           "title": "雜詞",
           "titledesc": "",
+          "firstline": "悔將淚眼向東開",
           "poemindex": 74
         }
       ]

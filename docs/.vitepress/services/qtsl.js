@@ -1,4 +1,4 @@
-import { mkdirSync, writeFileSync, readdirSync, existsSync } from 'fs';
+import { mkdirSync, writeFileSync, readdirSync } from 'fs';
 import qtslchapters from './qtslchapters';
 
 const qtslDir = 'docs/data/qtsl';
@@ -57,40 +57,12 @@ import authorMap from '/data/qtsl/${chapter}/author.json'
 `;
 
     writeFileSync(filePath, content, 'utf-8');
-
-    const notMarkedFilePath = `docs/data/qtsl/${chapter}/poems.notmarked.json`;
-    // 处理未标注标点的诗句
-    const exist = existsSync(notMarkedFilePath);
-
-    if (!exist) return;
-
-    const title2 = `御定全唐詩錄${chapter}未标注标点诗歌列表`;
-    const filePath2 = `${chapterDir}/notmarked.md`;
-    const content2 = `---
-title: ${title2}
-date: '${dateStr}'
-udate: '${dateStr}'
-aside: false
-search: false
----
-# ${title2}
-
-<PoemList :list="poems" :authorMap="authorMap" :chapternum="${chapternum}" />
-
-<script setup>
-const chapter = '${chapter}';
-import poems from '/data/qtsl/${chapter}/poems.notmarked.json'
-import authorMap from '/data/qtsl/${chapter}/author.json'
-</script>
-`;
-
-    writeFileSync(filePath2, content2, 'utf-8');
   },
 
   lineFileCreate(chapterDir, chapter, chapternum) {
     const filePath = `${chapterDir}/line.md`;
 
-    const title = `御定全唐詩錄${chapter}按行分析`;
+    const title = `御定全唐詩錄${chapter}按行阅读`;
 
     const content = `---
 title: ${title}
@@ -154,7 +126,7 @@ import authorMap from '/data/qtsl/${chapter}/author.json'
             link: `${prePath}/read/chapter${chapternum}/poem`,
           },
           {
-            text: `${chapter}按行分析`,
+            text: `${chapter}按行阅读`,
             link: `${prePath}/read/chapter${chapternum}/line`,
           },
           {
@@ -162,16 +134,6 @@ import authorMap from '/data/qtsl/${chapter}/author.json'
             link: `${prePath}/read/chapter${chapternum}/author`,
           },
         ];
-
-        const notMarkedFilePath = `docs/data/qtsl/${chapter}/poems.notmarked.json`;
-        // 处理未标注标点的诗句
-        const exist = existsSync(notMarkedFilePath);
-        if (exist) {
-          subitems.push({
-            text: '未注标点诗歌',
-            link: `${prePath}/read/chapter${chapternum}/notmarked`,
-          });
-        }
 
         const chapterItem = {
           chapternum,
@@ -221,10 +183,6 @@ import authorMap from '/data/qtsl/${chapter}/author.json'
 
     const title = `御定全唐詩錄${chapter}`;
 
-    const notMarkedFilePath = `docs/data/qtsl/${chapter}/poems.notmarked.json`;
-    // 处理未标注标点的诗句
-    const notMarkedExist = existsSync(notMarkedFilePath);
-
     const content = `---
 title: ${title}
 date: '${dateStr}'
@@ -234,9 +192,8 @@ aside: false
 # ${title}
 
 1. [诗歌列表](poem.md)
-2. [按行分析](line.md)
+2. [按行阅读](line.md)
 3. [诗人作者](author.md)
-${notMarkedExist ? '4. [未标注标点诗歌列表](notmarked.md)' : ''}
 
 `;
 
