@@ -1,4 +1,5 @@
 // .vitepress/theme/index.js
+/* global __SITE_ROUTE_SEGMENTS__ */
 import DefaultTheme from 'vitepress/theme';
 import { onMounted, watch, nextTick } from 'vue';
 import { useRoute } from 'vitepress';
@@ -24,6 +25,20 @@ export default {
     ctx.app.component('AuthorPage', AuthorPage);
     ctx.app.component('LinePage', LinePage);
     ctx.app.component('QtslHome', QtslHome);
+
+    // 主站只接管自己的一级路由段。其余一级路径（例如 zunkun.github.io 下
+    // 另一个仓库的 GitHub Pages，如 /liqingzhao/）交给浏览器做整页跳转，
+    // 避免被 VitePress 的 SPA 路由拦截并渲染成主站 404。
+    ctx.router.onBeforeRouteChange = to => {
+      if (typeof window === 'undefined') return undefined;
+      const pathname = to.split(/[?#]/)[0];
+      const segment = pathname.split('/').filter(Boolean)[0];
+      if (segment && !__SITE_ROUTE_SEGMENTS__.includes(segment)) {
+        window.location.assign(to);
+        return false;
+      }
+      return undefined;
+    };
   },
 
   setup() {
