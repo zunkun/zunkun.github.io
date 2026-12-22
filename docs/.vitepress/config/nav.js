@@ -11,6 +11,8 @@ const nav = [
     text: '李清照专题',
     link: '/liqingzhao/',
     activeMatch: '/liqingzhao/',
+    target: '_blank',
+    rel: 'noreferrer',
   },
   {
     text: '生活感悟',

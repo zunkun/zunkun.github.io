@@ -34,7 +34,12 @@ export default {
       const pathname = to.split(/[?#]/)[0];
       const segment = pathname.split('/').filter(Boolean)[0];
       if (segment && !__SITE_ROUTE_SEGMENTS__.includes(segment)) {
-        window.location.assign(to);
+        // 本地 dev server 对未知路径会回退到主站 SPA，继续用相对地址会反复刷新；
+        // 因此开发环境直接跳到线上的独立站点。
+        const url = import.meta.env.DEV && to.startsWith('/')
+          ? `https://liuzunkun.com${to}`
+          : to;
+        window.location.assign(url);
         return false;
       }
       return undefined;

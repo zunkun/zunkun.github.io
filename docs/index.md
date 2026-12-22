@@ -17,5 +17,7 @@ hero:
     - theme: alt
       text: 李清照专题
       link: /liqingzhao/
+      target: _blank
+      rel: noreferrer
 ---
 
