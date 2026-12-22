@@ -158,8 +158,8 @@ import authorMap from '/data/qtsl/${chapter}/author.json'
             link: `${prePath}statistics/`,
           },
           {
-            text: '章节详细',
-            link: `${prePath}statistics/章节统计`,
+            text: '按卷统计',
+            link: `${prePath}statistics/按卷统计`,
           },
         ],
       },

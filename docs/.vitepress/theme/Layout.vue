@@ -38,4 +38,14 @@ const { theme } = useData();
     padding-bottom: 16px;
   }
 }
+
+.volume-stats th,
+.volume-stats td {
+  text-align: center;
+}
+
+.volume-stats tbody td:nth-child(2),
+.volume-stats tbody td:nth-child(5) {
+  text-align: left;
+}
 </style>
