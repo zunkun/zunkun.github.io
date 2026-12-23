@@ -1,5 +1,4 @@
 import nav from './nav';
-import search from './search';
 import sidebarService from '../services/sidebar';
 
 /**
@@ -23,8 +22,6 @@ const themeConfig = {
   lastUpdatedText: '更新时间',
   // icp备案
   icp: '豫ICP备20003453号-1',
-  // 搜索配置：VitePress 本地搜索
-  search,
 };
 
 export default themeConfig;

@@ -40,20 +40,6 @@ const config = {
     define: {
       __SITE_ROUTE_SEGMENTS__: JSON.stringify(routeSegments),
     },
-    // 本地搜索索引模块体积较大（约 25MB），开发模式下 vite:esbuild 转换
-    // 会附带 base64 内联 sourcemap（放大近 10 倍），导致 dev 进程堆内存
-    // 超限 OOM。这里对该模块跳过 sourcemap。
-    plugins: [
-      {
-        name: 'strip-local-search-index-sourcemap',
-        enforce: 'post',
-        transform(code, id) {
-          if (id.startsWith('/@localSearchIndex')) {
-            return { code, map: { mappings: '' } };
-          }
-        },
-      },
-    ],
   },
 };
 
