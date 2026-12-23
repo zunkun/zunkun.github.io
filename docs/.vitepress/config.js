@@ -18,9 +18,7 @@ const config = {
   head: [
     ['link', { rel: 'stylesheet', href: '/style/global.css' }],
     // ['script', { src: 'https://cdn.jsdelivr.net/npm/mermaid@10.2.0/dist/mermaid.min.js' }],
-    ['script', { type: 'module', src: '/js/lazyload.js' }],
     ['script', { type: 'module', src: '/js/global.js' }],
-    ['script', { type: 'module', src: '/js/mermaid.js' }],
   ],
   markdown: {
     lineNumbers: true,
