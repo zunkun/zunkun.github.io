@@ -1,13 +1,9 @@
-import mathjax3 from 'markdown-it-mathjax3';
 import initService from './services/initialization';
-// import markdownItMermaid from '@wekanteam/markdown-it-mermaid';
 
 import themeConfig from './config/themeConfig';
 import routeSegments from './config/routeSegments';
 
 initService.start();
-
-const customElements = ['mjx-container', 'mo', 'math', 'mn', 'mi', 'mjx-assistive-mml', 'mrow'];
 
 const config = {
   lang: 'zh-CN',
@@ -22,18 +18,6 @@ const config = {
   ],
   markdown: {
     lineNumbers: true,
-    config: md => {
-      // use more markdown-it plugins!
-      // md.use(markdownItMermaid);
-      md.use(mathjax3);
-    },
-  },
-  vue: {
-    template: {
-      compilerOptions: {
-        isCustomElement: tag => customElements.includes(tag),
-      },
-    },
   },
   vite: {
     // 主站拥有的一级路由段，构建期注入供主题里的路由守卫使用

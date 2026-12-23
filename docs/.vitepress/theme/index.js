@@ -1,9 +1,6 @@
 // .vitepress/theme/index.js
 /* global __SITE_ROUTE_SEGMENTS__ */
 import DefaultTheme from 'vitepress/theme';
-import { onMounted, watch, nextTick } from 'vue';
-import { useRoute } from 'vitepress';
-import mediumZoom from 'medium-zoom';
 import Layout from './Layout.vue';
 import GroupList from './GroupList.vue';
 import PostList from './PostList.vue';
@@ -44,26 +41,5 @@ export default {
       }
       return undefined;
     };
-  },
-
-  setup() {
-    const route = useRoute();
-    const initZoom = () => {
-      mediumZoom('img', {
-        // background: 'var(--vp-c-bg)',
-        background: '#efefef',
-        container: 'body',
-        scrollOffset: '20%',
-        zIndex: 200,
-        margin: 20,
-      });
-    };
-    onMounted(() => {
-      initZoom();
-    });
-    watch(
-      () => route.path,
-      () => nextTick(() => initZoom()),
-    );
   },
 };
